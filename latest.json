@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-11-30T11:38:04-05:00",
+ "generated_at": "2026-11-30T12:40:44-05:00",
  "as_of_date": "2026-11-27",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -5074,6 +5074,90 @@
  "signals": [
   {
    "date": "2026-11-30",
+   "ticker": "HPE",
+   "signal_type": "product",
+   "source": "Barron's (AI-optimized server refresh)",
+   "sources": [
+    {
+     "url": "https://www.barrons.com/articles/hewlett-packard-enterprise-server-refresh-stock-ai-7b617f7f"
+    }
+   ],
+   "description": "Hourly 12:36 11-30: held Momentum; +5.36% (45.05) on new AI-optimized server line amid sector AI hardware rally (DELL +5%, SMH +2.8%). Awareness only; no DX setup.",
+   "sentiment": "positive",
+   "prior_close": 42.76,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-11-30 12:36 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "MRK",
+   "signal_type": "competitor_readthrough",
+   "source": "SMMT HARMONi-3 vs Keytruda; Barron's/MarketWatch",
+   "sources": [
+    {
+     "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6"
+    }
+   ],
+   "description": "Hourly 12:38 11-30: Keytruda beaten head-to-head on PFS in sq NSCLC. MRK premarket ~-2.5% recovered to +0.26% (141.69). Down read-through puts only: no put passed gate (12/18 140P 3.15/3.60, 13% spread, $360). No trade.",
+   "sentiment": "negative",
+   "prior_close": 141.32,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-11-30 12:38 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "BNTX",
+   "signal_type": "sympathy_readthrough",
+   "source": "SMMT HARMONi-3 (PD-1xVEGF class); no BNTX news",
+   "sources": [
+    {
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/summit-soars-after-cancer-drug-beats-keytruda-in-phase-3-study"
+    }
+   ],
+   "description": "Hourly 12:38 11-30: class read-through (BNT327 PD-L1xVEGF w/ BMS). +3.73% but faded open 95.68 -> 91.99, below VWAP 94.29, near LOD 91.76; pc below 50d 90.78. 3/3 Sonnet NO TRADE. No DX entry.",
+   "sentiment": "positive",
+   "prior_close": 88.65,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-11-30 12:38 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "SMMT",
+   "signal_type": "clinical_trial_positive",
+   "source": "Summit PR (BusinessWire) + 8-K; Bloomberg; MarketWatch; Benzinga",
+   "sources": [
+    {
+     "url": "https://www.businesswire.com/news/home/20261130430288/en/"
+    }
+   ],
+   "description": "Hourly 12:38 11-30: HARMONi-3 squamous 1L NSCLC ivonescimab+chemo beat pembrolizumab+chemo on PFS (HR 0.70, +4.0 mo); OS interim favorable trend, immature; SAE 30.6% vs 23.1%. SMMT +88% (19.995 at 12:35; pc 10.63, open 17.05). Leader for sympathy: BNTX (up) and MRK (down) checked, both rejected.",
+   "sentiment": "positive",
+   "prior_close": 10.63,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-11-30 12:38 ET"
+  },
+  {
+   "date": "2026-11-30",
    "ticker": "DKS",
    "signal_type": "price_move_no_news",
    "source": "GuruFocus (10:45 ET); MetaCap losers list",
@@ -6052,93 +6136,6 @@
    "corr60": 0.4,
    "beta_asof": "2026-11-23",
    "found_at": "2026-11-24 05:53:00-05:00"
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "A",
-   "signal_type": "earnings_beat",
-   "source": "Agilent PR (BusinessWire/investor.agilent.com 11-23 AMC); JPMorgan PT 195->225 (Rallies relay 11-24); Newsquawk/Investing.com relays",
-   "sources": [
-    {
-     "url": "https://www.investor.agilent.com/news-and-events/news/news-details/2026/Agilent-Reports-Fourth-Quarter-Fiscal-Year-2026-Financial-Results/default.aspx"
-    },
-    {
-     "url": "https://rallies.ai/news/agilent-technologies-target-price-raised-to-225-from-195-e923240586733ffe"
-    }
-   ],
-   "description": "6AM 11-24: Q4 FY26 rev $2.04B (+9.6%, core +8.3%) vs ~1.99B est; adj EPS 1.86 vs 1.73 (incl $0.07 tariff refund); FY27 guide rev 8.00-8.15B, EPS 6.73-6.86 (est 6.72); Q1 EPS 1.54-1.57 (est 1.50). JPM PT 195->225 (https://rallies.ai/news/agilent-technologies-target-price-raised-to-225-from-195-e923240586733ffe). pc 176.04 > 50d 171.67; AH 190; PM 188.00 +6.79% (04:12, 2 bars). Two orgs; fails gap only -> DX one_filter (gap_up_3pct) candidate; NOT queued (Claude review unavailable: auth expired).",
-   "sentiment": "positive",
-   "prior_close": 176.04,
-   "ret_1d": 0.043,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 0.86,
-   "corr60": 0.57,
-   "beta_asof": "2026-11-23",
-   "found_at": "2026-11-24 05:52:00-05:00"
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "TXN",
-   "signal_type": "analyst_upgrade",
-   "source": "Cantor Fitzgerald (Briefing.com 07:57 ET)",
-   "sources": [
-    {
-     "url": "https://www.briefing.com/Inv/content/Calendar/Updown/upgrade.htm"
-    }
-   ],
-   "description": "8AM 11-23: Cantor Fitzgerald Neutral->Overweight PT $385. Single org and pc 263.75 < 50d 286.38 -> fails two filters (two_source + ma50); rejected. PM 274.48 +4.07% (07:56, semis beta day).",
-   "sentiment": "positive",
-   "prior_close": 263.75,
-   "ret_1d": 0.104,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 1.93,
-   "corr60": 0.77,
-   "beta_asof": "2026-11-20",
-   "found_at": "2026-11-23 07:59:00-05:00"
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "CL",
-   "signal_type": "analyst_upgrade",
-   "source": "Argus (TheFly/TipRanks 07:35 ET; Briefing.com 07:57 lists PT $106)",
-   "sources": [
-    {
-     "url": "https://www.tipranks.com/news/the-fly/colgate-palmolive-upgraded-to-buy-from-hold-at-argus-thefly-news"
-    }
-   ],
-   "description": "8AM 11-23: Argus Hold->Buy (PT $106 per Briefing.com; no thesis detail). Single org. pc 98.71 > 50d 92.06; PM 99.40 +0.70% (07:39, 6 bars). Logged only (DX two_source candidate declined: low-impact single note, third same-waiver queue; Sonnet 1/1 log).",
-   "sentiment": "positive",
-   "prior_close": 98.71,
-   "ret_1d": -0.008,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": -0.13,
-   "corr60": -0.1,
-   "beta_asof": "2026-11-20",
-   "found_at": "2026-11-23 07:59:00-05:00"
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "PDD",
-   "signal_type": "analyst_upgrade",
-   "source": "Bernstein (Investing.com 02:02 ET; Benzinga 05:33 ET; TheFly/TipRanks 04:50 ET; TradingView; Briefing.com 07:57 = same note)",
-   "sources": [
-    {
-     "url": "https://www.investing.com/news/analyst-ratings/bernstein-upgrades-pinduoduo-stock-rating-on-growth-outlook-93CH-5044490"
-    }
-   ],
-   "description": "8AM 11-23: Bernstein (Robin Zhu) Market Perform->Outperform, PT kept $110 (domestic + Temu growth; Temu past US/EU regulatory changes; better IR communication). Published 02:02 ET, missed by 6 AM run. 3rd org after Macquarie/BNP (11-20). pc 83.68 > 50d 79.53; PM 85.51 +2.19% (07:57). Signals already holds 1 PDD lot (11-20 @87.06). No new order (judgment: 2nd same-name lot; Sonnet 1/1 B); flagged to the owner.",
-   "sentiment": "positive",
-   "prior_close": 83.68,
-   "ret_1d": 0.041,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": -0.52,
-   "corr60": -0.24,
-   "beta_asof": "2026-11-19",
-   "found_at": "2026-11-23 07:58:00-05:00"
   }
  ],
  "shadow_tests": [
@@ -9353,6 +9350,94 @@
  "alerts": [
   {
    "date": "2026-11-30",
+   "text": "--- hourly 12:40 ET: intraday no exits; invalidations not breached (WWW low since entry 26.01 vs 25.99). Movers new: HPE/DELL (held momentum, AI hardware rally; HPE server refresh per Barron's). SMMT +88% HARMONi-3 beat vs Keytruda -> BNTX sympathy up REJECTED (3/3 Sonnet NO TRADE, fading below VWAP), MRK put REJECTED (no follow-through, no put passes gate). No trades. Packet signals/raw/hourly_2026-11-30_1230.md"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 DELL +5.01% vs prior close, +2.22% vs open (last 332.8450 at 2026-11-30 12:35 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investing.com 11-30 12:22 ET: Hedge fund data shows positioning repair, not conviction <https://finance.yahoo.com/markets/stocks/articles/hedge-fund-data-shows-positioning-172246491.html> || TIKR 11-30 11:08 ET: A Nvidia Blackwell Rack Turns Up in Shanghai as Collateral for a $14 Million Loan. Huang Faces Congress Next Week <https://finance.yahoo.com/technology/articles/nvidia-blackwell-rack-turns-shanghai-160845351.html> || TIKR 11-30 11:08 ET: Jim Chanos Says IREN\u2019s Higher AI Contract Prices \u201cNever Actually Show Up\u201d in Its Financials <https://finance.yahoo.com/markets/stocks/articles/jim-chanos-says-iren-higher-160837508.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 AVGO +5.21% vs prior close, +1.53% vs open (last 328.6080 at 2026-11-30 12:35 ET; signal_log 2026-11-30 analyst_top_pick) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 11-30 12:04 ET: Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings <https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html> || 24/7 Wall St. 11-30 11:19 ET: Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell <https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-161921810.html> || Yahoo Finance 11-30 11:05 ET: Wall Street goes Cyber Monday shopping for chip stocks \u2014 just not Nvidia <https://finance.yahoo.com/markets/article/wall-street-goes-cyber-monday-shopping-for-chip-stocks--just-not-nvidia-160538333.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 HPE +5.31% vs prior close, +4.14% vs open (last 45.0300 at 2026-11-30 12:35 ET; held (momentum); signal_log 2026-11-24 earnings_guidance; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 KNTK -5.31% vs prior close, +1.59% vs open (last 56.5850 at 2026-11-30 12:35 ET; signal_log 2026-11-27 mna_report; signal_log 2026-11-30 mna_definitive_target) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 CRWD +7.31% vs prior close, +4.80% vs open (last 233.0700 at 2026-11-30 12:35 ET; signal_log 2026-11-23 m_and_a_acquirer; signal_log 2026-11-24 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investor's Business Daily 11-30 12:25 ET: Cybersecurity Stocks: Internet Rumors Swirl Over AI, RSA Encryption <https://finance.yahoo.com/m/e28519d4-fa8c-3ca4-820c-e64a8aed2106/cybersecurity-stocks%3A.html> || Simply Wall St. 11-30 12:11 ET: CrowdStrike (CRWD) Stock Looks Fully Valued After Its Deal News <https://finance.yahoo.com/markets/stocks/articles/crowdstrike-crwd-stock-looks-fully-171123761.html> || Zacks 11-30 11:00 ET: All You Need to Know About CrowdStrike (CRWD) Rating Upgrade to Strong Buy <https://finance.yahoo.com/markets/stocks/articles/know-crowdstrike-crwd-rating-upgrade-160003342.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 SMTC +7.36% vs prior close, +2.82% vs open (last 104.5300 at 2026-11-30 12:35 ET; signal_log 2026-11-24 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 LITE +7.38% vs prior close, +3.33% vs open (last 552.6200 at 2026-11-30 12:35 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 ZS +7.74% vs prior close, +5.48% vs open (last 258.0300 at 2026-11-30 12:35 ET; signal_log 2026-11-23 m_and_a_target; signal_log 2026-11-30 analyst_downgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 MU +7.80% vs prior close, +3.33% vs open (last 697.4200 at 2026-11-30 12:35 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 DKS -7.86% vs prior close, -6.94% vs open (last 151.4800 at 2026-11-30 12:35 ET; signal_log 2026-11-24 earnings_beat; signal_log 2026-11-30 price_move_no_news) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Stocktwits 11-30 03:44 ET: Consumer ETFs Wrapped Up A Green Week As ANF, KSS, DKS Lead Gains: URBN, BJ, MTN Lag <https://finance.yahoo.com/markets/stocks/articles/consumer-etfs-wrapped-green-week-084441555.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 TER +8.14% vs prior close, +5.39% vs open (last 241.1050 at 2026-11-30 12:35 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 STX +8.89% vs prior close, +2.20% vs open (last 554.9700 at 2026-11-30 12:35 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 BE +8.91% vs prior close, +5.58% vs open (last 177.5390 at 2026-11-30 12:35 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 11-30 11:08 ET: IREN Soars 8% as Aschenbrenner Letter Says Market Prices Little Beyond \u201cContracts Already Signed\u201d <https://finance.yahoo.com/markets/stocks/articles/iren-soars-8-aschenbrenner-letter-160805613.html> || Barrons.com 11-30 10:46 ET: Bloom Energy Stock Is on Sale After Its Plunge. Wall Street Is Ready to Pounce. <https://finance.yahoo.com/m/7a26c2a7-fce6-3790-ba72-131fa4595479/bloom-energy-stock-is-on-sale.html> || Trefis 11-30 09:56 ET: Does Friday's Gain Matter For Bloom Energy Stock? <https://finance.yahoo.com/markets/stocks/articles/does-fridays-gain-matter-bloom-145620435.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 COHR +9.83% vs prior close, +5.95% vs open (last 245.7950 at 2026-11-30 12:35 ET; signal_log 2026-11-27 insider_buy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Trefis 11-30 11:28 ET: Own Coherent Stock? Brace For Marvell's Report Day <https://finance.yahoo.com/markets/stocks/articles/own-coherent-stock-brace-marvells-162850147.html> || Zacks 11-30 11:20 ET: Surging Earnings Estimates Signal Upside for Coherent (COHR) Stock <https://finance.yahoo.com/markets/stocks/articles/surging-earnings-estimates-signal-upside-162002278.html> || Zacks 11-30 11:09 ET: COHR vs. ARM: Which Tech Stock Offers More Upside Now? <https://finance.yahoo.com/technology/ai/articles/cohr-vs-arm-tech-stock-160900771.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 WDC +9.91% vs prior close, +3.30% vs open (last 321.0450 at 2026-11-30 12:35 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 VSAT +10.53% vs prior close, +4.78% vs open (last 71.4050 at 2026-11-30 12:35 ET; signal_log 2026-11-30 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 ASTS +10.80% vs prior close, +10.23% vs open (last 29.7510 at 2026-11-30 12:35 ET; held (fiveday); signal_log 2026-11-30 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 11-30 10:21 ET: AST SpaceMobile Soars 9% on Barclays Upgrade as Spectrum Value Becomes \u201cAn Increasing Element\u201d <https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-soars-9-barclays-152133058.html> || TIKR 11-30 09:22 ET: Brad Gerstner Cut His SpaceX Stake 41% Last Quarter, Yet He Sees \u201cVery Fast Diffusion, Very High Penetration\u201d <https://finance.yahoo.com/markets/stocks/articles/brad-gerstner-cut-spacex-stake-142201226.html> || 24/7 Wall St. 11-30 09:17 ET: AST SpaceMobile Just Dropped 36% in a Month: Should You Buy or Sell ASTS Stock After the Barclays Upgrade and Price Target Cut to $30? <https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-just-dropped-36-141712914.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 DBVT -13.72% vs prior close, +12.52% vs open (last 8.9900 at 2026-11-30 12:35 ET; signal_log 2026-11-30 fda_review_timing) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Benzinga 11-30 10:08 ET: DBV Technologies Faces Longer Wait For Viaskin Peanut Patch Approval Decision Under Standard Review Timeline (UPDATED) <https://finance.yahoo.com/healthcare/articles/dbv-technologies-faces-longer-wait-150843061.html> || Stocktwits 11-30 07:02 ET: DBV Technologies Secures FDA Review For Peanut Allergy Patch, But DBVT Stock Slides 25% \u2014 Here\u2019s Why <https://finance.yahoo.com/healthcare/articles/dbv-technologies-secures-fda-review-120252562.html> || Investing.com 11-30 04:40 ET: DBV Technologies shares plunge as FDA sets standard review for allergy patch <https://finance.yahoo.com/healthcare/articles/dbv-technologies-shares-plunge-fda-094013513.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 SLGL +180.99% vs prior close, -11.28% vs open (last 153.9250 at 2026-11-30 12:35 ET; signal_log 2026-11-30 clinical_trial_positive) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "--- movers run 2026-11-30 12:35 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "--- hourly 11:38 ET: feed pushed commit e161e9a"
+  },
+  {
+   "date": "2026-11-30",
    "text": "PAPER TRADE 2026-11-30 | sleeve daytrade | BUY 7.515039 SNY @ $53.2266 (quote $53.2000 at 2026-11-30 11:36 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.1 | DX v0.5.11 one_filter (waived: two_source) | Citi Hold->Buy (new CEO, pipeline rationalized, Insmed deal plugs Dupixent cliff); one org; pc 53.34 > 50d ~43.6; no negative news found | sources: Citigroup (Investing.com 07:41 ET; CNBC 08:21 ET)"
   },
   {
@@ -9862,94 +9947,6 @@
   {
    "date": "2026-11-27",
    "text": "MOVER 2026-11-27 KNTK +9.45% vs prior close, +2.01% vs open (last 59.8700 at 2026-11-27 12:32 ET; signal_log 2026-11-27 mna_report) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GuruFocus.com 11-27 10:00 ET: Why Kinetik (KNTK) Stock Is Up 7.5% Today: Targa Acquisition Interest <https://finance.yahoo.com/markets/stocks/articles/why-kinetik-kntk-stock-7-150019677.html> || MT Newswires 11-27 09:24 ET: Sector Update: Energy Stocks Advance Premarket Friday <https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-premarket-142412429.html> || 24/7 Wall St. 11-26 12:42 ET: Targa Resources Is Reportedly Eyeing Kinetik as Data Centers Drive Gas Demand <https://finance.yahoo.com/markets/stocks/articles/targa-resources-reportedly-eyeing-kinetik-174226819.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 COHR +11.97% vs prior close, +4.03% vs open (last 219.6750 at 2026-11-27 12:32 ET; signal_log 2026-11-27 insider_buy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 11-27 12:06 ET: Coherent Jumps 12% as Optical Stocks Rebound From Wednesday\u2019s AI Selloff; Applied Optoelectronics and Lumentum Rise 7% <https://finance.yahoo.com/markets/stocks/articles/coherent-jumps-12-optical-stocks-170638033.html> || Barrons.com 11-27 10:32 ET: Anthropic Stock Jumps to Reveal Its True Place in the AI Trade <https://finance.yahoo.com/m/eac9c281-033c-3c73-8b9a-a27703a8cdc9/anthropic-stock-jumps-to.html> || Yahoo Finance 11-27 09:57 ET: Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck <https://finance.yahoo.com/markets/article/chip-stocks-lead-a-black-friday-rally-but-nvidia-misses-out-alphacheck-145727185.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 ALVO -12.11% vs prior close, -2.12% vs open (last 3.7000 at 2026-11-27 12:32 ET; signal_log 2026-11-27 legal_injunction) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 11-27 12:19 ET: Sector Update: Healthcare Stocks Edge Higher Friday Afternoon <https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-edge-higher-171948753.html> || GuruFocus.com 11-27 10:00 ET: Alvotech (ALVO) Stock Is Down 10.8% Today Without Company News <https://finance.yahoo.com/markets/stocks/articles/alvotech-alvo-stock-down-10-150033325.html> || MT Newswires 11-27 09:16 ET: Sector Update: Healthcare Stocks Edge Higher Pre-Bell Friday <https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-edge-higher-141614909.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 VERA +16.17% vs prior close, +0.44% vs open (last 34.2700 at 2026-11-27 12:32 ET; signal_log 2026-11-27 sympathy_readthrough) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "--- movers run 2026-11-27 12:32 ET"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 MRVL +5.12% vs prior close, -1.27% vs open (last 137.6350 at 2026-11-27 11:32 ET; held (earnings); held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 11-27 11:04 ET: This Semiconductor Stock Could Have Its Biggest Year Yet in 2027 <https://finance.yahoo.com/markets/stocks/articles/semiconductor-stock-could-biggest-yet-160452163.html> || Stocktwits 11-27 10:22 ET: Tradr to Launch Six New Leveraged ETFs <https://finance.yahoo.com/markets/options/articles/tradr-launch-six-leveraged-etfs-152233841.html> || Barrons.com 11-27 09:56 ET: Sandisk, Bloom, Marvell, AMD, Nvidia, HP, and More Stocks That Explain Today\u2019s Market <https://finance.yahoo.com/m/977de44c-fcf5-3369-bcdd-0c3ddc7cfec9/sandisk%2C-bloom%2C-marvell%2C-amd%2C.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 STX +5.25% vs prior close, +0.57% vs open (last 497.1100 at 2026-11-27 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 BE +5.69% vs prior close, +0.15% vs open (last 161.5900 at 2026-11-27 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 11-27 11:08 ET: Plug Power Surges 8% Amid Turnaround Hope: Was $1 the Permanent Floor for PLUG Stock? <https://finance.yahoo.com/markets/stocks/articles/plug-power-surges-8-amid-160824478.html> || Barrons.com 11-27 09:56 ET: Sandisk, Bloom, Marvell, AMD, Nvidia, HP, and More Stocks That Explain Today\u2019s Market <https://finance.yahoo.com/m/977de44c-fcf5-3369-bcdd-0c3ddc7cfec9/sandisk%2C-bloom%2C-marvell%2C-amd%2C.html> || Zacks 11-27 09:33 ET: BE vs. FCEL: Which Fuel Cell Stock Has Stronger Long-Term Potential? <https://finance.yahoo.com/energy/articles/vs-fcel-fuel-cell-stock-143300726.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 DELL +5.88% vs prior close, +2.45% vs open (last 314.5400 at 2026-11-27 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 11-27 10:03 ET: Supermicro\u2019s $80 Billion Sales Ambition Could Change Its Stock Outlook <https://finance.yahoo.com/markets/stocks/articles/supermicro-80-billion-sales-ambition-150332233.html> || Barrons.com 11-27 09:56 ET: Sandisk, Bloom, Marvell, AMD, Nvidia, HP, and More Stocks That Explain Today\u2019s Market <https://finance.yahoo.com/m/977de44c-fcf5-3369-bcdd-0c3ddc7cfec9/sandisk%2C-bloom%2C-marvell%2C-amd%2C.html> || Stocktwits 11-27 09:29 ET: Jensen Huang Said Blackwell Racks Wouldn't Fit In A 'Pocket Or Backpack' But One Has Reportedly Turned Up in Shanghai <https://finance.yahoo.com/technology/articles/jensen-huang-said-blackwell-racks-142941391.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 VRTX -6.23% vs prior close, +2.25% vs open (last 529.0000 at 2026-11-27 11:32 ET; signal_log 2026-11-27 fda_delay) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 LITE +6.33% vs prior close, -1.56% vs open (last 506.7300 at 2026-11-27 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 11-27 11:04 ET: This Semiconductor Stock Could Have Its Biggest Year Yet in 2027 <https://finance.yahoo.com/markets/stocks/articles/semiconductor-stock-could-biggest-yet-160452163.html> || 24/7 Wall St. 11-27 07:17 ET: The Next Phase of AI Spending Could Put This Overlooked Stock in the Spotlight <https://finance.yahoo.com/technology/ai/articles/next-phase-ai-spending-could-121749994.html> || InvestorsHub 11-27 06:52 ET: Why Is Marvell Technology Stock Surging Today? <https://finance.yahoo.com/markets/stocks/articles/why-marvell-technology-stock-surging-115215377.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 MU +6.42% vs prior close, +1.52% vs open (last 639.8500 at 2026-11-27 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 11-27 10:37 ET: Stock market today: Dow, S&P 500, Nasdaq gain on Black Friday as AI jitters steady <https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html> || TheStreet 11-27 10:37 ET: Down 50%, is Micron stock a bargain buy or a value trap? <https://finance.yahoo.com/markets/stocks/articles/down-50-micron-stock-bargain-153700233.html> || Stocktwits 11-27 10:22 ET: Tradr to Launch Six New Leveraged ETFs <https://finance.yahoo.com/markets/options/articles/tradr-launch-six-leveraged-etfs-152233841.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 KNTK +9.59% vs prior close, +2.14% vs open (last 59.9450 at 2026-11-27 11:32 ET; signal_log 2026-11-27 mna_report) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GuruFocus.com 11-27 10:00 ET: Why Kinetik (KNTK) Stock Is Up 7.5% Today: Targa Acquisition Interest <https://finance.yahoo.com/markets/stocks/articles/why-kinetik-kntk-stock-7-150019677.html> || MT Newswires 11-27 09:24 ET: Sector Update: Energy Stocks Advance Premarket Friday <https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-premarket-142412429.html> || 24/7 Wall St. 11-26 12:42 ET: Targa Resources Is Reportedly Eyeing Kinetik as Data Centers Drive Gas Demand <https://finance.yahoo.com/markets/stocks/articles/targa-resources-reportedly-eyeing-kinetik-174226819.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 COHR +11.85% vs prior close, +3.91% vs open (last 219.4350 at 2026-11-27 11:32 ET; signal_log 2026-11-27 insider_buy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 11-27 09:57 ET: Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck <https://finance.yahoo.com/markets/article/chip-stocks-lead-a-black-friday-rally-but-nvidia-misses-out-alphacheck-145727185.html> || Insider Monkey 11-26 23:07 ET: Coherent Targets $250 Million in Quarterly PhotonLink Sales. Can Capacity Keep Up? <https://finance.yahoo.com/technology/articles/coherent-targets-250-million-quarterly-040735182.html> || 24/7 Wall St. 11-26 12:22 ET: Coherent\u2019s Director Has Now Bought $50 Million of COHR Stock in 3 Trading Days <https://finance.yahoo.com/markets/stocks/articles/coherent-director-now-bought-50-172222627.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 ALVO -12.95% vs prior close, -3.04% vs open (last 3.6650 at 2026-11-27 11:32 ET; signal_log 2026-11-27 legal_injunction) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GuruFocus.com 11-27 10:00 ET: Alvotech (ALVO) Stock Is Down 10.8% Today Without Company News <https://finance.yahoo.com/markets/stocks/articles/alvotech-alvo-stock-down-10-150033325.html> || MT Newswires 11-27 09:16 ET: Sector Update: Healthcare Stocks Edge Higher Pre-Bell Friday <https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-edge-higher-141614909.html> || Benzinga 11-27 08:10 ET: Janssen Injunction Delays Alvotech\u2019s US Biosimilar Rollout <https://finance.yahoo.com/healthcare/articles/janssen-injunction-delays-alvotech-us-131049006.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 VERA +14.34% vs prior close, -1.14% vs open (last 33.7300 at 2026-11-27 11:32 ET; signal_log 2026-11-27 sympathy_readthrough) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "--- movers run 2026-11-27 11:32 ET"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 AMBA -3.96% vs prior close, -5.47% vs open (last 34.2670 at 2026-11-27 10:33 ET; signal_log 2026-11-25 guidance_cut) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Simply Wall St. 11-27 03:08 ET: Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance <https://finance.yahoo.com/markets/stocks/articles/ambarella-amba-stock-fair-value-080809903.html> || Zacks 11-27 02:59 ET: Company News for Nov 27, 2026 <https://finance.yahoo.com/markets/stocks/articles/company-news-nov-27-2026-075900250.html> || Stocktwits 11-26 03:43 ET: Nvidia Wins Back Wall Street Backing As Jensen Huang Returns; CRWD, LI Stocks Score Upgrades While DKNG, AMBA Face Pressure <https://finance.yahoo.com/markets/stocks/articles/nvidia-wins-back-wall-street-084312453.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 DELL +5.28% vs prior close, +1.87% vs open (last 312.7550 at 2026-11-27 10:33 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 11-27 10:03 ET: Supermicro\u2019s $80 Billion Sales Ambition Could Change Its Stock Outlook <https://finance.yahoo.com/markets/stocks/articles/supermicro-80-billion-sales-ambition-150332233.html> || Barrons.com 11-27 09:56 ET: Sandisk, Bloom, Marvell, AMD, Nvidia, HP, and More Stocks That Explain Today\u2019s Market <https://finance.yahoo.com/m/977de44c-fcf5-3369-bcdd-0c3ddc7cfec9/sandisk%2C-bloom%2C-marvell%2C-amd%2C.html> || Stocktwits 11-27 09:29 ET: Jensen Huang Said Blackwell Racks Wouldn't Fit In A 'Pocket Or Backpack' But One Has Reportedly Turned Up in Shanghai <https://finance.yahoo.com/technology/articles/jensen-huang-said-blackwell-racks-142941391.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 LITE +5.82% vs prior close, -2.04% vs open (last 504.3000 at 2026-11-27 10:33 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 11-27 07:17 ET: The Next Phase of AI Spending Could Put This Overlooked Stock in the Spotlight <https://finance.yahoo.com/technology/ai/articles/next-phase-ai-spending-could-121749994.html> || InvestorsHub 11-27 06:52 ET: Why Is Marvell Technology Stock Surging Today? <https://finance.yahoo.com/markets/stocks/articles/why-marvell-technology-stock-surging-115215377.html> || Insider Monkey 11-26 23:02 ET: Morgan Stanley\u2019s 8 Best Networking & Optical Communications Stocks to Buy for 2027 <https://finance.yahoo.com/technology/articles/morgan-stanley-8-best-networking-040254483.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 VRTX -7.06% vs prior close, +1.34% vs open (last 524.3050 at 2026-11-27 10:33 ET; signal_log 2026-11-27 fda_delay) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GuruFocus.com 11-27 10:15 ET: Tevogen (TVGN) Stock Is Down 15.8% Today Without Company News <https://finance.yahoo.com/markets/stocks/articles/tevogen-tvgn-stock-down-15-151516196.html> || Yahoo Finance 11-27 09:57 ET: Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck <https://finance.yahoo.com/markets/article/chip-stocks-lead-a-black-friday-rally-but-nvidia-misses-out-alphacheck-145727185.html> || Trefis 11-27 09:47 ET: Insmed's Sales Gave Notice A Year Early. Why Didn't The Stock? <https://finance.yahoo.com/markets/stocks/articles/insmeds-sales-gave-notice-early-144735365.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 KNTK +9.73% vs prior close, +2.27% vs open (last 60.0250 at 2026-11-27 10:32 ET; signal_log 2026-11-27 mna_report) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GuruFocus.com 11-27 10:00 ET: Why Kinetik (KNTK) Stock Is Up 7.5% Today: Targa Acquisition Interest <https://finance.yahoo.com/markets/stocks/articles/why-kinetik-kntk-stock-7-150019677.html> || MT Newswires 11-27 09:24 ET: Sector Update: Energy Stocks Advance Premarket Friday <https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-premarket-142412429.html> || 24/7 Wall St. 11-26 12:42 ET: Targa Resources Is Reportedly Eyeing Kinetik as Data Centers Drive Gas Demand <https://finance.yahoo.com/markets/stocks/articles/targa-resources-reportedly-eyeing-kinetik-174226819.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 COHR +10.46% vs prior close, +2.62% vs open (last 216.7060 at 2026-11-27 10:33 ET; signal_log 2026-11-27 insider_buy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 11-27 09:57 ET: Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck <https://finance.yahoo.com/markets/article/chip-stocks-lead-a-black-friday-rally-but-nvidia-misses-out-alphacheck-145727185.html> || Insider Monkey 11-26 23:07 ET: Coherent Targets $250 Million in Quarterly PhotonLink Sales. Can Capacity Keep Up? <https://finance.yahoo.com/technology/articles/coherent-targets-250-million-quarterly-040735182.html> || 24/7 Wall St. 11-26 12:22 ET: Coherent\u2019s Director Has Now Bought $50 Million of COHR Stock in 3 Trading Days <https://finance.yahoo.com/markets/stocks/articles/coherent-director-now-bought-50-172222627.html>"
   }
  ],
  "latest_reflection": {
