@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-11-30T10:33:53-05:00",
+ "generated_at": "2026-11-30T11:38:04-05:00",
  "as_of_date": "2026-11-27",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -24,7 +24,7 @@
   },
   "cash": 0.0,
   "open_positions": 34,
-  "realized_pnl": 4.15,
+  "realized_pnl": -5.95,
   "valuation_note": "Valued at the last close or quote already recorded in the ledgers; not live prices."
  },
  "benchmark": {
@@ -1321,8 +1321,8 @@
    "spy_return_pct": -4.192,
    "vs_spy_pct": 0.733,
    "spy_equivalent": 9580.76,
-   "invested_value": 854.38,
-   "idle_spy_value": 8801.31,
+   "invested_value": 1853.88,
+   "idle_spy_value": 7794.85,
    "cash": 0.0,
    "cap": "waived (owner-directed assessment size; not a promotion)",
    "parked": false,
@@ -1331,8 +1331,8 @@
     "return_pct": -3.459,
     "spy_return_pct": -4.192
    },
-   "open_positions": 3,
-   "realized_pnl": 20.81,
+   "open_positions": 5,
+   "realized_pnl": 10.71,
    "base_weight": 0.0,
    "experimental": true,
    "note": "idle cash held in SPY; TWR; contributions $10,000.00 (nav.csv); DX experiment v0.5.11"
@@ -2179,11 +2179,11 @@
    "is_idle_cash_in_spy": true,
    "entry_date": "2026-11-11",
    "entry_time_et": "2026-11-11 16:00 ET (official close; post-close contribution sweep)",
-   "shares": 12.084396,
-   "entry_price": 747.5376,
+   "shares": 10.702509,
+   "entry_price": 747.2005,
    "last_price": 728.32,
-   "cost_basis": 9033.54,
-   "market_value": 8801.31,
+   "cost_basis": 7996.92,
+   "market_value": 7794.85,
    "unrealized_pnl": -252.71,
    "pnl_pct": -2.62,
    "stop_price": null,
@@ -2522,32 +2522,99 @@
    "corr60": 0.51
   },
   {
-   "ticker": "DBVT",
+   "ticker": "PG",
    "sleeve": "daytrade",
-   "lot_id": "day-DBVT-2026-11-30",
+   "lot_id": "day-PG-2026-11-30",
    "status": "open",
    "is_idle_cash_in_spy": false,
    "entry_date": "2026-11-30",
-   "entry_time_et": "2026-11-30 10:30 ET",
-   "shares": 22.064023,
-   "entry_price": 9.0645,
-   "last_price": 9.06,
-   "cost_basis": 200.0,
-   "market_value": 199.9,
+   "entry_time_et": "2026-11-30 11:36 ET",
+   "shares": 2.316876,
+   "entry_price": 172.6463,
+   "last_price": 172.56,
+   "cost_basis": 400.0,
+   "market_value": 399.8,
    "unrealized_pnl": null,
    "pnl_pct": null,
-   "stop_price": 8.6113,
-   "target_price": 9.7444,
-   "exit_by_date": "2026-12-01",
+   "stop_price": 169.1934,
+   "target_price": 177.8257,
+   "exit_by_date": "2026-12-07",
    "report_date": null,
    "signal_type": "day-trade experiment v0.5.11",
-   "signal_link": "https://dbv-technologies.com/press_releases/dbv-technologies-announces-fda-acceptance-of-biologics-license-application-for-the-viaskin-peanut-patch-in-children-aged-4-through-7-years/ ; Investing.com: https://www.investing.com/news/stock-market-news/dbv-technologies-shares-plunge-as-fda-sets-standard-review-for-allergy-patch-5055176",
-   "reason": "DX v0.5.11 bounce (waived: bounce_reversal) [small_watch v0.5.17] | v0.5.17 small_watch bounce (6AM watch #1): FDA accepted Viaskin Peanut BLA, standard review PDUFA 9/29/27 (not a rejection). 10:30 ET 9.06 -13.05% vs pc 10.42, +13.4% vs open 7.99; 09:30-09:45 low 7.99, later lows >=8.76 (higher low); vol ~343k by 10:25 vs 316k 20d avg; VWAP ~8.54. No new financing news found 10:35 ET (runway into Q3 2027 per prior disclosure, Stocktwits). Reviewers split 3 include / 3 UNKNOWN (6AM). Illiquid ADV ~$3.2M. | sources: DBV Technologies PR: https://dbv-technologies.com/press_releases/dbv-technologies-announces-fda-acceptance-of-biologics-license-application-for-the-viaskin-peanut-patch-in-children-aged-4-through-7-years/ ; Investing.com: https://www.investing.com/news/stock-market-news/dbv-technologies-shares-plunge-as-fda-sets-standard-review-for-allergy-patch-5055176",
-   "beta60": 0.97,
-   "corr60": 0.3
+   "signal_link": "21 ET; Briefing.com)",
+   "reason": "DX v0.5.11 one_filter (waived: two_source) | TD Cowen Hold->Buy PT 193, FY28E EPS raised (US retail data: turnaround gaining traction); one org; pc 172.86 > 50d ~157.8; no negative news found | sources: TD Cowen (CNBC 08:21 ET; Briefing.com)",
+   "beta60": -0.06,
+   "corr60": -0.05
+  },
+  {
+   "ticker": "WWW",
+   "sleeve": "daytrade",
+   "lot_id": "day-WWW-2026-11-30",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-11-30",
+   "entry_time_et": "2026-11-30 11:35 ET",
+   "shares": 15.277039,
+   "entry_price": 26.1831,
+   "last_price": 26.17,
+   "cost_basis": 400.0,
+   "market_value": 399.8,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 25.0018,
+   "target_price": 27.955,
+   "exit_by_date": "2026-12-07",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "18 ET)",
+   "reason": "DX v0.5.11 one_filter (waived: two_source) | Argus Hold->Buy PT 30; one org; pc 25.99 > 50d ~20.99; no negative news found | sources: Argus (Briefing.com upgrades calendar 11:18 ET)",
+   "beta60": 1.01,
+   "corr60": 0.42
+  },
+  {
+   "ticker": "SNY",
+   "sleeve": "daytrade",
+   "lot_id": "day-SNY-2026-11-30",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-11-30",
+   "entry_time_et": "2026-11-30 11:36 ET",
+   "shares": 7.515039,
+   "entry_price": 53.2266,
+   "last_price": 53.2,
+   "cost_basis": 400.0,
+   "market_value": 399.8,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 51.8477,
+   "target_price": 55.295,
+   "exit_by_date": "2026-12-07",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "41 ET; CNBC 08:21 ET)",
+   "reason": "DX v0.5.11 one_filter (waived: two_source) | Citi Hold->Buy (new CEO, pipeline rationalized, Insmed deal plugs Dupixent cliff); one org; pc 53.34 > 50d ~43.6; no negative news found | sources: Citigroup (Investing.com 07:41 ET; CNBC 08:21 ET)",
+   "beta60": 0.07,
+   "corr60": 0.04
   }
  ],
  "closed_trades": [
+  {
+   "ticker": "DBVT",
+   "sleeve": "daytrade",
+   "lot_id": "day-DBVT-2026-11-30",
+   "entry_date": "2026-11-30",
+   "entry_price": 9.0645,
+   "exit_date": "2026-11-30",
+   "exit_price": 8.607,
+   "shares": 22.064023,
+   "pnl": -10.1,
+   "return_pct": -5.048,
+   "fees": 0.0,
+   "days_held": 0.0,
+   "exit_reason": "DX STOP (5-min bar stop: 5-min bar 11:00 ET low 8.5700 crossed stop 8.6113) [bounce; waived bounce_reversal; small_watch]",
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://dbv-technologies.com/press_releases/dbv-technologies-announces-fda-acceptance-of-biologics-license-application-for-the-viaskin-peanut-patch-in-children-aged-4-through-7-years/ ; Investing.com: https://www.investing.com/news/stock-market-news/dbv-technologies-shares-plunge-as-fda-sets-standard-review-for-allergy-patch-5055176"
+  },
   {
    "ticker": "DG",
    "sleeve": "daytrade",
@@ -3156,6 +3223,134 @@
   }
  ],
  "recent_fills": [
+  {
+   "date": "2026-11-30",
+   "time_et": "2026-11-30 11:36 ET",
+   "sleeve": "daytrade",
+   "ticker": "SNY",
+   "side": "buy",
+   "shares": 7.515039,
+   "quote_price": 53.2,
+   "fill_price": 53.2266,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "DX v0.5.11 one_filter (waived: two_source) | Citi Hold->Buy (new CEO, pipeline rationalized, Insmed deal plugs Dupixent cliff); one org; pc 53.34 > 50d ~43.6; no negative news found | sources: Citigroup (Investing.com 07:41 ET; CNBC 08:21 ET)",
+   "beta60": 0.07,
+   "corr60": 0.04
+  },
+  {
+   "date": "2026-11-30",
+   "time_et": "2026-11-30 11:36 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.547192,
+   "quote_price": 731.37,
+   "fill_price": 731.0043,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "fund SNY from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-11-30",
+   "time_et": "2026-11-30 11:35 ET",
+   "sleeve": "daytrade",
+   "ticker": "WWW",
+   "side": "buy",
+   "shares": 15.277039,
+   "quote_price": 26.17,
+   "fill_price": 26.1831,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "DX v0.5.11 one_filter (waived: two_source) | Argus Hold->Buy PT 30; one org; pc 25.99 > 50d ~20.99; no negative news found | sources: Argus (Briefing.com upgrades calendar 11:18 ET)",
+   "beta60": 1.01,
+   "corr60": 0.42
+  },
+  {
+   "date": "2026-11-30",
+   "time_et": "2026-11-30 11:36 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.547148,
+   "quote_price": 731.43,
+   "fill_price": 731.0643,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "fund WWW from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-11-30",
+   "time_et": "2026-11-30 11:36 ET",
+   "sleeve": "daytrade",
+   "ticker": "PG",
+   "side": "buy",
+   "shares": 2.316876,
+   "quote_price": 172.56,
+   "fill_price": 172.6463,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "DX v0.5.11 one_filter (waived: two_source) | TD Cowen Hold->Buy PT 193, FY28E EPS raised (US retail data: turnaround gaining traction); one org; pc 172.86 > 50d ~157.8; no negative news found | sources: TD Cowen (CNBC 08:21 ET; Briefing.com)",
+   "beta60": -0.06,
+   "corr60": -0.05
+  },
+  {
+   "date": "2026-11-30",
+   "time_et": "2026-11-30 11:36 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.547156,
+   "quote_price": 731.42,
+   "fill_price": 731.0543,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "fund PG from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-11-30",
+   "time_et": "2026-11-30 11:34 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "buy",
+   "shares": 0.259609,
+   "quote_price": 731.14,
+   "fill_price": 731.5056,
+   "notional": 189.91,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "idle sleeve cash held in SPY (v0.5)",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-11-30",
+   "time_et": "2026-11-30 11:00 ET (5-min bar)",
+   "sleeve": "daytrade",
+   "ticker": "DBVT",
+   "side": "sell",
+   "shares": 22.064023,
+   "quote_price": 8.6113,
+   "fill_price": 8.607,
+   "notional": 189.9,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
+   "reason": "DX STOP (5-min bar stop: 5-min bar 11:00 ET low 8.5700 crossed stop 8.6113) [bounce; waived bounce_reversal; small_watch]",
+   "beta60": 0.97,
+   "corr60": 0.3
+  },
   {
    "date": "2026-11-30",
    "time_et": "2026-11-30 10:30 ET",
@@ -4627,138 +4822,61 @@
    "reason": "v0.5.8 contribution contrib-2026-11-11-signals: idle sleeve cash held in SPY",
    "beta60": 1.0,
    "corr60": 1.0
-  },
-  {
-   "date": "2026-11-11",
-   "time_et": "2026-11-11 16:00 ET (post-close contribution)",
-   "sleeve": "signals",
-   "ticker": "CASH",
-   "side": "contribution",
-   "shares": null,
-   "quote_price": null,
-   "fill_price": null,
-   "notional": 9852.34,
-   "fee": 0.0,
-   "price_source": "simulated paper contribution (no broker, no real money)",
-   "reason": "v0.5.8 assessment funding, the owner 2026-11-11 ~17:40 ET (t119u): \"Let's increase to $10k for signals and $10k for trading so we can get a more adequate assessment\"",
-   "beta60": null,
-   "corr60": null
-  },
-  {
-   "date": "2026-11-06",
-   "time_et": "2026-11-06 16:00 ET (daily close)",
-   "sleeve": "earnings",
-   "ticker": "AZO",
-   "side": "buy",
-   "shares": 0.002175,
-   "quote_price": 3216.3501,
-   "fill_price": 3217.9583,
-   "notional": 7.0,
-   "fee": 0.007,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-11-06 16:35 ET",
-   "reason": "J4 run-up: reports 2026-12-08 (not-supplied); last pre-report close 2026-12-07 is 20 trading days after today; buy today's close, sell 2026-12-07 close; 5% of sleeve",
-   "beta60": 0.07,
-   "corr60": 0.03
-  },
-  {
-   "date": "2026-11-06",
-   "time_et": "2026-11-06 16:00 ET (daily close)",
-   "sleeve": "earnings",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.009544,
-   "quote_price": 735.29,
-   "fill_price": 734.9223,
-   "notional": 7.01,
-   "fee": 0.007,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-11-06 16:35 ET",
-   "reason": "fund AZO from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-11-06",
-   "time_et": "2026-11-06 14:32 ET",
-   "sleeve": "signals",
-   "ticker": "ELAN",
-   "side": "buy",
-   "shares": 0.517649,
-   "quote_price": 26.01,
-   "fill_price": 26.023,
-   "notional": 13.47,
-   "fee": 0.0135,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "Q3 adj EPS $0.27 vs $0.21, rev $1.26B vs $1.21B, raised FY; 2 confirmations: (1) company PR https://www.prnewswire.com/news-releases/elanco-animal-health-reports-third-quarter-2026-results-302931566.html (2) Investing.com https://www.investing.com/news/earnings/elanco-animal-health-surges-on-q3-beat-and-raised-guidance-93CH-5007469; above 50d (~26.01 vs ma50 ~23.14); no clearly negative news; slot freed after CACI -8% stop",
-   "beta60": 0.99,
-   "corr60": 0.41
-  },
-  {
-   "date": "2026-11-06",
-   "time_et": "2026-11-06 14:32 ET",
-   "sleeve": "signals",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.018303,
-   "quote_price": 737.83,
-   "fill_price": 737.4611,
-   "notional": 13.5,
-   "fee": 0.0135,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "fund ELAN from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-11-06",
-   "time_et": "2026-11-06 10:31 ET",
-   "sleeve": "signals",
-   "ticker": "SPY",
-   "side": "buy",
-   "shares": 0.018303,
-   "quote_price": 738.34,
-   "fill_price": 738.7092,
-   "notional": 13.52,
-   "fee": 0.0135,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "idle sleeve cash held in SPY (v0.5)",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-11-06",
-   "time_et": "2026-11-06 10:29 ET",
-   "sleeve": "signals",
-   "ticker": "CACI",
-   "side": "sell",
-   "shares": 0.023042,
-   "quote_price": 588.265,
-   "fill_price": 587.9709,
-   "notional": 13.55,
-   "fee": 0.0135,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "STOP (-8%)",
-   "beta60": 0.31,
-   "corr60": 0.13
-  },
-  {
-   "date": "2026-11-05",
-   "time_et": "2026-11-05 14:38 ET",
-   "sleeve": "signals",
-   "ticker": "EPAM",
-   "side": "buy",
-   "shares": 0.081873,
-   "quote_price": 163.25,
-   "fill_price": 163.3316,
-   "notional": 13.37,
-   "fee": 0.0134,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "Signals v0.5.1, 3 independent confirmations, price above 50d (~163 vs ~121): (1) company Q3: revenue $1.426B (+2.3%), non-GAAP EPS $3.51, FY revenue/EPS guide raised, buyback upsized +$1.5B with $500M ASR https://www.prnewswire.com/news-releases/epam-reports-results-for-third-quarter-2026-302930064.html ; (2) Investing.com coverage of beat/guide https://www.investing.com/ ; (3) MarketBeat / analyst: Guggenheim PT 160 Buy, Morgan Stanley PT 140. Slot freed after morning TSLA -8% stop; buy at now quote (intraday).",
-   "beta60": 0.09,
-   "corr60": 0.02
   }
  ],
  "last_fill_date": "2026-11-30",
- "pending_orders": [],
+ "pending_orders": [
+  {
+   "trade_date": "2026-12-01",
+   "fill_at": "open",
+   "sleeve": "fiveday",
+   "ticker": "GMED",
+   "side": "buy",
+   "dollars": 500.32,
+   "shares": null,
+   "reason": "5-DAY v0.5.17 analyst_upgrade | BTIG upgraded GMED Neutral->Buy, PT 85 (10x EV/EBITDA); pc 72.85; 11:35 ET 73.39 +0.73%; found by hourly 11:41 ET (missed at 6AM/8AM) -> next open | sources: BTIG (CNBC 08:21 ET; Briefing.com; GuruFocus 09:50 ET) | found 2026-11-30 11:41 ET"
+  },
+  {
+   "trade_date": "2026-12-01",
+   "fill_at": "open",
+   "sleeve": "fiveday",
+   "ticker": "PG",
+   "side": "buy",
+   "dollars": 500.32,
+   "shares": null,
+   "reason": "5-DAY v0.5.17 analyst_upgrade | TD Cowen upgraded PG Hold->Buy, PT 193, raised FY28E EPS (US retail data shows turnaround); pc 172.86; 11:35 ET 172.57 -0.17%; found by hourly 11:41 ET -> next open | sources: TD Cowen (CNBC 08:21 ET; Briefing.com) | found 2026-11-30 11:41 ET"
+  },
+  {
+   "trade_date": "2026-12-01",
+   "fill_at": "open",
+   "sleeve": "fiveday",
+   "ticker": "MSM",
+   "side": "buy",
+   "dollars": 500.32,
+   "shares": null,
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Baird upgraded MSM Neutral->Outperform, PT 137 (shares -18% from highs on tungsten worries); pc 109.79; 11:30 ET 112.22 +2.21%; found by hourly 11:41 ET -> next open | sources: Robert W. Baird (CNBC 08:21 ET; Briefing.com) | found 2026-11-30 11:41 ET"
+  },
+  {
+   "trade_date": "2026-12-01",
+   "fill_at": "open",
+   "sleeve": "fiveday",
+   "ticker": "WWW",
+   "side": "buy",
+   "dollars": 500.32,
+   "shares": null,
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Argus upgraded WWW Hold->Buy, PT 30; pc 25.99; 11:30 ET 26.12 +0.50%; one source (Briefing listing); found by hourly 11:41 ET -> next open | sources: Argus (Briefing.com upgrades calendar, updated 11:18 ET) | found 2026-11-30 11:41 ET"
+  },
+  {
+   "trade_date": "2026-12-01",
+   "fill_at": "open",
+   "sleeve": "fiveday",
+   "ticker": "SNY",
+   "side": "buy",
+   "dollars": 500.32,
+   "shares": null,
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Citi upgraded SNY Hold->Buy (new CEO, pipeline rationalized, Insmed deal plugs Dupixent cliff; SNY is the acquirer, not a target); pc 53.34; 11:35 ET 53.24 -0.20%; found by hourly 11:41 ET -> next open | sources: Citigroup (Investing.com 07:41 ET; CNBC 08:21 ET) | found 2026-11-30 11:41 ET"
+  }
+ ],
  "skips": [
   {
    "date": "2026-11-30",
@@ -4954,6 +5072,132 @@
   }
  ],
  "signals": [
+  {
+   "date": "2026-11-30",
+   "ticker": "DKS",
+   "signal_type": "price_move_no_news",
+   "source": "GuruFocus (10:45 ET); MetaCap losers list",
+   "sources": [
+    {
+     "url": "https://www.gurufocus.com/news/9230196/dicks-sporting-goods-dks-stock-is-down-64-today-without-company-news"
+    }
+   ],
+   "description": "Hourly 11:35 11-30: DKS -7.7% (151.81, low of day) with no company news/analyst action/filing; gives back part of 11-24 +14.6% beat. No identified shock -> no bounce setup.",
+   "sentiment": "neutral",
+   "prior_close": 164.41,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-11-30 11:35 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "SNY",
+   "signal_type": "analyst_upgrade",
+   "source": "Citigroup (Investing.com 07:41 ET; CNBC 08:21 ET)",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/citi-upgrades-sanofi-insmed-deal-124152322.html"
+    }
+   ],
+   "description": "Hourly 11:35 11-30: Citi Hold->Buy (Insmed deal plugs Dupixent cliff; SNY is acquirer). pc 53.34 > 50d ~43.8. 5-day queued 12-01 open; DX one_filter (two_source) filled 11:36 @53.2266.",
+   "sentiment": "positive",
+   "prior_close": 53.34,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-11-30 11:35 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "WWW",
+   "signal_type": "analyst_upgrade",
+   "source": "Argus (Briefing.com upgrades calendar)",
+   "sources": [
+    {
+     "url": "https://www.briefing.com/Inv/content/Calendar/Updown/upgrade.htm"
+    }
+   ],
+   "description": "Hourly 11:35 11-30: Argus Hold->Buy PT 30. pc 25.99 > 50d ~21.1. 5-day queued 12-01 open; DX one_filter (two_source) filled 11:36 @26.1831.",
+   "sentiment": "positive",
+   "prior_close": 25.99,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-11-30 11:35 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "MSM",
+   "signal_type": "analyst_upgrade",
+   "source": "Robert W. Baird (CNBC 08:21 ET; Briefing.com)",
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html"
+    }
+   ],
+   "description": "Hourly 11:35 11-30: Baird Neutral->Outperform PT 137. pc 109.79 < 50d ~120.5; 11:30 112.22 +2.21%. 5-day queued 12-01 open; DX not eligible (two_source + ma50).",
+   "sentiment": "positive",
+   "prior_close": 109.79,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-11-30 11:35 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "PG",
+   "signal_type": "analyst_upgrade",
+   "source": "TD Cowen (CNBC 08:21 ET; Briefing.com)",
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html"
+    }
+   ],
+   "description": "Hourly 11:35 11-30: TD Cowen Hold->Buy PT 193, FY28E EPS raised. pc 172.86 > 50d ~158.9. 5-day queued 12-01 open; DX one_filter (two_source) filled 11:36 @172.6463.",
+   "sentiment": "positive",
+   "prior_close": 172.86,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-11-30 11:35 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "GMED",
+   "signal_type": "analyst_upgrade",
+   "source": "BTIG (CNBC 08:21 ET; Briefing.com; GuruFocus)",
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html"
+    }
+   ],
+   "description": "Hourly 11:35 11-30: BTIG Neutral->Buy PT 85 (10x EV/EBITDA). pc 72.85 < 50d ~75.7; 11:30 73.39 +0.73%. Missed at 6AM/8AM. 5-day queued for 12-01 open; DX not eligible (two_source + ma50).",
+   "sentiment": "positive",
+   "prior_close": 72.85,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-11-30 11:35 ET"
+  },
   {
    "date": "2026-11-30",
    "ticker": "AVGO",
@@ -5895,132 +6139,6 @@
    "corr60": -0.24,
    "beta_asof": "2026-11-19",
    "found_at": "2026-11-23 07:58:00-05:00"
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "signal_type": "exec_news",
-   "source": "Fox Business 02:48 ET; Yahoo Finance 11-22 23:13 ET; The National; CNBC 04:17 ET",
-   "sources": [
-    {
-     "url": "https://finance.yahoo.com/markets/stocks/articles/trump-throws-weight-behind-jensen-041337724.html"
-    }
-   ],
-   "description": "6AM 11-23: Trump (Truth Social, Sun) urged Nvidia board to rehire Jensen Huang; board chair Harvey Jones has said no; FBI/Congress chip-diversion probes continue (Bessent, DNI Clayton). NVDA PM 136.10 +8.42% after -23% week. AI semis all up >=50% of NVDA move (no sympathy); most held names cross-sleeve blocked. Context only.",
-   "sentiment": "positive",
-   "prior_close": 125.53,
-   "ret_1d": 0.315,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 1.6,
-   "corr60": 0.56,
-   "beta_asof": "2026-11-17",
-   "found_at": "2026-11-23 05:52:00-05:00"
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "ZS",
-   "signal_type": "m_and_a_target",
-   "source": "CrowdStrike/Zscaler joint PR (BusinessWire); Zscaler Q1 FY27 PR (GlobeNewswire 05:30 ET)",
-   "sources": [
-    {
-     "url": "https://www.businesswire.com/news/home/20261123522174/en/CrowdStrike-to-Acquire-Zscaler-Bringing-Network-Security-and-Zero-Trust-to-the-Falcon-Platform"
-    }
-   ],
-   "description": "6AM 11-23: ZS to be acquired by CRWD, 1.135 CRWD/sh (implied $260.41 at 11-20 CRWD close; ~239.65 at CRWD PM 211.15). Q1 FY27 rev +20%, ARR +21%. PM 216.00 +10.87%. Deal-pinned; no written setup (gap >3%, pc < 50d 212.42). Context only.",
-   "sentiment": "positive",
-   "prior_close": 194.82,
-   "ret_1d": 0.177,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 1.31,
-   "corr60": 0.3,
-   "beta_asof": "2026-11-19",
-   "found_at": "2026-11-23 05:52:00-05:00"
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "CRWD",
-   "signal_type": "m_and_a_acquirer",
-   "source": "CrowdStrike/Zscaler joint PR (BusinessWire) + CRWD Q3 FY27 PR; Seeking Alpha 05:35 ET; Reuters",
-   "sources": [
-    {
-     "url": "https://www.businesswire.com/news/home/20261123522174/en/CrowdStrike-to-Acquire-Zscaler-Bringing-Network-Security-and-Zero-Trust-to-the-Falcon-Platform"
-    }
-   ],
-   "description": "6AM 11-23: CRWD to acquire ZS all-stock (1.135 CRWD/ZS, ~$43.9B EV, 34% premium, CRWD holders 84.1%); Q3 FY27 reported early: rev $1.583B +28%, ARR $6.26B +27%, NNARR $419.2M +58%, FY27 NNARR growth guide raised to ~45%. Joint call 08:00 ET. PM 211.15 -7.97% (05:51). Mixed: strong print vs dilution. Bounce blocked (Earnings lot ~-16% >10%).",
-   "sentiment": "mixed",
-   "prior_close": 229.44,
-   "ret_1d": -0.089,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 1.76,
-   "corr60": 0.37,
-   "beta_asof": "2026-11-19",
-   "found_at": "2026-11-23 05:52:00-05:00"
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "ZBH",
-   "signal_type": "analyst_upgrade",
-   "source": "Jefferies (Investing.com ~03:50 ET; relays TheFly/TipRanks, StreetInsider, Rallies = same note)",
-   "sources": [
-    {
-     "url": "https://www.investing.com/news/analyst-ratings/jefferies-upgrades-zimmer-biomet-stock-rating-on-valuation-growth-outlook-93CH-5044600"
-    }
-   ],
-   "description": "6AM 11-23: Jefferies (Matthew Taylor) Hold->Buy PT 120->125 (pullback entry, repeated 2026 guide raises, innovation). Single org. pc 101.10 > 50d 96.50 (+4.77%); PM 102.84 +1.72% (05:05); ATR14 4.04%. DX one_filter (waived two_source) $250 queued at open.",
-   "sentiment": "positive",
-   "prior_close": 101.1,
-   "ret_1d": 0.048,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 0.84,
-   "corr60": 0.32,
-   "beta_asof": "2026-11-16",
-   "found_at": "2026-11-23 05:52:00-05:00"
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "DG",
-   "signal_type": "analyst_upgrade",
-   "source": "Piper Sandler (Investing.com ~03:54 ET; relays TheFly/TipRanks, StreetInsider, Rallies = same note)",
-   "sources": [
-    {
-     "url": "https://www.investing.com/news/analyst-ratings/piper-sandler-upgrades-dollar-general-stock-rating-on-margin-outlook-93CH-5044704"
-    }
-   ],
-   "description": "6AM 11-23: Piper Sandler (Peter Keith) Neutral->Overweight PT 123->170 (high-teens EPS CAGR, comps ~3%, margin to 6-7% by 2028-29). Single org (no 2nd found 05:52). pc 130.53 > 50d 129.00 (+1.19%); PM 133.30 +2.12% (04:11, 3 bars stale); ATR14 3.81%. Earnings Dec 3 pre. DX one_filter (waived two_source) $250 queued at open.",
-   "sentiment": "positive",
-   "prior_close": 130.53,
-   "ret_1d": 0.028,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 0.41,
-   "corr60": 0.17,
-   "beta_asof": "2026-11-19",
-   "found_at": "2026-11-23 05:52:00-05:00"
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "SNDK",
-   "signal_type": "negative_news",
-   "source": "Yahoo Finance 07:20 ET (TrendForce NAND outlook); Sandisk 8-K 11-19 (8:1 split)",
-   "sources": [
-    {
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slide-anthropic-shares-122004660.html"
-    }
-   ],
-   "description": "8AM 11-20: TrendForce warned NAND prices could weaken in 2027 (Chinese cloud order cuts). 8-for-1 split effective after 11-19 close; Yahoo history split-adjusted (pc 94.395 = 755.16/8); ledger mom-SNDK lot NOT adjusted. PM 87.92 -6.86% (07:49). Bounce watch dropped (thesis-relevant negative news + cross-sleeve block: Momentum lot ~-40%).",
-   "sentiment": "negative",
-   "prior_close": 94.395,
-   "ret_1d": null,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 3.69,
-   "corr60": 0.61,
-   "beta_asof": "2026-11-18",
-   "found_at": "2026-11-20 07:53:00-05:00"
   }
  ],
  "shadow_tests": [
@@ -9235,6 +9353,162 @@
  "alerts": [
   {
    "date": "2026-11-30",
+   "text": "PAPER TRADE 2026-11-30 | sleeve daytrade | BUY 7.515039 SNY @ $53.2266 (quote $53.2000 at 2026-11-30 11:36 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.1 | DX v0.5.11 one_filter (waived: two_source) | Citi Hold->Buy (new CEO, pipeline rationalized, Insmed deal plugs Dupixent cliff); one org; pc 53.34 > 50d ~43.6; no negative news found | sources: Citigroup (Investing.com 07:41 ET; CNBC 08:21 ET)"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "PAPER TRADE 2026-11-30 | sleeve daytrade | SELL 0.547192 SPY @ $731.0043 (quote $731.3700 at 2026-11-30 11:36 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund SNY from idle SPY"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "--- dx stock run 2026-11-30 11:36 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "PAPER TRADE 2026-11-30 | sleeve daytrade | BUY 15.277039 WWW @ $26.1831 (quote $26.1700 at 2026-11-30 11:35 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | DX v0.5.11 one_filter (waived: two_source) | Argus Hold->Buy PT 30; one org; pc 25.99 > 50d ~20.99; no negative news found | sources: Argus (Briefing.com upgrades calendar 11:18 ET)"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "PAPER TRADE 2026-11-30 | sleeve daytrade | SELL 0.547148 SPY @ $731.0643 (quote $731.4300 at 2026-11-30 11:36 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund WWW from idle SPY"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "--- dx stock run 2026-11-30 11:36 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "PAPER TRADE 2026-11-30 | sleeve daytrade | BUY 2.316876 PG @ $172.6463 (quote $172.5600 at 2026-11-30 11:36 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta -0.1 | DX v0.5.11 one_filter (waived: two_source) | TD Cowen Hold->Buy PT 193, FY28E EPS raised (US retail data: turnaround gaining traction); one org; pc 172.86 > 50d ~157.8; no negative news found | sources: TD Cowen (CNBC 08:21 ET; Briefing.com)"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "PAPER TRADE 2026-11-30 | sleeve daytrade | SELL 0.547156 SPY @ $731.0543 (quote $731.4200 at 2026-11-30 11:36 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund PG from idle SPY"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "--- dx stock run 2026-11-30 11:36 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve fiveday | BUY SNY $500.32 | reason: 5-DAY v0.5.17 analyst_upgrade | Citi upgraded SNY Hold->Buy (new CEO, pipeline rationalized, Insmed deal plugs Dupixent cliff; SNY is the acquirer, not a target); pc 53.34; 11:35 ET 53.24 -0.20%; found by hourly 11:41 ET -> next open | sources: Citigroup (Investing.com 07:41 ET; CNBC 08:21 ET) | found 2026-11-30 11:41 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "--- fiveday enter run 2026-11-30 11:35 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve fiveday | BUY WWW $500.32 | reason: 5-DAY v0.5.17 analyst_upgrade | Argus upgraded WWW Hold->Buy, PT 30; pc 25.99; 11:30 ET 26.12 +0.50%; one source (Briefing listing); found by hourly 11:41 ET -> next open | sources: Argus (Briefing.com upgrades calendar, updated 11:18 ET) | found 2026-11-30 11:41 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "--- fiveday enter run 2026-11-30 11:35 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve fiveday | BUY MSM $500.32 | reason: 5-DAY v0.5.17 analyst_upgrade | Baird upgraded MSM Neutral->Outperform, PT 137 (shares -18% from highs on tungsten worries); pc 109.79; 11:30 ET 112.22 +2.21%; found by hourly 11:41 ET -> next open | sources: Robert W. Baird (CNBC 08:21 ET; Briefing.com) | found 2026-11-30 11:41 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "--- fiveday enter run 2026-11-30 11:35 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve fiveday | BUY PG $500.32 | reason: 5-DAY v0.5.17 analyst_upgrade | TD Cowen upgraded PG Hold->Buy, PT 193, raised FY28E EPS (US retail data shows turnaround); pc 172.86; 11:35 ET 172.57 -0.17%; found by hourly 11:41 ET -> next open | sources: TD Cowen (CNBC 08:21 ET; Briefing.com) | found 2026-11-30 11:41 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "--- fiveday enter run 2026-11-30 11:35 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve fiveday | BUY GMED $500.32 | reason: 5-DAY v0.5.17 analyst_upgrade | BTIG upgraded GMED Neutral->Buy, PT 85 (10x EV/EBITDA); pc 72.85; 11:35 ET 73.39 +0.73%; found by hourly 11:41 ET (missed at 6AM/8AM) -> next open | sources: BTIG (CNBC 08:21 ET; Briefing.com; GuruFocus 09:50 ET) | found 2026-11-30 11:41 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "--- fiveday enter run 2026-11-30 11:35 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 LITE +5.03% vs prior close, +1.06% vs open (last 540.5000 at 2026-11-30 11:34 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 11-30 10:02 ET: Applied Optoelectronics Is Up 31% in a Week. Can AAOI Stock Get Back to $80? <https://finance.yahoo.com/markets/stocks/articles/applied-optoelectronics-31-week-aaoi-150257449.html> || Barrons.com 11-30 09:48 ET: Why SpaceX Stock Is Missing Out On the AI Rebound <https://finance.yahoo.com/m/6c7a7ac0-e966-3020-a442-28fa1e2ca2f0/why-spacex-stock-is-missing.html> || TIKR 11-30 09:38 ET: 6 Big Funds Sold Marvell Last Quarter. Should You Follow Them Before Earnings? <https://finance.yahoo.com/markets/stocks/articles/6-big-funds-sold-marvell-143856588.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 KNTK -5.20% vs prior close, +1.71% vs open (last 56.6500 at 2026-11-30 11:33 ET; signal_log 2026-11-27 mna_report; signal_log 2026-11-30 mna_definitive_target) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MarketBeat 11-30 11:12 ET: Targa Resources Strikes $13.3 Billion Kinetik Deal to Expand Permian Reach <https://finance.yahoo.com/energy/articles/targa-resources-strikes-13-3-161233015.html> || Exec Edge 11-30 10:12 ET: Vinson & Elkins Advises Kinetik Holdings in $13.3B Sale to Targa Resources <https://finance.yahoo.com/energy/articles/vinson-elkins-advises-kinetik-holdings-151215412.html> || MT Newswires 11-30 09:35 ET: Targa Resources to Acquire Kinetik in $13.3 Billion Deal <https://finance.yahoo.com/energy/articles/targa-resources-acquire-kinetik-13-143528794.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 SMTC +6.01% vs prior close, +1.52% vs open (last 103.2100 at 2026-11-30 11:34 ET; signal_log 2026-11-24 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 MU +6.37% vs prior close, +1.96% vs open (last 688.1700 at 2026-11-30 11:34 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 TER +7.11% vs prior close, +4.39% vs open (last 238.8200 at 2026-11-30 11:34 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 CRWD +7.19% vs prior close, +4.68% vs open (last 232.8170 at 2026-11-30 11:34 ET; signal_log 2026-11-23 m_and_a_acquirer; signal_log 2026-11-24 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investor's Business Daily 11-30 10:52 ET: Cybersecurity Stocks: Internet Rumors Swirl Over AI, RSA Encryption <https://finance.yahoo.com/m/e28519d4-fa8c-3ca4-820c-e64a8aed2106/cybersecurity-stocks%3A.html> || Zacks 11-30 10:11 ET: OKTA Gears Up to Report Q3 Earnings: Should You Buy the Stock? <https://finance.yahoo.com/markets/stocks/articles/okta-gears-report-q3-earnings-151100934.html> || TIKR 11-30 10:04 ET: Vercel\u2019s CEO Says \u201cMy Main Customer Is an Agent.\u201d That\u2019s the Bet Behind CrowdStrike\u2019s $43.9 Billion Zscaler Deal <https://finance.yahoo.com/markets/stocks/articles/vercel-ceo-says-main-customer-150457924.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 BE +7.39% vs prior close, +4.10% vs open (last 175.0600 at 2026-11-30 11:34 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 11-30 11:08 ET: IREN Soars 8% as Aschenbrenner Letter Says Market Prices Little Beyond \u201cContracts Already Signed\u201d <https://finance.yahoo.com/markets/stocks/articles/iren-soars-8-aschenbrenner-letter-160805613.html> || Barrons.com 11-30 10:46 ET: Bloom Energy Stock Is on Sale After Its Plunge. Wall Street Is Ready to Pounce. <https://finance.yahoo.com/m/7a26c2a7-fce6-3790-ba72-131fa4595479/bloom-energy-stock-is-on-sale.html> || Trefis 11-30 09:56 ET: Does Friday's Gain Matter For Bloom Energy Stock? <https://finance.yahoo.com/markets/stocks/articles/does-fridays-gain-matter-bloom-145620435.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 DKS -7.54% vs prior close, -6.61% vs open (last 152.0100 at 2026-11-30 11:34 ET; signal_log 2026-11-24 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Stocktwits 11-30 03:44 ET: Consumer ETFs Wrapped Up A Green Week As ANF, KSS, DKS Lead Gains: URBN, BJ, MTN Lag <https://finance.yahoo.com/markets/stocks/articles/consumer-etfs-wrapped-green-week-084441555.html> || Simply Wall St. 11-29 07:09 ET: Does DICK'S Sporting Goods (DKS) Collegiate Apparel Launch Change Its Growth Story? <https://finance.yahoo.com/markets/stocks/articles/does-dicks-sporting-goods-dks-120956956.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 ZS +7.79% vs prior close, +5.53% vs open (last 258.1550 at 2026-11-30 11:34 ET; signal_log 2026-11-23 m_and_a_target; signal_log 2026-11-30 analyst_downgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 VSAT +8.27% vs prior close, +2.63% vs open (last 69.9450 at 2026-11-30 11:33 ET; signal_log 2026-11-30 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 COHR +8.52% vs prior close, +4.68% vs open (last 242.8500 at 2026-11-30 11:34 ET; signal_log 2026-11-27 insider_buy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 11-30 10:02 ET: Applied Optoelectronics Is Up 31% in a Week. Can AAOI Stock Get Back to $80? <https://finance.yahoo.com/markets/stocks/articles/applied-optoelectronics-31-week-aaoi-150257449.html> || Trefis 11-30 09:41 ET: What Is Driving Coherent Stock? <https://finance.yahoo.com/markets/stocks/articles/driving-coherent-stock-144138548.html> || Zacks 11-30 09:39 ET: Here's Why Investors Should Hold GDOT Stock in Their Portfolios Now <https://finance.yahoo.com/markets/stocks/articles/heres-why-investors-hold-gdot-143900736.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 WDC +8.61% vs prior close, +2.08% vs open (last 317.2550 at 2026-11-30 11:34 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 STX +9.09% vs prior close, +2.39% vs open (last 555.9850 at 2026-11-30 11:34 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 ASTS +9.65% vs prior close, +9.08% vs open (last 29.4400 at 2026-11-30 11:34 ET; held (fiveday); signal_log 2026-11-30 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 11-30 10:21 ET: AST SpaceMobile Soars 9% on Barclays Upgrade as Spectrum Value Becomes \u201cAn Increasing Element\u201d <https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-soars-9-barclays-152133058.html> || TIKR 11-30 09:22 ET: Brad Gerstner Cut His SpaceX Stake 41% Last Quarter, Yet He Sees \u201cVery Fast Diffusion, Very High Penetration\u201d <https://finance.yahoo.com/markets/stocks/articles/brad-gerstner-cut-spacex-stake-142201226.html> || 24/7 Wall St. 11-30 09:17 ET: AST SpaceMobile Just Dropped 36% in a Month: Should You Buy or Sell ASTS Stock After the Barclays Upgrade and Price Target Cut to $30? <https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-just-dropped-36-141712914.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 DBVT -14.88% vs prior close, +11.01% vs open (last 8.8700 at 2026-11-30 11:34 ET; signal_log 2026-11-30 fda_review_timing) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Benzinga 11-30 10:08 ET: DBV Technologies Faces Longer Wait For Viaskin Peanut Patch Approval Decision Under Standard Review Timeline (UPDATED) <https://finance.yahoo.com/healthcare/articles/dbv-technologies-faces-longer-wait-150843061.html> || Stocktwits 11-30 07:02 ET: DBV Technologies Secures FDA Review For Peanut Allergy Patch, But DBVT Stock Slides 25% \u2014 Here\u2019s Why <https://finance.yahoo.com/healthcare/articles/dbv-technologies-secures-fda-review-120252562.html> || Investing.com 11-30 04:40 ET: DBV Technologies shares plunge as FDA sets standard review for allergy patch <https://finance.yahoo.com/healthcare/articles/dbv-technologies-shares-plunge-fda-094013513.html>"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "MOVER 2026-11-30 SLGL +185.65% vs prior close, -9.80% vs open (last 156.4800 at 2026-11-30 11:34 ET; signal_log 2026-11-30 clinical_trial_positive) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "--- movers run 2026-11-30 11:34 ET"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "PAPER TRADE 2026-11-30 | sleeve daytrade | BUY 0.259609 SPY @ $731.5056 (quote $731.1400 at 2026-11-30 11:34 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $189.91, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "PAPER TRADE 2026-11-30 | sleeve daytrade | SELL 22.064023 DBVT @ $8.6070 (quote $8.6113 at 2026-11-30 11:00 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $189.90, fee $0.00 (0.00%) | beta 1.0 | DX STOP (5-min bar stop: 5-min bar 11:00 ET low 8.5700 crossed stop 8.6113) [bounce; waived bounce_reversal; small_watch]"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "--- intraday run 2026-11-30 11:34 ET"
+  },
+  {
+   "date": "2026-11-30",
    "text": "PAPER TRADE 2026-11-30 | sleeve daytrade | BUY 22.064023 DBVT @ $9.0645 (quote $9.0600 at 2026-11-30 10:30 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.0 | DX v0.5.11 bounce (waived: bounce_reversal) [small_watch v0.5.17] | v0.5.17 small_watch bounce (6AM watch #1): FDA accepted Viaskin Peanut BLA, standard review PDUFA 9/29/27 (not a rejection). 10:30 ET 9.06 -13.05% vs pc 10.42, +13.4% vs open 7.99; 09:30-09:45 low 7.99, later lows >=8.76 (higher low); vol ~343k by 10:25 vs 316k 20d avg; VWAP ~8.54. No new financing news found 10:35 ET (runway into Q3 2027 per prior disclosure, Stocktwits). Reviewers split 3 include / 3 UNKNOWN (6AM). Illiquid ADV ~$3.2M. | sources: DBV Technologies PR: https://dbv-technologies.com/press_releases/dbv-technologies-announces-fda-acceptance-of-biologics-license-application-for-the-viaskin-peanut-patch-in-children-aged-4-through-7-years/ ; Investing.com: https://www.investing.com/news/stock-market-news/dbv-technologies-shares-plunge-as-fda-sets-standard-review-for-allergy-patch-5055176"
   },
   {
@@ -9676,162 +9950,6 @@
   {
    "date": "2026-11-27",
    "text": "MOVER 2026-11-27 COHR +10.46% vs prior close, +2.62% vs open (last 216.7060 at 2026-11-27 10:33 ET; signal_log 2026-11-27 insider_buy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 11-27 09:57 ET: Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck <https://finance.yahoo.com/markets/article/chip-stocks-lead-a-black-friday-rally-but-nvidia-misses-out-alphacheck-145727185.html> || Insider Monkey 11-26 23:07 ET: Coherent Targets $250 Million in Quarterly PhotonLink Sales. Can Capacity Keep Up? <https://finance.yahoo.com/technology/articles/coherent-targets-250-million-quarterly-040735182.html> || 24/7 Wall St. 11-26 12:22 ET: Coherent\u2019s Director Has Now Bought $50 Million of COHR Stock in 3 Trading Days <https://finance.yahoo.com/markets/stocks/articles/coherent-director-now-bought-50-172222627.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 ALVO -14.37% vs prior close, -4.63% vs open (last 3.6050 at 2026-11-27 10:33 ET; signal_log 2026-11-27 legal_injunction) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GuruFocus.com 11-27 10:00 ET: Alvotech (ALVO) Stock Is Down 10.8% Today Without Company News <https://finance.yahoo.com/markets/stocks/articles/alvotech-alvo-stock-down-10-150033325.html> || MT Newswires 11-27 09:16 ET: Sector Update: Healthcare Stocks Edge Higher Pre-Bell Friday <https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-edge-higher-141614909.html> || Benzinga 11-27 08:10 ET: Janssen Injunction Delays Alvotech\u2019s US Biosimilar Rollout <https://finance.yahoo.com/healthcare/articles/janssen-injunction-delays-alvotech-us-131049006.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "MOVER 2026-11-27 VERA +15.12% vs prior close, -0.47% vs open (last 33.9600 at 2026-11-27 10:32 ET; signal_log 2026-11-27 sympathy_readthrough) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GuruFocus.com 11-27 09:30 ET: Vertex Stock Drops After FDA Delays Rival Drug. Why Vera Therapeutics Is Soaring <https://finance.yahoo.com/markets/stocks/articles/vertex-stock-drops-fda-delays-143053529.html> || Investor's Business Daily 11-27 09:04 ET: Vertex Pharmaceuticals Plunges On FDA Delay. It Could Have Been Worse. <https://finance.yahoo.com/m/5642b5d4-503b-31eb-973c-cedf5e23fe70/vertex-pharmaceuticals.html> || GuruFocus.com 11-27 08:30 ET: Vera Therapeutics (VERA) Stock Jumps 16.4% Premarket: No Company News <https://finance.yahoo.com/markets/stocks/articles/vera-therapeutics-vera-stock-jumps-133018816.html>"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "--- movers run 2026-11-27 10:33 ET"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "PAPER TRADE 2026-11-27 | sleeve daytrade | BUY 0.365191 SPY @ $723.3715 (quote $723.0100 at 2026-11-27 10:32 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $264.17, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "PAPER TRADE 2026-11-27 | sleeve daytrade | SELL 1.878760 DG @ $140.6081 (quote $140.6784 at 2026-11-27 09:30 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $264.17, fee $0.00 (0.00%) | beta 0.5 | DX TARGET (5-min bar target: 5-min bar 09:30 ET high 141.8900 crossed target 140.6784) [one_filter; waived two_source]"
-  },
-  {
-   "date": "2026-11-27",
-   "text": "--- intraday run 2026-11-27 10:32 ET"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "FEED PUSH 2026-11-25 close: first push sent a truncated latest.json (83,611 of 351,791 chars; my error); corrected push needs approval, card expired"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "EQUITY 2026-11-25 close: total $19,699.77 vs SPY-equivalent $19,655.43 | core $375.53 (-6.12% vs SPY -6.12%), momentum $106.89 (-28.74% vs SPY -6.12%), dividend $140.83 (-6.12% vs SPY -6.12%), earnings $138.10 (-7.93% vs SPY -6.12%), signals $9,430.79 (-7.16% vs SPY -6.16%), daytrade $9,507.63 (-4.92% vs SPY -5.72%) | contribution-aware: account TWR -7.82% vs SPY -6.16% (-1.66 pts), net contributions $19,852.34"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "PAPER TRADE 2026-11-25 | sleeve daytrade | BUY 0.568400 SPY @ $717.0584 (quote $716.7000 at 2026-11-25 16:00 ET (daily close), Yahoo Finance chart endpoint, 1d bar close, fetched 2026-11-25 16:41 ET; +/-0.05% slippage) | notional $407.58, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "PAPER TRADE 2026-11-25 | sleeve daytrade | SELL 2.367783 TGT @ $172.1339 (quote $172.2200 at 2026-11-25 16:00 ET (daily close), Yahoo Finance chart endpoint, 1d bar close, fetched 2026-11-25 16:41 ET; +/-0.05% slippage) | notional $407.58, fee $0.00 (0.00%) | beta 0.4 | DX TIME STOP (5 trading days) [one_filter; waived two_source]"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "--- close run 2026-11-25 16:41 ET"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 DE +3.14% vs prior close, +7.66% vs open (last 633.0300 at 2026-11-25 11:32 ET; signal_log 2026-11-25 earnings_guidance_miss) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Coinspeaker 11-25 11:24 ET: Tether Gold Under Pressure: Bitcoin and Gold Losses Erase 70% of USDT\u2019s Cushion <https://finance.yahoo.com/markets/crypto/articles/tether-gold-under-pressure-bitcoin-162406301.html> || MT Newswires 11-25 11:01 ET: Inventus Mining to Begin Processing 10,000-Tonne Pardo Bulk Sample Following Approval <https://finance.yahoo.com/markets/commodities/articles/inventus-mining-begin-processing-10-160126158.html> || 24/7 Wall St. 11-25 10:56 ET: Stock Market Today: Huangover Is Causing Headache for Tech Stocks <https://finance.yahoo.com/markets/stocks/articles/stock-market-today-huangover-causing-155642565.html>"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 J -5.31% vs prior close, -3.50% vs open (last 143.9100 at 2026-11-25 11:32 ET; held (signals); signal_log 2026-11-24 analyst_pt_raise; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GuruFocus.com 11-25 10:30 ET: Jacobs (J) Stock Is Down 5.7% Today: AI-Led Market Selloff <https://finance.yahoo.com/markets/stocks/articles/jacobs-j-stock-down-5-153018697.html> || MT Newswires 11-25 07:48 ET: Argus Adjusts Price Target on Jacobs Solutions to $180 From $170 <https://finance.yahoo.com/markets/stocks/articles/argus-adjusts-price-target-jacobs-124823590.html> || Motley Fool 11-25 01:18 ET: Jacobs Solutions: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/jacobs-solutions-3-key-takeaways-061818631.html>"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 P -5.35% vs prior close, +1.27% vs open (last 87.2650 at 2026-11-25 11:32 ET; signal_log 2026-11-19 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 TSLA -5.53% vs prior close, -1.84% vs open (last 363.4200 at 2026-11-25 11:32 ET; signal_log 2026-11-20 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 MRNA -5.85% vs prior close, -3.87% vs open (last 214.0800 at 2026-11-25 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 ZS -6.08% vs prior close, -1.66% vs open (last 217.5400 at 2026-11-25 11:32 ET; signal_log 2026-11-23 m_and_a_target) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 CRWD -6.35% vs prior close, -2.01% vs open (last 197.4650 at 2026-11-25 11:32 ET; held (earnings); signal_log 2026-11-23 m_and_a_acquirer; signal_log 2026-11-24 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 11-25 10:51 ET: Palo Alto Networks Soars 11% in a Week on Cyberattack Fears and a Guidance Hike: \u201cAn Unprecedented Threat Environment\u201d <https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-soars-11-155127961.html> || 24/7 Wall St. 11-25 10:33 ET: Prediction: This Company\u2019s Future Could Look Very Different by the End of 2028 <https://finance.yahoo.com/markets/stocks/articles/prediction-company-future-could-look-153309582.html> || Simply Wall St. 11-25 08:07 ET: Cloudflare (NET) Stock Trades Rich Against Its Sales Base <https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-stock-trades-rich-130739854.html>"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 DELL -7.00% vs prior close, +2.63% vs open (last 274.6100 at 2026-11-25 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 11-25 11:20 ET: Dell Technologies' Stable Demand, AI Orders Position It for Revenue Growth, RBC Says <https://finance.yahoo.com/technology/ai/articles/dell-technologies-apos-stable-demand-162010967.html> || MT Newswires 11-25 11:02 ET: Dell's Strong Q3 Overshadowed by Data Center Buildout Delays, Neocloud Exposure, BofA Says <https://finance.yahoo.com/markets/stocks/articles/dell-apos-strong-q3-overshadowed-160252447.html> || Trefis 11-25 11:00 ET: Own Dell Or HPE? HPE Wins On Cash <https://finance.yahoo.com/markets/stocks/articles/own-dell-hpe-hpe-wins-160002802.html>"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 NVDA -8.62% vs prior close, -1.41% vs open (last 141.9900 at 2026-11-25 11:32 ET; signal_log 2026-11-20 regulatory; signal_log 2026-11-23 exec_news) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 INTC -9.09% vs prior close, -4.26% vs open (last 49.8200 at 2026-11-25 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GuruFocus.com 11-25 10:46 ET: Broadcom Stocks Slide 6.86% as AI Chip Selloff Deepens <https://finance.yahoo.com/technology/ai/articles/broadcom-stocks-slide-6-86-154631717.html> || GuruFocus.com 11-25 10:45 ET: Ambiq Micro (AMBQ) Stock Is Down 11.7% Today: Chip Stocks Slide on AI Spending Fears <https://finance.yahoo.com/markets/stocks/articles/ambiq-micro-ambq-stock-down-154517493.html> || Yahoo Finance 11-25 10:31 ET: The $2 trillion chip rally is getting wiped out \u2014 here's what history says comes next <https://finance.yahoo.com/markets/article/the-2-trillion-chip-rally-is-getting-wiped-out--heres-what-history-says-comes-next-145306996.html>"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 TER -9.29% vs prior close, -2.51% vs open (last 193.4200 at 2026-11-25 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 STX -9.42% vs prior close, -3.80% vs open (last 437.0300 at 2026-11-25 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 MRVL -9.45% vs prior close, -2.85% vs open (last 119.1400 at 2026-11-25 11:32 ET; held (earnings); held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 AMD -9.54% vs prior close, -2.35% vs open (last 373.8400 at 2026-11-25 11:32 ET; held (momentum); signal_log 2026-11-19 short_report; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 11-25 11:18 ET: Without an Anthropic Rally, \u201cThere Will Be No OpenAI.\u201d AMD Is the Real Loser <https://finance.yahoo.com/markets/stocks/articles/without-anthropic-rally-no-openai-161836693.html> || TIKR 11-25 10:57 ET: CNBC\u2019s David Faber Says \u201cAMD Is Taking Clients.\u201d SemiAnalysis Has Its MI355X Beating Nvidia\u2019s B200 on Cost <https://finance.yahoo.com/markets/stocks/articles/cnbc-david-faber-says-amd-155744329.html> || GuruFocus.com 11-25 10:49 ET: AMD Stocks Plunge 9.74% as Chip Rout and Tariff Threat Collide <https://finance.yahoo.com/markets/stocks/articles/amd-stocks-plunge-9-74-154902897.html>"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 WDC -9.71% vs prior close, -3.73% vs open (last 247.3400 at 2026-11-25 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 LITE -10.51% vs prior close, -3.02% vs open (last 435.9200 at 2026-11-25 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 BE -11.74% vs prior close, -4.67% vs open (last 138.0500 at 2026-11-25 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 11-25 10:55 ET: Bloom Energy Tumbles 11% Despite Morgan Stanley Reiterating $335 Target; FuelCell Energy Drops 7%, Plug Power Falls 6% <https://finance.yahoo.com/markets/stocks/articles/bloom-energy-tumbles-11-despite-155537561.html> || Business Wire 11-25 10:12 ET: Bloom Energy Joins Nashville Firefighters to Support Local Students and Families Ahead of Tennessee-Vanderbilt Matchup <https://finance.yahoo.com/energy/articles/bloom-energy-joins-nashville-firefighters-151200024.html> || GuruFocus.com 11-25 06:05 ET: Invesco S&P 500 High Beta (SPHB) Buys $13.4 Million More Bloom Energy on Monday <https://finance.yahoo.com/markets/stocks/articles/invesco-p-500-high-beta-110539855.html>"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 MU -12.01% vs prior close, -3.61% vs open (last 554.1500 at 2026-11-25 11:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 NTNX -19.63% vs prior close, -4.09% vs open (last 43.8750 at 2026-11-25 11:32 ET; signal_log 2026-11-25 earnings_mixed) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 AMBA -19.97% vs prior close, +5.75% vs open (last 35.5900 at 2026-11-25 11:32 ET; signal_log 2026-11-25 guidance_cut) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 11-25 11:14 ET: Ambarella Facing Broader Memory Squeeze, BofA Securities Says <https://finance.yahoo.com/markets/stocks/articles/ambarella-facing-broader-memory-squeeze-161442572.html> || 24/7 Wall St. 11-25 11:07 ET: The Memory Shortage Has a New Victim: Ambarella Stock Crashes 37% <https://finance.yahoo.com/markets/stocks/articles/memory-shortage-victim-ambarella-stock-160746527.html> || Stocktwits 11-25 10:53 ET: AMBA Stock Hits 8-Year Low As AI Memory Crunch Guts Guidance, Sparks Downgrades <https://finance.yahoo.com/markets/stocks/articles/amba-stock-hits-8-low-155301642.html>"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 SNDK -28.22% vs prior close, -4.98% vs open (last 67.7600 at 2026-11-25 11:32 ET; held (momentum); signal_log 2026-11-20 negative_news; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "--- movers run 2026-11-25 11:32 ET"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 DE +2.75% vs prior close, +7.25% vs open (last 630.6300 at 2026-11-25 10:34 ET; signal_log 2026-11-25 earnings_guidance_miss) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TMX Newsfile 11-25 10:13 ET: CEO.CA's Inside the Boardroom: Dryden Gold Hits Gold in Every Hole at Mud Lake <https://finance.yahoo.com/markets/commodities/articles/ceo-cas-inside-boardroom-dryden-151300023.html> || GuruFocus.com 11-25 10:06 ET: Gold Faces a Stunning November Not Seen in Nearly 50 Years <https://finance.yahoo.com/markets/commodities/articles/gold-faces-stunning-november-not-150642189.html> || Associated Press 11-25 10:00 ET: BC-Gold Futures <https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150032084.html>"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 J -5.05% vs prior close, -3.23% vs open (last 144.3100 at 2026-11-25 10:33 ET; held (signals); signal_log 2026-11-24 analyst_pt_raise; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 11-25 07:48 ET: Argus Adjusts Price Target on Jacobs Solutions to $180 From $170 <https://finance.yahoo.com/markets/stocks/articles/argus-adjusts-price-target-jacobs-124823590.html> || Motley Fool 11-25 01:18 ET: Jacobs Solutions: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/jacobs-solutions-3-key-takeaways-061818631.html> || Motley Fool 11-24 10:31 ET: Jacobs (J) Q4 2026 Earnings Call Transcript <https://finance.yahoo.com/markets/stocks/articles/jacobs-j-q4-2026-earnings-153110317.html>"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 TSLA -5.08% vs prior close, -1.37% vs open (last 365.1450 at 2026-11-25 10:34 ET; signal_log 2026-11-20 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 MRNA -5.36% vs prior close, -3.36% vs open (last 215.2000 at 2026-11-25 10:34 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 SMTC -5.56% vs prior close, +1.33% vs open (last 81.6500 at 2026-11-25 10:34 ET; signal_log 2026-11-24 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-11-25",
-   "text": "MOVER 2026-11-25 ZS -5.99% vs prior close, -1.57% vs open (last 217.7400 at 2026-11-25 10:34 ET; signal_log 2026-11-23 m_and_a_target) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
   }
  ],
  "latest_reflection": {
