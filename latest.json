@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-01T12:36:12-05:00",
+ "generated_at": "2026-12-01T13:32:08-05:00",
  "as_of_date": "2026-11-30",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -10556,6 +10556,102 @@
  "alerts": [
   {
    "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 LITE +5.22% vs prior close, +1.54% vs open (last 579.4800 at 2026-12-01 13:31 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 VSTS +5.37% vs prior close, +2.77% vs open (last 15.3950 at 2026-12-01 13:30 ET; held (daytrade); held (fiveday); signal_log 2026-12-01 earnings_beat; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 TEM +5.50% vs prior close, +1.13% vs open (last 63.1630 at 2026-12-01 13:31 ET; signal_log 2026-12-01 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 MRVL +5.62% vs prior close, +2.37% vs open (last 153.0700 at 2026-12-01 13:31 ET; held (earnings); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 COMP +5.65% vs prior close, +4.66% vs open (last 11.1250 at 2026-12-01 13:30 ET; held (daytrade); signal_log 2026-12-01 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: The Fly 12-01 09:40 ET: Meta upgraded, Zillow downgraded: Wall Street's top analyst calls <https://finance.yahoo.com/markets/stocks/articles/meta-platforms-upgraded-okta-downgraded-134312557.html> || Business Wire 12-01 06:30 ET: Compass Pathways Appoints Ashley Kaplowitz as VP, Investor Relations <https://finance.yahoo.com/healthcare/articles/compass-pathways-appoints-ashley-kaplowitz-113000605.html> || Business Wire 11-30 06:30 ET: Compass Pathways Appoints Eric Trachtenberg as Chief Legal & Compliance Officer <https://finance.yahoo.com/healthcare/articles/compass-pathways-appoints-eric-trachtenberg-113000756.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 AVGO +6.00% vs prior close, +3.23% vs open (last 343.7700 at 2026-12-01 13:31 ET; signal_log 2026-11-30 analyst_top_pick) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-01 12:52 ET: Why Broadcom Stock Rallied Today <https://finance.yahoo.com/markets/stocks/articles/why-broadcom-stock-rallied-today-175241926.html> || TIKR 12-01 12:46 ET: Broadcom Soars 6% on Google Chip Win Call as Bernstein\u2019s Rasgon Says \u201cBroadcom Is Cheap\u201d <https://finance.yahoo.com/markets/stocks/articles/broadcom-soars-6-google-chip-174618412.html> || Simply Wall St. 12-01 12:09 ET: Broadcom (AVGO) Rebounds On AI Optimism, Is The Discount To Fair Value Justified? <https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-rebounds-ai-optimism-170910732.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 YPF +6.19% vs prior close, +0.37% vs open (last 35.1600 at 2026-12-01 13:31 ET; signal_log 2026-12-01 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 IONQ +6.55% vs prior close, +3.73% vs open (last 27.9800 at 2026-12-01 13:31 ET; held (daytrade); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 DELL +6.69% vs prior close, +4.97% vs open (last 350.3750 at 2026-12-01 13:31 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-01 06:09 ET: Daiwa Securities Adjusts Price Target on Dell Technologies to $380 From $625 <https://finance.yahoo.com/markets/stocks/articles/daiwa-securities-adjusts-price-target-110924029.html> || Motley Fool 12-01 05:35 ET: Dell Stock Is Down 46%. Here's Why It's a Buy Before 2027. <https://finance.yahoo.com/markets/stocks/articles/dell-stock-down-46-heres-103502151.html> || TIKR 11-30 23:52 ET: Trump Rules Out Blackwell Chips for China Days Before Huang Testifies. Here\u2019s What Nvidia Still Has at Stake <https://finance.yahoo.com/technology/articles/trump-rules-blackwell-chips-china-045209105.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 COIN +6.72% vs prior close, -0.20% vs open (last 110.8950 at 2026-12-01 13:31 ET; held (fiveday); signal_log 2026-11-30 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GuruFocus.com 12-01 13:19 ET: Coinbase Drops Blunt Verdict on Anthropic Quantum Threat to Bitcoin <https://finance.yahoo.com/markets/crypto/articles/coinbase-drops-blunt-verdict-anthropic-181958319.html> || GuruFocus.com 12-01 13:13 ET: Coinbase Stocks Jump 8.46% as Anthropic Encryption Fears Ease <https://finance.yahoo.com/markets/crypto/articles/coinbase-stocks-jump-8-46-181347366.html> || MT Newswires 12-01 13:13 ET: Sector Update: Financial <https://finance.yahoo.com/markets/stocks/articles/sector-financial-181313668.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 AMD +7.77% vs prior close, +4.98% vs open (last 461.0200 at 2026-12-01 13:31 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Stocktwits 12-01 13:18 ET: AMD Stock Soars After Waymo Chooses Advanced Micro\u2019s Processors To Power Robotaxi Fleet <https://finance.yahoo.com/markets/stocks/articles/amd-stock-soars-waymo-chooses-181805481.html> || 24/7 Wall St. 12-01 13:07 ET: AMD Had a Negative November but It\u2019s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year? <https://finance.yahoo.com/markets/stocks/articles/amd-had-negative-november-8-180735422.html> || TIKR 12-01 12:46 ET: Broadcom Soars 6% on Google Chip Win Call as Bernstein\u2019s Rasgon Says \u201cBroadcom Is Cheap\u201d <https://finance.yahoo.com/markets/stocks/articles/broadcom-soars-6-google-chip-174618412.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 HOOD +8.12% vs prior close, +2.07% vs open (last 74.9400 at 2026-12-01 13:31 ET; signal_log 2026-12-01 insider_buy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 SHLS +8.13% vs prior close, +6.17% vs open (last 8.1750 at 2026-12-01 13:31 ET; signal_log 2026-11-25 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 NEO +9.52% vs prior close, +4.28% vs open (last 17.8950 at 2026-12-01 13:30 ET; signal_log 2026-12-01 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 NIO -9.86% vs prior close, -5.62% vs open (last 2.6050 at 2026-12-01 13:31 ET; signal_log 2026-12-01 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 COHR +10.26% vs prior close, +7.08% vs open (last 267.5300 at 2026-12-01 13:31 ET; signal_log 2026-11-27 insider_buy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-01 09:06 ET: AXTI Ramps Up InP Capacity: Can It Fuel Sustained Revenue Growth? <https://finance.yahoo.com/technology/articles/axti-ramps-inp-capacity-fuel-140600998.html> || Zacks 12-01 08:29 ET: MRVL Surges 60.2% in a Year: Should You Buy, Sell or Hold the Stock? <https://finance.yahoo.com/markets/stocks/articles/mrvl-surges-60-2-buy-132900044.html> || Zacks 12-01 07:30 ET: Here's How Much a $1000 Investment in Coherent Made 10 Years Ago Would Be Worth Today <https://finance.yahoo.com/markets/stocks/articles/heres-much-1000-investment-coherent-123003640.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 TARA +10.55% vs prior close, +10.19% vs open (last 3.4050 at 2026-12-01 13:30 ET; signal_log 2026-11-30 clinical_trial_positive) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 INFQ +11.68% vs prior close, +0.18% vs open (last 8.1300 at 2026-12-01 13:31 ET; signal_log 2026-12-01 product) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 SMMT +13.47% vs prior close, +15.86% vs open (last 23.1600 at 2026-12-01 13:31 ET; signal_log 2026-11-30 clinical_trial_positive) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 RBRK -15.56% vs prior close, -0.20% vs open (last 98.5700 at 2026-12-01 13:31 ET; held (daytrade); signal_log 2026-12-01 earnings_guidance_negative; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 CALC +17.12% vs prior close, +4.00% vs open (last 1.3000 at 2026-12-01 13:31 ET; signal_log 2026-12-01 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 11-26 08:55 ET: CalciMedica Inc. (CALC) Forms 'Hammer Chart Pattern': Time for Bottom Fishing? <https://finance.yahoo.com/markets/stocks/articles/calcimedica-inc-calc-forms-hammer-135502743.html> || Zacks 11-12 11:00 ET: What Makes CalciMedica Inc. (CALC) a New Buy Stock <https://finance.yahoo.com/markets/stocks/articles/makes-calcimedica-inc-calc-buy-160002735.html> || GlobeNewswire 11-10 07:00 ET: CalciMedica Reports Third Quarter 2026 Financial Results and Provides Clinical & Corporate Updates <https://finance.yahoo.com/healthcare/articles/calcimedica-reports-third-quarter-2026-120000175.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 BE +18.08% vs prior close, +7.64% vs open (last 227.2000 at 2026-12-01 13:31 ET; held (momentum); signal_log 2026-12-01 contract; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-01 13:06 ET: Sector Update: Energy <https://finance.yahoo.com/energy/articles/sector-energy-180644805.html> || Stocktwits 12-01 12:58 ET: SpaceX Order For Bloom Energy Systems Could Represent $14B In Revenues, Says Citi <https://finance.yahoo.com/markets/stocks/articles/spacex-order-bloom-energy-systems-175850135.html> || Barrons.com 12-01 12:39 ET: Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today\u2019s Market <https://finance.yahoo.com/m/8be73f57-9ca2-377e-b2e3-a519524dad17/nvidia%2C-cerebras%2C-bloom.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 SLGL +23.17% vs prior close, +24.52% vs open (last 238.7500 at 2026-12-01 13:31 ET; signal_log 2026-11-30 clinical_trial_positive) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "--- movers run 2026-12-01 13:31 ET"
+  },
+  {
+   "date": "2026-12-01",
    "text": "MOVER 2026-12-01 DBVT -0.66% vs prior close, +5.35% vs open (last 9.0600 at 2026-12-01 12:34 ET; signal_log 2026-11-30 fda_review_timing) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Benzinga 11-30 10:08 ET: DBV Technologies Faces Longer Wait For Viaskin Peanut Patch Approval Decision Under Standard Review Timeline (UPDATED) <https://finance.yahoo.com/healthcare/articles/dbv-technologies-faces-longer-wait-150843061.html> || Stocktwits 11-30 07:02 ET: DBV Technologies Secures FDA Review For Peanut Allergy Patch, But DBVT Stock Slides 25% \u2014 Here\u2019s Why <https://finance.yahoo.com/healthcare/articles/dbv-technologies-secures-fda-review-120252562.html> || Investing.com 11-30 04:40 ET: DBV Technologies shares plunge as FDA sets standard review for allergy patch <https://finance.yahoo.com/healthcare/articles/dbv-technologies-shares-plunge-fda-094013513.html>"
   },
   {
@@ -11057,102 +11153,6 @@
   {
    "date": "2026-12-01",
    "text": "--- cancel run 2026-12-01 08:02 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve daytrade | BUY NEO $400.00 | reason: DX v0.5.11 one_filter (waived: ma50) | Guggenheim Neutral->Buy PT 30 (TheFly 06:20 ET) + 11-30 Medicare MolDX coverage for RaDaR ST = different org/evidence type (thin: upgrade likely reacts to coverage); pc 16.34 below 50d 16.92 (-3.4%); ATR14 4.74%; 1d +9.74% 5d +10.3%; PM 16.81 +2.88% 07:09 ET (7.5k sh) near gap line; no negative news; targeted Sonnet review 07:54 QUEUE | sources: Guggenheim: https://www.tipranks.com/news/the-fly/neogenomics-upgraded-to-buy-from-neutral-at-guggenheim-thefly-news | CMS MolDX coverage (NEO IR; GenomeWeb; MarketWatch): https://ir.neogenomics.com/news-events/press-releases/detail/344/neogenomics-secures-medicare-coverage-for-radar-st-in-colorectal-cancer"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- dx stock run 2026-12-01 07:55 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve daytrade | BUY MSM $400.00 | reason: DX v0.5.11 one_filter (waived: ma50) | two independent orgs: William Blair MP->Outperform 12-01 (StreetInsider 07:10, TheFly 07:20 ET) + Baird Neutral->Outperform PT 137 11-30; pc 113.04 below 50d 120.77 (-6.4%); ATR14 3.08%; 5d +9.6%; PM 114.82 +1.57% 07:17 ET (2k sh); no negative news; 5-day MSM lot also queued (concentration flag); targeted Sonnet review 07:54 QUEUE | sources: William Blair: https://www.tipranks.com/news/the-fly/msc-industrial-upgraded-to-outperform-from-market-perform-at-william-blair-thefly-news | Baird: https://www.investing.com/news/analyst-ratings/msc-industrial-stock-rating-upgraded-by-baird-on-limited-deflation-risk-price-target-raised-to-137-from-130-93CH-5055054"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- dx stock run 2026-12-01 07:55 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve daytrade | BUY VSTS $400.00 | reason: DX v0.5.11 one_filter (waived: two_source) | DX v0.5.11 one_filter (waived: two_source) | FQ4 adj EPS 0.21 vs 0.17; rev 662M vs 664.7M slight miss; FY27 adj EBITDA 345-375M (mid 360 vs ~356 consensus); one evidence source (company results); pc 14.61 > 50d 14.26 (+2.4%); ATR14 3.96%; PM 14.62 07:00 ET (643 sh, stale); CAO exit announced 11-09, no disagreement; targeted Sonnet review 07:54 QUEUE (high caution) | sources: Vestis FQ4 PR via TheFly: https://www.tipranks.com/news/the-fly/vestis-reports-q4-adjusted-eps-21c-consensus-17c-thefly-news"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- dx stock run 2026-12-01 07:55 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "DX REJECTED NEO (one_filter): fails ['two_source', 'ma50']; DX allows exactly one waived filter (ma50)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- dx stock run 2026-12-01 07:55 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "DX REJECTED MSM (one_filter): fails ['two_source', 'ma50']; DX allows exactly one waived filter (ma50)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- dx stock run 2026-12-01 07:55 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve fiveday | BUY HE $502.90 | reason: 5-DAY v0.5.17 analyst_upgrade | Ladenburg upgraded HE Sell->Neutral PT 7.50 (from 6.50), valuation-only; WEAK: PT below pc 7.90; 52w low 7.82 11-30; pc 7.90 below 50d 8.64 (-8.6%); PM 7.95 +0.6% | sources: Ladenburg Thalmann (Investing.com, pub 06:40 ET; TheFly) | found 2026-12-01 07:59 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- fiveday enter run 2026-12-01 07:55 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve fiveday | BUY VSTS $502.90 | reason: 5-DAY v0.5.17 earnings_beat | FQ4 adj EPS 0.21 vs 0.17 consensus; rev 662M vs 664.7M (slight miss); FY27 adj EBITDA guide 345-375M (mid 360 vs ~356 consensus); first y/y rev growth in 2+ yrs; CAO departure (announced 11-09, no disagreement) not negative; pc 14.61 > 50d 14.26; PM 14.62 07:00 ET (643 sh) | sources: Vestis FQ4 PR via TheFly/TipRanks (pub 07:06 ET) | found 2026-12-01 07:59 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- fiveday enter run 2026-12-01 07:55 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve fiveday | BUY NEO $502.90 | reason: 5-DAY v0.5.17 analyst_upgrade | Guggenheim upgraded NEO Neutral->Buy PT 30; follows 11-30 CMS/MolDX Medicare coverage for RaDaR ST (+9.74% 11-30); pc 16.34 below 50d 16.92 (-3.4%); PM 16.81 +2.88% 07:09 ET (7.5k sh), near 3% gap line | sources: Guggenheim (TheFly via TipRanks, pub 06:20 ET) | found 2026-12-01 07:58 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- fiveday enter run 2026-12-01 07:55 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve daytrade | BUY CX $400.00 | reason: DX v0.5.11 one_filter (waived: two_source) | HSBC upgraded CX Hold->Buy PT 13.30 (one org; Investing.com 02:48 ET is a relay of the same note); pc 10.21 > 50d 10.08 (+1.3%); ATR14 3.16%; 5d +10.0%; no PM trade at 05:54 ET; Q3 beat (Oct); no negative news found | sources: HSBC: https://www.tipranks.com/news/the-fly/cemex-upgraded-to-buy-from-hold-at-hsbc-thefly-news"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- dx stock run 2026-12-01 05:59 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve fiveday | BUY META $502.90 | reason: 5-DAY v0.5.17 analyst_upgrade | Scotiabank upgraded META Sector Perform->Outperform, PT 750 (from 650): risk/reward changed, ad business fastest-growing large-cap internet; pc 633.47 below 50d 670.70 (-5.6%); PM 638.41 +0.78% 05:52 ET (63k sh) | sources: Scotiabank (Schindler) (TheFly via TipRanks, pub 05:20 ET) | found 2026-12-01 05:57 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- fiveday enter run 2026-12-01 05:59 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve fiveday | BUY CX $502.90 | reason: 5-DAY v0.5.17 analyst_upgrade | HSBC upgraded CX Hold->Buy, PT 13.30 (from 12.80): selloff overdone, FCF yield ~10% 2027E, 5.6x EV/EBITDA; Q3 beat; pc 10.21 > 50d 10.08 (+1.3%); no PM trade (last post 11-30 10.21) | sources: HSBC (TheFly via TipRanks, pub 05:00 ET; Investing.com 02:48 ET relay = same note) | found 2026-12-01 05:55 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- fiveday enter run 2026-12-01 05:59 ET"
-  },
-  {
-   "date": "2026-11-30",
-   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve momentum | BUY PSX $8.03 (~0.0327 sh at last close $245.92 on 2026-11-30) | reason: quarterly rebalance: momentum rank 15/499 (+107.0%; 50% sector cap applied)"
-  },
-  {
-   "date": "2026-11-30",
-   "text": "PAPER ORDER 2026-12-01 (fills at today's open) | sleeve momentum | BUY CRL $8.03 (~0.0232 sh at last close $346.64 on 2026-11-30) | reason: quarterly rebalance: momentum rank 14/499 (+110.2%; 50% sector cap applied)"
   }
  ],
  "latest_reflection": {
