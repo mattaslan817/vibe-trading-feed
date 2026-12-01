@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-01T13:32:08-05:00",
+ "generated_at": "2026-12-01T14:31:17-05:00",
  "as_of_date": "2026-11-30",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -7257,7 +7257,7 @@
   {
    "setup": "X_orb15_inplay",
    "trades": 106,
-   "open_or_pending": 2,
+   "open_or_pending": 3,
    "win_rate_pct": 25.5,
    "net_per_trade_pct": -0.512,
    "total_net_pct_sum": -54.3,
@@ -7271,7 +7271,7 @@
   {
    "setup": "X_orb30_inplay",
    "trades": 99,
-   "open_or_pending": 0,
+   "open_or_pending": 2,
    "win_rate_pct": 28.3,
    "net_per_trade_pct": -0.454,
    "total_net_pct_sum": -44.96,
@@ -7284,27 +7284,27 @@
   },
   {
    "setup": "X_vwap_reclaim",
-   "trades": 1161,
-   "open_or_pending": 52,
-   "win_rate_pct": 33.9,
-   "net_per_trade_pct": -0.207,
-   "total_net_pct_sum": -240.43,
-   "spy_same_windows_pct_sum": 8.25,
-   "t_stat": -8.94,
+   "trades": 1171,
+   "open_or_pending": 66,
+   "win_rate_pct": 33.6,
+   "net_per_trade_pct": -0.215,
+   "total_net_pct_sum": -251.67,
+   "spy_same_windows_pct_sum": 9.66,
+   "t_stat": -9.3,
    "weeks": 5,
-   "weeks_positive": 2,
+   "weeks_positive": 1,
    "pass_bar": "evidence only (no pre-registered bar)",
    "status": "evidence only"
   },
   {
    "setup": "X_first_pullback",
-   "trades": 309,
+   "trades": 316,
    "open_or_pending": 27,
-   "win_rate_pct": 32.0,
-   "net_per_trade_pct": -0.163,
-   "total_net_pct_sum": -50.31,
-   "spy_same_windows_pct_sum": 4.11,
-   "t_stat": -3.27,
+   "win_rate_pct": 31.3,
+   "net_per_trade_pct": -0.178,
+   "total_net_pct_sum": -56.25,
+   "spy_same_windows_pct_sum": 5.25,
+   "t_stat": -3.63,
    "weeks": 5,
    "weeks_positive": 1,
    "pass_bar": "evidence only (no pre-registered bar)",
@@ -10556,6 +10556,110 @@
  "alerts": [
   {
    "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 KNTK +5.05% vs prior close, +4.61% vs open (last 59.2300 at 2026-12-01 14:27 ET; signal_log 2026-11-27 mna_report; signal_log 2026-11-30 mna_definitive_target) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 TEM +5.41% vs prior close, +1.04% vs open (last 63.1100 at 2026-12-01 14:27 ET; signal_log 2026-12-01 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 MU +5.47% vs prior close, +2.92% vs open (last 728.2440 at 2026-12-01 14:27 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 COMP +5.48% vs prior close, +4.49% vs open (last 11.1070 at 2026-12-01 14:27 ET; held (daytrade); signal_log 2026-12-01 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: The Fly 12-01 09:40 ET: Meta upgraded, Zillow downgraded: Wall Street's top analyst calls <https://finance.yahoo.com/markets/stocks/articles/meta-platforms-upgraded-okta-downgraded-134312557.html> || Business Wire 12-01 06:30 ET: Compass Pathways Appoints Ashley Kaplowitz as VP, Investor Relations <https://finance.yahoo.com/healthcare/articles/compass-pathways-appoints-ashley-kaplowitz-113000605.html> || Business Wire 11-30 06:30 ET: Compass Pathways Appoints Eric Trachtenberg as Chief Legal & Compliance Officer <https://finance.yahoo.com/healthcare/articles/compass-pathways-appoints-eric-trachtenberg-113000756.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 VSTS +5.61% vs prior close, +3.00% vs open (last 15.4300 at 2026-12-01 14:27 ET; held (daytrade); held (fiveday); signal_log 2026-12-01 earnings_beat; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 YPF +5.86% vs prior close, +0.06% vs open (last 35.0500 at 2026-12-01 14:27 ET; signal_log 2026-12-01 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 AVGO +6.15% vs prior close, +3.37% vs open (last 344.2350 at 2026-12-01 14:27 ET; signal_log 2026-11-30 analyst_top_pick) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TheStreet 12-01 14:03 ET: Morgan Stanley benches Nvidia for Broadcom before earnings <https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-benches-nvidia-broadcom-190300341.html> || Trefis 12-01 13:50 ET: How Much Of The S&P 500's Gain Is AI? <https://finance.yahoo.com/markets/stocks/articles/much-p-500s-gain-ai-185015603.html> || Motley Fool 12-01 13:50 ET: Why Marvell Stock Is Up Today <https://finance.yahoo.com/markets/stocks/articles/why-marvell-stock-today-185002252.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 DELL +6.42% vs prior close, +4.70% vs open (last 349.4700 at 2026-12-01 14:27 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-01 06:09 ET: Daiwa Securities Adjusts Price Target on Dell Technologies to $380 From $625 <https://finance.yahoo.com/markets/stocks/articles/daiwa-securities-adjusts-price-target-110924029.html> || Motley Fool 12-01 05:35 ET: Dell Stock Is Down 46%. Here's Why It's a Buy Before 2027. <https://finance.yahoo.com/markets/stocks/articles/dell-stock-down-46-heres-103502151.html> || TIKR 11-30 23:52 ET: Trump Rules Out Blackwell Chips for China Days Before Huang Testifies. Here\u2019s What Nvidia Still Has at Stake <https://finance.yahoo.com/technology/articles/trump-rules-blackwell-chips-china-045209105.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 IONQ +6.47% vs prior close, +3.65% vs open (last 27.9600 at 2026-12-01 14:27 ET; held (daytrade); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 LITE +6.61% vs prior close, +2.88% vs open (last 587.1200 at 2026-12-01 14:27 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 MRVL +6.90% vs prior close, +3.62% vs open (last 154.9300 at 2026-12-01 14:27 ET; held (earnings); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 COIN +7.25% vs prior close, +0.29% vs open (last 111.4400 at 2026-12-01 14:27 ET; held (fiveday); signal_log 2026-11-30 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 12-01 14:19 ET: Bitcoin's bear market is now the longest ever \u2014 and by far the shallowest <https://finance.yahoo.com/markets/article/bitcoins-bear-market-is-now-the-longest-ever--and-by-far-the-shallowest-154103549.html> || Bankless 12-01 14:04 ET: ETHBEAT Launches a Liquid Staking Risk Dashboard <https://finance.yahoo.com/markets/crypto/articles/ethbeat-launches-liquid-staking-risk-190402948.html> || 24/7 Wall St. 12-01 13:53 ET: Strategy Had a Negative November, but Michael Saylor\u2019s Holding His Bitcoin: Where\u2019s the Floor for MSTR Stock? <https://finance.yahoo.com/markets/crypto/articles/strategy-had-negative-november-michael-185333292.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 HOOD +7.90% vs prior close, +1.86% vs open (last 74.7850 at 2026-12-01 14:27 ET; signal_log 2026-12-01 insider_buy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 AMD +8.54% vs prior close, +5.72% vs open (last 464.2950 at 2026-12-01 14:27 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-01 13:44 ET: Update: US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade <https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-184428527.html> || Trefis 12-01 13:41 ET: AMD Is Down A Third. Too Early To Buy? <https://finance.yahoo.com/markets/stocks/articles/amd-down-third-too-early-184150233.html> || Motley Fool 12-01 13:35 ET: Why AMD Stock Is Up Today <https://finance.yahoo.com/markets/stocks/articles/why-amd-stock-today-183501085.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 TARA +8.60% vs prior close, +8.25% vs open (last 3.3450 at 2026-12-01 14:26 ET; signal_log 2026-11-30 clinical_trial_positive) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 NEO +8.63% vs prior close, +3.44% vs open (last 17.7500 at 2026-12-01 14:26 ET; signal_log 2026-12-01 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 SHLS +8.81% vs prior close, +6.83% vs open (last 8.2260 at 2026-12-01 14:27 ET; signal_log 2026-11-25 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 INFQ +10.78% vs prior close, -0.62% vs open (last 8.0650 at 2026-12-01 14:27 ET; signal_log 2026-12-01 product) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 COHR +10.86% vs prior close, +7.66% vs open (last 268.9900 at 2026-12-01 14:27 ET; signal_log 2026-11-27 insider_buy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-01 09:06 ET: AXTI Ramps Up InP Capacity: Can It Fuel Sustained Revenue Growth? <https://finance.yahoo.com/technology/articles/axti-ramps-inp-capacity-fuel-140600998.html> || Zacks 12-01 08:29 ET: MRVL Surges 60.2% in a Year: Should You Buy, Sell or Hold the Stock? <https://finance.yahoo.com/markets/stocks/articles/mrvl-surges-60-2-buy-132900044.html> || Zacks 12-01 07:30 ET: Here's How Much a $1000 Investment in Coherent Made 10 Years Ago Would Be Worth Today <https://finance.yahoo.com/markets/stocks/articles/heres-much-1000-investment-coherent-123003640.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 NIO -11.07% vs prior close, -6.88% vs open (last 2.5700 at 2026-12-01 14:27 ET; signal_log 2026-12-01 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 CALC +13.51% vs prior close, +0.80% vs open (last 1.2600 at 2026-12-01 14:26 ET; signal_log 2026-12-01 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 11-26 08:55 ET: CalciMedica Inc. (CALC) Forms 'Hammer Chart Pattern': Time for Bottom Fishing? <https://finance.yahoo.com/markets/stocks/articles/calcimedica-inc-calc-forms-hammer-135502743.html> || Zacks 11-12 11:00 ET: What Makes CalciMedica Inc. (CALC) a New Buy Stock <https://finance.yahoo.com/markets/stocks/articles/makes-calcimedica-inc-calc-buy-160002735.html> || GlobeNewswire 11-10 07:00 ET: CalciMedica Reports Third Quarter 2026 Financial Results and Provides Clinical & Corporate Updates <https://finance.yahoo.com/healthcare/articles/calcimedica-reports-third-quarter-2026-120000175.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 RBRK -15.10% vs prior close, +0.33% vs open (last 99.1000 at 2026-12-01 14:27 ET; held (daytrade); signal_log 2026-12-01 earnings_guidance_negative; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 SMMT +15.19% vs prior close, +17.61% vs open (last 23.5100 at 2026-12-01 14:27 ET; signal_log 2026-11-30 clinical_trial_positive) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 BE +19.07% vs prior close, +8.55% vs open (last 229.1180 at 2026-12-01 14:27 ET; held (momentum); signal_log 2026-12-01 contract; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-01 13:48 ET: Nancy Pelosi\u2019s $3 Million Bloom Energy Bet Is Looking Good As Stock Soars On Reported SpaceX Fuel Cell Plans <https://finance.yahoo.com/markets/stocks/articles/nancy-pelosi-3-million-bloom-184845351.html> || GuruFocus.com 12-01 13:36 ET: Bloom Energy Surges 16% as SpaceX Eyes 4.3 GW Fuel Cell Deal <https://finance.yahoo.com/energy/articles/bloom-energy-surges-16-spacex-183615188.html> || MT Newswires 12-01 13:31 ET: Sector Update: Energy Stocks Rise in Afternoon Trading <https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html>"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "MOVER 2026-12-01 SLGL +30.09% vs prior close, +31.51% vs open (last 252.1600 at 2026-12-01 14:26 ET; signal_log 2026-11-30 clinical_trial_positive) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "--- movers run 2026-12-01 14:27 ET"
+  },
+  {
+   "date": "2026-12-01",
    "text": "MOVER 2026-12-01 LITE +5.22% vs prior close, +1.54% vs open (last 579.4800 at 2026-12-01 13:31 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
   },
   {
@@ -11049,110 +11153,6 @@
   {
    "date": "2026-12-01",
    "text": "PAPER TRADE 2026-12-01 | sleeve fiveday | SELL 0.684076 SPY @ $735.1523 (quote $735.5200 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $502.90, fee $0.00 (0.00%) | beta 1.0 | fund CX from idle SPY"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve momentum | BUY 0.032246 PSX @ $249.0244 (quote $248.9000 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $8.03, fee $0.00 (0.00%) | beta 0.3 | quarterly rebalance: momentum rank 15/499 (+107.0%; 50% sector cap applied)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve momentum | BUY 0.023027 CRL @ $348.7243 (quote $348.5500 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $8.03, fee $0.00 (0.00%) | beta 1.3 | quarterly rebalance: momentum rank 14/499 (+110.2%; 50% sector cap applied)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve momentum | BUY 0.168631 APA @ $47.6188 (quote $47.5950 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $8.03, fee $0.00 (0.00%) | beta -0.1 | quarterly rebalance: momentum rank 13/499 (+114.8%; 50% sector cap applied)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve momentum | BUY 0.022997 VLO @ $349.1745 (quote $349.0000 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $8.03, fee $0.00 (0.00%) | beta 0.2 | quarterly rebalance: momentum rank 10/499 (+123.7%; 50% sector cap applied)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve momentum | BUY 0.021093 MPC @ $380.7003 (quote $380.5100 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $8.03, fee $0.00 (0.00%) | beta 0.2 | quarterly rebalance: momentum rank 9/499 (+128.2%; 50% sector cap applied)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "SKIPPED 2026-12-01-open-momentum-buy-SNDK: cross_sleeve_overlap, SNDK held in momentum lot mom-SNDK is down -42.814% from entry 156.6124 to mark 89.5600 (threshold: more than 10%; no forced sale)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve fiveday | BUY 9.209392 SNY @ $54.3271 (quote $54.3000 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $500.32, fee $0.00 (0.00%) | beta 0.1 | 5-DAY v0.5.17 analyst_upgrade | Citi upgraded SNY Hold->Buy (new CEO, pipeline rationalized, Insmed deal plugs Dupixent cliff; SNY is the acquirer, not a target); pc 53.34; 11:35 ET 53.24 -0.20%; found by hourly 11:41 ET -> next open | sources: Citigroup (Investing.com 07:41 ET; CNBC 08:21 ET) | found 2026-11-30 11:41 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve fiveday | SELL 0.680566 SPY @ $735.1523 (quote $735.5200 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $500.32, fee $0.00 (0.00%) | beta 1.0 | fund SNY from idle SPY"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve fiveday | BUY 19.145098 WWW @ $26.1331 (quote $26.1200 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $500.32, fee $0.00 (0.00%) | beta 1.0 | 5-DAY v0.5.17 analyst_upgrade | Argus upgraded WWW Hold->Buy, PT 30; pc 25.99; 11:30 ET 26.12 +0.50%; one source (Briefing listing); found by hourly 11:41 ET -> next open | sources: Argus (Briefing.com upgrades calendar, updated 11:18 ET) | found 2026-11-30 11:41 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve fiveday | SELL 0.680566 SPY @ $735.1523 (quote $735.5200 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $500.32, fee $0.00 (0.00%) | beta 1.0 | fund WWW from idle SPY"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve fiveday | BUY 4.376980 MSM @ $114.3071 (quote $114.2500 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $500.32, fee $0.00 (0.00%) | beta 1.0 | 5-DAY v0.5.17 analyst_upgrade | Baird upgraded MSM Neutral->Outperform, PT 137 (shares -18% from highs on tungsten worries); pc 109.79; 11:30 ET 112.22 +2.21%; found by hourly 11:41 ET -> next open | sources: Robert W. Baird (CNBC 08:21 ET; Briefing.com) | found 2026-11-30 11:41 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve fiveday | SELL 0.680566 SPY @ $735.1523 (quote $735.5200 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $500.32, fee $0.00 (0.00%) | beta 1.0 | fund MSM from idle SPY"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve fiveday | BUY 2.902658 PG @ $172.3661 (quote $172.2800 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $500.32, fee $0.00 (0.00%) | beta -0.0 | 5-DAY v0.5.17 analyst_upgrade | TD Cowen upgraded PG Hold->Buy, PT 193, raised FY28E EPS (US retail data shows turnaround); pc 172.86; 11:35 ET 172.57 -0.17%; found by hourly 11:41 ET -> next open | sources: TD Cowen (CNBC 08:21 ET; Briefing.com) | found 2026-11-30 11:41 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve fiveday | SELL 0.680566 SPY @ $735.1523 (quote $735.5200 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $500.32, fee $0.00 (0.00%) | beta 1.0 | fund PG from idle SPY"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve fiveday | BUY 6.838096 GMED @ $73.1666 (quote $73.1300 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $500.32, fee $0.00 (0.00%) | beta 1.2 | 5-DAY v0.5.17 analyst_upgrade | BTIG upgraded GMED Neutral->Buy, PT 85 (10x EV/EBITDA); pc 72.85; 11:35 ET 73.39 +0.73%; found by hourly 11:41 ET (missed at 6AM/8AM) -> next open | sources: BTIG (CNBC 08:21 ET; Briefing.com; GuruFocus 09:50 ET) | found 2026-11-30 11:41 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve fiveday | SELL 0.680567 SPY @ $735.1523 (quote $735.5200 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $500.32, fee $0.00 (0.00%) | beta 1.0 | fund GMED from idle SPY"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve momentum | SELL 0.010011 BE @ $210.9645 (quote $211.0700 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $2.11, fee $0.00 (0.00%) | beta 4.1 | quarterly rebalance: trim to equal weight"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve momentum | SELL 0.020492 MRNA @ $241.8790 (quote $242.0000 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $4.96, fee $0.00 (0.00%) | beta 2.3 | quarterly rebalance: trim to equal weight"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve momentum | SELL 0.037980 TWLO @ $186.9065 (quote $187.0000 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $7.10, fee $0.00 (0.00%) | beta 1.8 | quarterly rebalance: left the top 15 (after 50% sector cap)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve momentum | SELL 0.031961 TER @ $241.8790 (quote $242.0000 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $7.73, fee $0.00 (0.00%) | beta 3.2 | quarterly rebalance: left the top 15 (after 50% sector cap)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve momentum | SELL 0.043599 MRVL @ $149.4452 (quote $149.5200 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $6.52, fee $0.00 (0.00%) | beta 3.7 | quarterly rebalance: left the top 15 (after 50% sector cap)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve momentum | SELL 0.113569 INTC @ $59.9850 (quote $60.0150 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $6.81, fee $0.00 (0.00%) | beta 3.2 | quarterly rebalance: left the top 15 (after 50% sector cap)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "PAPER TRADE 2026-12-01 | sleeve momentum | SELL 0.028835 WDC @ $333.0734 (quote $333.2400 at 2026-12-01 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $9.60, fee $0.00 (0.00%) | beta 3.0 | quarterly rebalance: left the top 15 (after 50% sector cap)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- am run 2026-12-01 10:36 ET"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "CANCELLED 2026-12-01-open-fiveday-buy-HE: fiveday buy HE $502.90 | Ladenburg Sell->Neutral is valuation-only with PT 7.50 below prior close 7.90, not a bullish catalyst | the owner 2026-12-01 08:02 ET in chat: 'You make the decisions for all of this' (delegated HE pull decision)"
-  },
-  {
-   "date": "2026-12-01",
-   "text": "--- cancel run 2026-12-01 08:02 ET"
   }
  ],
  "latest_reflection": {
