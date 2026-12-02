@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-02T13:34:16-05:00",
+ "generated_at": "2026-12-02T14:32:34-05:00",
  "as_of_date": "2026-12-01",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -11549,6 +11549,106 @@
  "alerts": [
   {
    "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 MRVL -0.32% vs prior close, +5.93% vs open (last 153.1850 at 2026-12-02 14:30 ET; signal_log 2026-12-02 analyst_downgrade; signal_log 2026-12-02 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 ASAN -0.67% vs prior close, -7.32% vs open (last 9.5650 at 2026-12-02 14:30 ET; signal_log 2026-12-02 earnings) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-02 12:43 ET: Asana (ASAN) Q3 2027 Earnings Call Transcript <https://finance.yahoo.com/markets/stocks/articles/asana-asan-q3-2027-earnings-174346130.html> || MT Newswires 12-02 08:21 ET: Morgan Stanley Adjusts Asana Price Target to $8 From $7, Maintains Underweight Rating <https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-asana-price-132138095.html> || MT Newswires 12-02 06:40 ET: RBC Raises Price Target on Asana to $10 From $9.50, Keeps Sector Perform Rating <https://finance.yahoo.com/markets/stocks/articles/rbc-raises-price-target-asana-114035466.html>"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 LITE +1.28% vs prior close, +6.86% vs open (last 587.7650 at 2026-12-02 14:30 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 DELL +1.83% vs prior close, +5.44% vs open (last 359.4700 at 2026-12-02 14:30 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Simply Wall St. 12-02 13:11 ET: Dell Technologies (DELL) Lifted Guidance, Is The Stock Still Cheap? <https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-lifted-guidance-181144116.html> || 24/7 Wall St. 12-02 12:03 ET: Supermicro Just Reported $19.9 Billion in Quarterly Sales. Its Growth Story Is Far From Over <https://finance.yahoo.com/markets/stocks/articles/supermicro-just-reported-19-9-170302527.html> || Trefis 12-02 11:52 ET: Why Is Dell Stock Going Up? <https://finance.yahoo.com/markets/stocks/articles/why-dell-stock-going-165249329.html>"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 ASTS +1.96% vs prior close, +5.42% vs open (last 30.1300 at 2026-12-02 14:30 ET; held (fiveday); signal_log 2026-11-30 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-02 13:35 ET: If I Could Buy Only 1 Beaten-Down Space Stock Before 2027, This Would Be It <https://finance.yahoo.com/markets/stocks/articles/could-buy-only-1-beaten-183502053.html> || 24/7 Wall St. 12-02 13:03 ET: This Company\u2019s Backlog Could Tell Investors Something Important About Its Future <https://finance.yahoo.com/markets/stocks/articles/company-backlog-could-tell-investors-180335867.html> || Trefis 12-02 09:20 ET: Is AST SpaceMobile Stock Riskier Than It Feels? <https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-stock-riskier-feels-142045521.html>"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 IONQ +2.65% vs prior close, +5.88% vs open (last 28.6300 at 2026-12-02 14:30 ET; held (daytrade); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 NEO +4.64% vs prior close, +5.87% vs open (last 18.0300 at 2026-12-02 14:30 ET; signal_log 2026-12-01 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 CRL +5.18% vs prior close, +4.79% vs open (last 362.6650 at 2026-12-02 14:29 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Simply Wall St. 12-02 10:13 ET: Charles River Laboratories (CRL) Stock Looks Reasonable Following A 97% Run <https://finance.yahoo.com/markets/stocks/articles/charles-river-laboratories-crl-stock-151357544.html> || Simply Wall St. 12-02 05:09 ET: Charles River Laboratories International (CRL) Expands Microbial Capacity, Is The Stock Fully Valued? <https://finance.yahoo.com/markets/stocks/articles/charles-river-laboratories-international-crl-100920601.html> || MT Newswires 12-01 16:29 ET: Charles River Laboratories International Insider Sold Shares Worth $1,964,301, According to a Recent SEC Filing <https://finance.yahoo.com/markets/stocks/articles/charles-river-laboratories-international-insider-212948995.html>"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 NIO -5.97% vs prior close, -3.08% vs open (last 2.5200 at 2026-12-02 14:30 ET; signal_log 2026-12-01 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 TARA +6.44% vs prior close, +6.44% vs open (last 3.4700 at 2026-12-02 14:30 ET; signal_log 2026-11-30 clinical_trial_positive) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 AD +6.72% vs prior close, +0.03% vs open (last 30.0200 at 2026-12-02 14:29 ET; signal_log 2026-12-02 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-02 05:41 ET: Raymond James Upgrades Array Digital Infrastructure to Strong Buy From Market Perform, Price Target is $45 <https://finance.yahoo.com/markets/stocks/articles/raymond-james-upgrades-array-digital-104126134.html> || Simply Wall St. 11-29 07:11 ET: 3 U.S. Value Stocks With Real Assets and Profits Worth Watching <https://finance.yahoo.com/markets/stocks/articles/3-u-value-stocks-real-121140211.html> || MT Newswires 11-16 06:49 ET: RBC Cuts Price Target on Array Digital Infrastructure to $33 From $40, Keeps Sector Perform Rating <https://finance.yahoo.com/markets/stocks/articles/rbc-cuts-price-target-array-114911828.html>"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 TDS +6.88% vs prior close, +1.66% vs open (last 33.0900 at 2026-12-02 14:30 ET; signal_log 2026-12-02 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 NTAP -7.34% vs prior close, -0.84% vs open (last 166.5400 at 2026-12-02 14:30 ET; signal_log 2026-12-02 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 SHLS -8.73% vs prior close, -8.08% vs open (last 7.7400 at 2026-12-02 14:30 ET; signal_log 2026-11-25 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 INFQ +9.12% vs prior close, +11.33% vs open (last 8.7950 at 2026-12-02 14:30 ET; signal_log 2026-12-01 product) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Simply Wall St. 12-02 05:08 ET: Infleqtion (INFQ) Stock Looks Overvalued Despite Its 53% Slump <https://finance.yahoo.com/markets/stocks/articles/infleqtion-infq-stock-looks-overvalued-100851772.html> || Simply Wall St. 12-02 04:10 ET: Infleqtion (INFQ) Could Be 68% Undervalued On Nvidia Quantum Center News <https://finance.yahoo.com/markets/stocks/articles/infleqtion-infq-could-68-undervalued-091059693.html> || Simply Wall St. 12-01 20:17 ET: Infleqtion (INFQ) Teams Up On Quantum Networking to Test Interoperable Computing Systems <https://finance.yahoo.com/technology/ai/articles/infleqtion-infq-teams-quantum-networking-011734011.html>"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 GTLB +9.41% vs prior close, -10.81% vs open (last 52.0450 at 2026-12-02 14:30 ET; signal_log 2026-12-02 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-02 12:29 ET: GitLab (GTLB) Q3 2027 Earnings Call Transcript <https://finance.yahoo.com/markets/stocks/articles/gitlab-gtlb-q3-2027-earnings-172901708.html> || Motley Fool 12-02 12:28 ET: Why GitLab Stock Skyrocketed Today <https://finance.yahoo.com/markets/stocks/articles/why-gitlab-stock-skyrocketed-today-172810386.html> || MT Newswires 12-02 11:55 ET: GitLab Posts Another 'Solid Quarter' With Growth Acceleration in Net Annual Recurring Revenue, RBC Says <https://finance.yahoo.com/markets/stocks/articles/gitlab-posts-another-apos-solid-165528683.html>"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 BOX +9.77% vs prior close, +3.36% vs open (last 50.1300 at 2026-12-02 14:30 ET; signal_log 2026-12-02 earnings) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-02 14:04 ET: Top Midday Gainers <https://finance.yahoo.com/markets/stocks/articles/top-midday-gainers-190432622.html> || Proactive 12-02 13:44 ET: Box\u2019s growth acceleration strengthens AI investment case, says BofA <https://finance.yahoo.com/technology/ai/articles/box-growth-acceleration-strengthens-ai-184400940.html> || Motley Fool 12-02 12:29 ET: Box (BOX) Q3 2027 Earnings Call Transcript <https://finance.yahoo.com/markets/stocks/articles/box-box-q3-2027-earnings-172901732.html>"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 SLGL -11.53% vs prior close, -6.22% vs open (last 234.4570 at 2026-12-02 14:30 ET; signal_log 2026-11-30 clinical_trial_positive) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 M -15.07% vs prior close, -9.68% vs open (last 21.0450 at 2026-12-02 14:30 ET; signal_log 2026-12-02 earnings) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 SMMT +15.46% vs prior close, +12.26% vs open (last 27.1100 at 2026-12-02 14:30 ET; signal_log 2026-11-30 clinical_trial_positive; signal_log 2026-12-02 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 MDB -17.01% vs prior close, -5.60% vs open (last 278.8600 at 2026-12-02 14:30 ET; signal_log 2026-12-02 analyst_commentary; signal_log 2026-12-02 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MOVER 2026-12-02 NWL +20.05% vs prior close, +9.07% vs open (last 7.0350 at 2026-12-02 14:30 ET; signal_log 2026-12-02 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "--- movers run 2026-12-02 14:30 ET"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "FEED PUSHED: latest.json (450,336 bytes, valid JSON, generated_at 2026-12-02T13:34:16-05:00) to mattaslan817/vibe-trading-feed main, commit b2c0e4885201ddf1d16977a04aaa96726a693a50; raw file byte-identical"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "--- feed push 2026-12-02 13:35 ET"
+  },
+  {
+   "date": "2026-12-02",
    "text": "MOVER 2026-12-02 MRVL -0.36% vs prior close, +5.88% vs open (last 153.1150 at 2026-12-02 13:32 ET; signal_log 2026-12-02 analyst_downgrade; signal_log 2026-12-02 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
   },
   {
@@ -12046,106 +12146,6 @@
   {
    "date": "2026-12-02",
    "text": "NOT FILLED 2026-12-02-open-fiveday-buy-AMGN: no sleeve cash"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve signals | BUY 29.254860 VSTS @ $16.5583 (quote $16.5500 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $484.41, fee $0.00 (0.00%) | beta 1.1 | Signals v0.5.1 two evidence types: FQ4 earnings beat adj EPS 0.21 vs 0.17 (TheFly 07:06 ET 12-01: https://www.tipranks.com/news/the-fly/vestis-reports-q4-adjusted-eps-21c-consensus-17c-thefly-news) + Baird Neutral->Outperform PT 21 (Investing.com 02:43 ET 12-02: https://www.investing.com/news/analyst-ratings/baird-upgrades-vestis-stock-rating-to-outperform-on-turnaround-progress-93CH-5060526; StreetInsider https://www.streetinsider.com/Analyst+Comments/Baird+Upgrades+Vestis+Corp+%28VSTS%29+to+Outperform/27423506.html); pc 15.78 > 50d 14.29; caution: rev slight miss, extended (+8% 12-01), one AI aggregator blurb contradicts consensus (unverified); Sonnet 6/6 + synthesis SUPPORT; found 2026-12-02 05:49 ET (6AM run); also held DX + 5-day"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve signals | SELL 0.656755 SPY @ $737.5810 (quote $737.9500 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $484.41, fee $0.00 (0.00%) | beta 1.0 | fund VSTS from idle SPY"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve signals | BUY 45.633170 CX @ $10.6153 (quote $10.6100 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $484.41, fee $0.00 (0.00%) | beta 0.9 | Signals v0.5.1 two orgs: HSBC Hold->Buy PT 13.30 (TheFly 05:00 ET 12-01: https://www.tipranks.com/news/the-fly/cemex-upgraded-to-buy-from-hold-at-hsbc-thefly-news) + RBC Sector Perform->Outperform PT 14.25 (Investing.com 02:42 ET 12-02: https://www.investing.com/news/analyst-ratings/cemex-stock-rating-upgraded-by-rbc-capital-on-valuation-mexico-recovery-93CH-5060524; StreetInsider https://www.streetinsider.com/Analyst+Comments/RBC+Capital+Upgrades+CEMEX+%28CX%29+to+Outperform/27423508.html); Q3 beat context; pc 10.39 > 50d 10.09; no negative news; Sonnet 6/6 + synthesis SUPPORT; found 2026-12-02 05:49 ET (6AM run); also held DX + 5-day"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve signals | SELL 0.656756 SPY @ $737.5810 (quote $737.9500 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $484.41, fee $0.00 (0.00%) | beta 1.0 | fund CX from idle SPY"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve daytrade | BUY 1.731336 PAC @ $231.0355 (quote $230.9200 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.3 | DX v0.5.11 one_filter (waived: two_source) | 6AM: MS EW->OW PT 255 (from 210); pc 225.99 > 50d 220.41 (+2.5%); one org; traffic decline is the known backdrop, no new negative news | sources: Morgan Stanley: https://www.investing.com/news/analyst-ratings/grupo-aeroportuario-del-pacifico-stock-rating-upgraded-by-morgan-stanley-on-valuation-reset-93CH-5060477"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve daytrade | SELL 0.542313 SPY @ $737.5810 (quote $737.9500 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund PAC from idle SPY"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve daytrade | BUY 2.193931 MSA @ $182.3211 (quote $182.2300 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.5 | DX v0.5.11 one_filter (waived: two_source) | 6AM: JPM Neutral->Overweight PT 230; pc 178.88 > 50d 178.48 (+0.2%); one org (TheFly/StreetInsider relay same note); no negative news found | sources: JPMorgan: https://www.tipranks.com/news/the-fly/msa-safety-upgraded-to-overweight-from-neutral-at-jpmorgan-thefly-news"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve daytrade | SELL 0.542313 SPY @ $737.5810 (quote $737.9500 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund MSA from idle SPY"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "NOT FILLED 2026-12-02-open-fiveday-buy-MRVL: no sleeve cash"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "NOT FILLED 2026-12-02-open-fiveday-buy-MDB: no sleeve cash"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "NOT FILLED 2026-12-02-open-fiveday-buy-NTAP: no sleeve cash"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | BUY 0.149826 PSX @ $252.7663 (quote $252.6400 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $37.87, fee $0.00 (0.00%) | beta 0.3 | 5-DAY v0.5.17 analyst_upgrade | Goldman (Mehta) Neutral->Buy PT 305 (from 297): Mid-Con refining improvement, accelerated deleveraging, undervalued midstream, Western Gateway. pc 250.83 < 50d 264.99. Also held in Momentum (bought 12-01). 6AM found 05:46 ET | sources: Goldman Sachs (TheFly via TipRanks pub 23:55 ET 12-01; Investing.com 03:12 ET) | found 2026-12-02 05:46"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | SELL 0.051344 SPY @ $737.5810 (quote $737.9500 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $37.87, fee $0.00 (0.00%) | beta 1.0 | fund PSX from idle SPY"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | BUY 2.214941 PAC @ $231.0355 (quote $230.9200 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $511.73, fee $0.00 (0.00%) | beta 0.3 | 5-DAY v0.5.17 analyst_upgrade | Morgan Stanley Equalweight->Overweight PT 255 (from 210): valuation reset after traffic declines (Sep -7.3%, Oct -7.0%), faster earnings growth than peers; guidance miss largely priced. pc 225.99 > 50d 220.41. ADR; thin PM. 6AM found 05:47 ET | sources: Morgan Stanley (Investing.com 02:11 ET; TheFly via TipRanks; StreetInsider) | found 2026-12-02 05:47"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | SELL 0.693795 SPY @ $737.5810 (quote $737.9500 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $511.73, fee $0.00 (0.00%) | beta 1.0 | fund PAC from idle SPY"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | BUY 2.806751 MSA @ $182.3211 (quote $182.2300 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $511.73, fee $0.00 (0.00%) | beta 0.5 | 5-DAY v0.5.17 analyst_upgrade | JPMorgan (Sano) Neutral->Overweight PT 230 (from 220): MSD organic growth through FY27, innovation pipeline, replacement cycle, software adoption; part of JPM smid-cap industrials 2027 outlook. pc 178.88 > 50d 178.48. 6AM run found 05:50 ET | sources: JPMorgan (TheFly via TipRanks pub 05:05 ET; StreetInsider) | found 2026-12-02 05:50"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | SELL 0.693795 SPY @ $737.5810 (quote $737.9500 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $511.73, fee $0.00 (0.00%) | beta 1.0 | fund MSA from idle SPY"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | BUY 390.045299 CALC @ $1.2906 (quote $1.2900 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $503.41, fee $0.00 (0.00%) | beta 0.3 | 5-DAY v0.5.17 analyst_upgrade | HCW Neutral->Buy PT 8 (pulmonary hypertension program, AP Ph2b FDA alignment); WEAK: ~$1 microcap, pc 1.11 below 50d ~1.37, thin volume; +12.6% at 11:30; found hourly 11:35 | sources: H.C. Wainwright (TheFly via TipRanks 06:05 ET; Benzinga 06:12; Investing.com 06:40) | found 2026-12-01T11:35-05:00"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | SELL 0.682515 SPY @ $737.5810 (quote $737.9500 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $503.41, fee $0.00 (0.00%) | beta 1.0 | fund CALC from idle SPY"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "SKIPPED 2026-12-02-open-fiveday-buy-YPF: gap-up >3%, premarket 35.6400 vs prior close 34.4900 = 3.33% (8:30-9:15 last 09:10 ET)"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | BUY 8.281080 TEM @ $60.7904 (quote $60.7600 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $503.41, fee $0.00 (0.00%) | beta 2.2 | 5-DAY v0.5.17 analyst_upgrade | Stifel Hold->Buy PT 80 unchanged ('nice entry point' after AI selloff); pc 59.87 below 50d ~71.3; +7.0% at 11:35; found hourly 11:35 | sources: Stifel (TheFly via Yahoo 09:40 ET; CNBC; Briefing) | found 2026-12-01T11:35-05:00"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | SELL 0.682515 SPY @ $737.5810 (quote $737.9500 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $503.41, fee $0.00 (0.00%) | beta 1.0 | fund TEM from idle SPY"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | BUY 45.248060 COMP @ $11.1256 (quote $11.1200 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $503.41, fee $0.00 (0.00%) | beta 1.5 | 5-DAY v0.5.17 analyst_upgrade | MS EW->OW PT 13 (from 12) after coverage transfer; found hourly 11:35 | sources: Morgan Stanley (Investing.com 01:31 ET; TheFly 09:40 ET) | found 2026-12-01T11:35-05:00"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | SELL 0.682515 SPY @ $737.5810 (quote $737.9500 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $503.41, fee $0.00 (0.00%) | beta 1.0 | fund COMP from idle SPY"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "PAPER TRADE 2026-12-02 | sleeve fiveday | BUY 5.913945 OGS @ $85.1225 (quote $85.0800 at 2026-12-02 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $503.41, fee $0.00 (0.00%) | beta -0.0 | 5-DAY v0.5.17 analyst_upgrade | Jefferies Hold->Buy PT 94 (from 80); FY27 EPS guide mid 5.12 vs 5.06; found hourly 11:35 | sources: Jefferies (TheFly via TipRanks 09:35 ET) | found 2026-12-01T11:35-05:00"
   }
  ],
  "latest_reflection": {
