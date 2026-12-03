@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-03T13:30:28-05:00",
+ "generated_at": "2026-12-03T14:30:58-05:00",
  "as_of_date": "2026-12-02",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -8328,7 +8328,7 @@
   {
    "setup": "X_orb15_inplay",
    "trades": 113,
-   "open_or_pending": 0,
+   "open_or_pending": 14,
    "win_rate_pct": 26.5,
    "net_per_trade_pct": -0.512,
    "total_net_pct_sum": -57.86,
@@ -8342,7 +8342,7 @@
   {
    "setup": "X_orb30_inplay",
    "trades": 101,
-   "open_or_pending": 0,
+   "open_or_pending": 12,
    "win_rate_pct": 28.7,
    "net_per_trade_pct": -0.457,
    "total_net_pct_sum": -46.2,
@@ -8356,7 +8356,7 @@
   {
    "setup": "X_vwap_reclaim",
    "trades": 1257,
-   "open_or_pending": 0,
+   "open_or_pending": 68,
    "win_rate_pct": 35.7,
    "net_per_trade_pct": -0.171,
    "total_net_pct_sum": -214.57,
@@ -8370,7 +8370,7 @@
   {
    "setup": "X_first_pullback",
    "trades": 352,
-   "open_or_pending": 0,
+   "open_or_pending": 9,
    "win_rate_pct": 34.4,
    "net_per_trade_pct": -0.061,
    "total_net_pct_sum": -21.36,
@@ -11837,6 +11837,154 @@
  "alerts": [
   {
    "date": "2026-12-03",
+   "text": "2026-12-03 14:35 ET hourly 14:25: no new trades; movers new RSI/CLF/S reviewed -> no action; shadow_check pm + spreads 1430 run at 14:29 ET (first pm run used system python, pm_shadow yfinance error; rerun with .venv OK)"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 SNOW -3.01% vs prior close, -5.49% vs open (last 289.7650 at 2026-12-03 14:27 ET; signal_log 2026-12-03 earnings_mixed) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 CLF -3.89% vs prior close, -5.14% vs open (last 11.6200 at 2026-12-03 14:27 ET; signal_log 2026-12-03 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-03 07:10 ET: Jefferies Upgrades Cleveland-Cliffs to Buy From Hold, $14 Price Target <https://finance.yahoo.com/markets/stocks/articles/jefferies-upgrades-cleveland-cliffs-buy-121042271.html> || The Wall Street Journal 12-02 18:04 ET: Cleveland-Cliffs CEO Goncalves to Be Succeeded by Son, Become Executive Chairman <https://finance.yahoo.com/m/eb487e9a-f3f0-38e6-8a34-e616e6c0e310/cleveland-cliffs-ceo.html> || MT Newswires 12-02 16:42 ET: Cleveland-Cliffs Names Celso Goncalves CEO <https://finance.yahoo.com/markets/stocks/articles/cleveland-cliffs-names-celso-goncalves-214229610.html>"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 MRVL +5.05% vs prior close, +3.51% vs open (last 161.7000 at 2026-12-03 14:27 ET; signal_log 2026-12-02 analyst_downgrade; signal_log 2026-12-02 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 MU +5.11% vs prior close, +2.44% vs open (last 756.2750 at 2026-12-03 14:27 ET; held (momentum); signal_log 2026-12-03 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 LITE +5.35% vs prior close, +3.59% vs open (last 618.7450 at 2026-12-03 14:27 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 S +5.42% vs prior close, -0.55% vs open (last 27.0200 at 2026-12-03 14:27 ET; held (daytrade); signal_log 2026-12-03 sympathy_regulatory_theme; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 CRM -5.58% vs prior close, +5.34% vs open (last 181.6400 at 2026-12-03 14:27 ET; signal_log 2026-12-03 earnings_guidance_negative) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 AMD +5.70% vs prior close, +4.03% vs open (last 483.8600 at 2026-12-03 14:27 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Reuters 12-03 14:11 ET: Wall Street mixed after senators grill Nvidia CEO <https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html> || The Wall Street Journal 12-03 13:15 ET: \u26a1Flash Heard: Encryption Worries Drive a Rally for Defenders <https://finance.yahoo.com/m/368e9383-5c01-3fd3-aeec-8c0951c67a9a/%E2%9A%A1flash-heard%3A-encryption.html>"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 GDRX -5.91% vs prior close, -3.46% vs open (last 2.2300 at 2026-12-03 14:27 ET; signal_log 2026-11-30 analyst_downgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 ALVO -6.05% vs prior close, -5.80% vs open (last 3.5700 at 2026-12-03 14:24 ET; signal_log 2026-11-27 legal_injunction) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Simply Wall St. 11-27 22:11 ET: Alvotech (ALVO) Stock May Be A Bargain As Its US Appeal Starts <https://finance.yahoo.com/markets/stocks/articles/alvotech-alvo-stock-may-bargain-031124187.html> || Simply Wall St. 11-27 16:14 ET: Alvotech (ALVO), What Is Behind The Fresh Attention? <https://finance.yahoo.com/healthcare/articles/alvotech-alvo-behind-fresh-attention-211415444.html> || MT Newswires 11-27 12:19 ET: Sector Update: Healthcare Stocks Edge Higher Friday Afternoon <https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-edge-higher-171948753.html>"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 MKSI +6.07% vs prior close, +2.01% vs open (last 223.2550 at 2026-12-03 14:27 ET; signal_log 2026-12-03 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 CPRT -6.09% vs prior close, -4.28% vs open (last 27.8550 at 2026-12-03 14:27 ET; signal_log 2026-12-01 earnings_miss) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Simply Wall St. 12-02 21:17 ET: Copart (CPRT) Appoints Sumedh Deo To Lead FP&A And Corporate Development <https://finance.yahoo.com/markets/stocks/articles/copart-cprt-appoints-sumedh-deo-021707648.html> || Simply Wall St. 12-02 20:15 ET: Copart (CPRT) Could Be 40% Undervalued Following Its Earnings Miss <https://finance.yahoo.com/markets/stocks/articles/copart-cprt-could-40-undervalued-011513281.html> || Simply Wall St. 12-02 17:11 ET: Copart (CPRT) Stock Looks Reasonable On Mixed Quarterly Results <https://finance.yahoo.com/markets/stocks/articles/copart-cprt-stock-looks-reasonable-221144058.html>"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 DELL +6.12% vs prior close, +3.71% vs open (last 379.0100 at 2026-12-03 14:27 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 FIVE +6.34% vs prior close, +1.56% vs open (last 220.3900 at 2026-12-03 14:27 ET; signal_log 2026-12-03 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 MCHP +6.66% vs prior close, +4.60% vs open (last 65.9500 at 2026-12-03 14:27 ET; signal_log 2026-11-30 guidance_raise_spinoff) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 LDOS +6.74% vs prior close, +4.66% vs open (last 140.8800 at 2026-12-03 14:27 ET; signal_log 2026-12-02 josh_x) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 CHKP +7.21% vs prior close, +6.56% vs open (last 174.5000 at 2026-12-03 14:27 ET; held (daytrade); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 SLGL -7.57% vs prior close, -5.64% vs open (last 223.6400 at 2026-12-03 14:25 ET; signal_log 2026-11-30 clinical_trial_positive) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 MLTX +8.98% vs prior close, +4.19% vs open (last 15.9000 at 2026-12-03 14:26 ET; signal_log 2026-12-03 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 INFQ +10.08% vs prior close, +4.50% vs open (last 10.1050 at 2026-12-03 14:27 ET; signal_log 2026-12-01 product) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 COIN -11.16% vs prior close, -1.99% vs open (last 96.0400 at 2026-12-03 14:27 ET; held (fiveday); signal_log 2026-11-30 analyst_upgrade; signal_log 2026-12-03 macro_shock; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 12-03 13:00 ET: Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm <https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html> || TheStreet 12-03 12:57 ET: Bitcoin crash drags Strategy, Coinbase, Circle stocks down <https://finance.yahoo.com/markets/crypto/articles/bitcoin-crash-drags-strategy-coinbase-175749308.html>"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 OKTA +12.19% vs prior close, +2.79% vs open (last 235.9700 at 2026-12-03 14:27 ET; signal_log 2026-12-02 earnings) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 CRWD +14.91% vs prior close, +5.44% vs open (last 274.9300 at 2026-12-03 14:27 ET; signal_log 2026-11-30 product) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 ZS +15.50% vs prior close, +5.78% vs open (last 306.0100 at 2026-12-03 14:27 ET; signal_log 2026-11-30 analyst_downgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 SAIC +15.63% vs prior close, +10.13% vs open (last 173.4600 at 2026-12-03 14:26 ET; signal_log 2026-12-03 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 PANW +16.26% vs prior close, +5.41% vs open (last 470.3700 at 2026-12-03 14:27 ET; signal_log 2026-12-03 regulatory_theme) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 RBRK +17.16% vs prior close, +12.18% vs open (last 119.5200 at 2026-12-03 14:27 ET; signal_log 2026-12-01 earnings_guidance_negative) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 RSI +19.73% vs prior close, +10.45% vs open (last 13.1100 at 2026-12-03 14:27 ET; signal_log 2026-12-03 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 VSXY -26.17% vs prior close, -9.13% vs open (last 71.3400 at 2026-12-03 14:27 ET; signal_log 2026-12-03 earnings_miss) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 BLBD -27.11% vs prior close, -5.73% vs open (last 42.1090 at 2026-12-03 14:27 ET; signal_log 2026-12-03 earnings_guidance_negative) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-03 13:06 ET: Blue Bird: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/blue-bird-3-key-takeaways-180630496.html> || Motley Fool 12-03 12:51 ET: Why Blue Bird Corporation Stock Crashed Today <https://finance.yahoo.com/markets/stocks/articles/why-blue-bird-corporation-stock-175118216.html> || InvestorsHub 12-03 06:17 ET: Why Is Blue Bird Stock Falling Today Despite Record Annual Results? <https://finance.yahoo.com/markets/stocks/articles/why-blue-bird-stock-falling-111701586.html>"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 NTSK +28.81% vs prior close, +15.77% vs open (last 36.4800 at 2026-12-03 14:27 ET; signal_log 2026-12-03 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "MOVER 2026-12-03 AI -32.41% vs prior close, -16.69% vs open (last 7.4150 at 2026-12-03 14:27 ET; signal_log 2026-12-03 earnings_guidance_negative) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-03 13:38 ET: C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast <https://finance.yahoo.com/markets/stocks/articles/c3-ai-stock-plunges-19-183829654.html> || Motley Fool 12-03 13:13 ET: C3.ai: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/c3-ai-3-key-takeaways-181312586.html> || Motley Fool 12-03 13:00 ET: Why C3.ai Stock Is Down Today <https://finance.yahoo.com/markets/stocks/articles/why-c3-ai-stock-down-180002043.html>"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "--- movers run 2026-12-03 14:27 ET"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "2026-12-03 13:36 ET hourly 13:25: DATA GAP options persists: daytrade_exp.py chain S empty; option sympathy fails closed"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "2026-12-03 13:36 ET hourly 13:25: CANVAS NOT UPDATED: bot/pages readCanvas/editCanvas tools not available to this executor run (trades changed: DX S, RPD, ODFL)"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "2026-12-03 13:36 ET hourly 13:25: FEED PUSH OK commit 7e880be5ef09592596a677e92f3fdb1d8e59d10f (latest.json 454352 bytes, raw file byte-identical)"
+  },
+  {
+   "date": "2026-12-03",
    "text": "5-DAY REJECTED RSI (analyst_upgrade): no cash: 5% of $10,344.09 = $517.20; clipped to available cash $0.00 (no leverage)"
   },
   {
@@ -12286,154 +12434,6 @@
   {
    "date": "2026-12-03",
    "text": "MOVER 2026-12-03 ZS +14.15% vs prior close, +4.54% vs open (last 302.4410 at 2026-12-03 11:26 ET; signal_log 2026-11-30 analyst_downgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 RBRK +15.05% vs prior close, +10.16% vs open (last 117.3600 at 2026-12-03 11:26 ET; signal_log 2026-12-01 earnings_guidance_negative) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 OKTA +15.44% vs prior close, +5.77% vs open (last 242.8250 at 2026-12-03 11:26 ET; signal_log 2026-12-02 earnings) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 PANW +15.78% vs prior close, +4.98% vs open (last 468.4200 at 2026-12-03 11:26 ET; signal_log 2026-12-03 regulatory_theme) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 SAIC +17.14% vs prior close, +11.57% vs open (last 175.7150 at 2026-12-03 11:26 ET; signal_log 2026-12-03 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 VSXY -23.31% vs prior close, -5.60% vs open (last 74.1070 at 2026-12-03 11:26 ET; signal_log 2026-12-03 earnings_miss) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 BLBD -25.03% vs prior close, -3.04% vs open (last 43.3100 at 2026-12-03 11:26 ET; signal_log 2026-12-03 earnings_guidance_negative) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: InvestorsHub 12-03 06:17 ET: Why Is Blue Bird Stock Falling Today Despite Record Annual Results? <https://finance.yahoo.com/markets/stocks/articles/why-blue-bird-stock-falling-111701586.html> || Motley Fool 12-03 01:28 ET: Blue Bird (BLBD) Q4 2026 Earnings Call Transcript <https://finance.yahoo.com/markets/stocks/articles/blue-bird-blbd-q4-2026-062831279.html> || MarketBeat 12-02 19:14 ET: Blue Bird Q4 Earnings Call Highlights <https://finance.yahoo.com/markets/stocks/articles/blue-bird-q4-earnings-call-001412847.html>"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 AI -26.62% vs prior close, -9.55% vs open (last 8.0500 at 2026-12-03 11:26 ET; signal_log 2026-12-03 earnings_guidance_negative) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-03 11:02 ET: C3.ai's Withdrawal of Fiscal 2027 Revenue Guidance Will Likely Be Viewed Negatively, BofA Says <https://finance.yahoo.com/markets/stocks/articles/c3-ai-apos-withdrawal-fiscal-160227523.html> || Barrons.com 12-03 10:52 ET: C3.ai Stock Plunges After Pulling Guidance\u2014and That\u2019s Not the Only Red Flag <https://finance.yahoo.com/m/f774ce11-2eb3-3e13-a693-594278899cc8/c3.ai-stock-plunges-after.html> || Proactive 12-03 10:22 ET: C3.ai shares plunge 27% after company withdraws full-year guidance <https://finance.yahoo.com/technology/ai/articles/c3-ai-shares-plunge-27-152200950.html>"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 NTSK +29.77% vs prior close, +16.63% vs open (last 36.7500 at 2026-12-03 11:26 ET; signal_log 2026-12-03 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "--- movers run 2026-12-03 11:26 ET"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "2026-12-03 10:48 ET FEED PUSH FAILED (hourly 10:25): GitHub push_files approval card expired unanswered; feed/latest.json exported valid (442919 bytes) but not pushed"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "PAPER TRADE 2026-12-03 | sleeve daytrade | BUY 2.325095 CHKP @ $172.0360 (quote $171.9500 at 2026-12-03 10:27 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.2 | DX v0.5.11 sympathy (waived: sympathy_readthrough) | Cyber sympathy to NSA/CISA AI-cryptography warning (PANW 465.23 +14.99%, CRWD +12.85% 10:26 ET). 6AM watch #2 triggers confirmed: CHKP 171.70 +5.49% = 37% of PANW move (<50%), >= pc 162.77; Sonnet 6AM review s7 | sources: CNBC: https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "PAPER TRADE 2026-12-03 | sleeve daytrade | SELL 0.544013 SPY @ $735.2772 (quote $735.6450 at 2026-12-03 10:27 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund CHKP from idle SPY"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "--- dx stock run 2026-12-03 10:27 ET"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "PAPER TRADE 2026-12-03 | sleeve daytrade | BUY 8.067805 VRNS @ $49.5798 (quote $49.5550 at 2026-12-03 10:26 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.0 | DX v0.5.11 sympathy (waived: sympathy_readthrough) | Cyber sympathy to NSA/CISA AI-cryptography warning (PANW 465.23 +14.99%, CRWD +12.85% 10:26 ET). 6AM watch #1 triggers confirmed: VRNS 49.555 >= pc 49.19, VRNS +0.74% < half of PANW; Sonnet 6AM review s7 | sources: CNBC: https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "PAPER TRADE 2026-12-03 | sleeve daytrade | SELL 0.544024 SPY @ $735.2622 (quote $735.6300 at 2026-12-03 10:27 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund VRNS from idle SPY"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "--- dx stock run 2026-12-03 10:27 ET"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "DX REJECTED CHKP (sympathy): sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "--- dx stock run 2026-12-03 10:27 ET"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "DX REJECTED VRNS (sympathy): quote 2026-12-03 10:26:00-05:00 is before found_at 2026-12-03 10:27:00-05:00 (no backdating); retry later"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "--- dx stock run 2026-12-03 10:27 ET"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 DG -0.00% vs prior close, +5.22% vs open (last 133.3200 at 2026-12-03 10:26 ET; signal_log 2026-12-03 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 KR +2.41% vs prior close, +5.03% vs open (last 68.5500 at 2026-12-03 10:26 ET; signal_log 2026-12-03 earnings_mixed) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 OOMA +4.30% vs prior close, +5.09% vs open (last 19.4000 at 2026-12-03 10:23 ET; signal_log 2026-12-02 earnings) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 TEM +4.31% vs prior close, +5.19% vs open (last 65.8600 at 2026-12-03 10:26 ET; held (fiveday); signal_log 2026-12-01 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 CPRT -5.11% vs prior close, -3.28% vs open (last 28.1450 at 2026-12-03 10:26 ET; signal_log 2026-12-01 earnings_miss) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Simply Wall St. 12-02 21:17 ET: Copart (CPRT) Appoints Sumedh Deo To Lead FP&A And Corporate Development <https://finance.yahoo.com/markets/stocks/articles/copart-cprt-appoints-sumedh-deo-021707648.html> || Simply Wall St. 12-02 20:15 ET: Copart (CPRT) Could Be 40% Undervalued Following Its Earnings Miss <https://finance.yahoo.com/markets/stocks/articles/copart-cprt-could-40-undervalued-011513281.html> || Simply Wall St. 12-02 17:11 ET: Copart (CPRT) Stock Looks Reasonable On Mixed Quarterly Results <https://finance.yahoo.com/markets/stocks/articles/copart-cprt-stock-looks-reasonable-221144058.html>"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 SNOW -5.22% vs prior close, -7.64% vs open (last 283.1700 at 2026-12-03 10:26 ET; signal_log 2026-12-03 earnings_mixed) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 AFRM -5.31% vs prior close, -2.70% vs open (last 63.2550 at 2026-12-03 10:26 ET; signal_log 2026-11-30 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-03 08:30 ET: Wall Street Analysts Think Affirm Holdings (AFRM) Is a Good Investment: Is It? <https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-affirm-133005885.html> || TIKR 12-03 08:25 ET: Cathie Wood, Dan Loeb and Another Famous Investor Own Block. Here\u2019s Who Bought Recently <https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dan-loeb-another-132540687.html> || Zacks 12-02 07:00 ET: Is the Options Market Predicting a Spike in Affirm Holdings Stock? <https://finance.yahoo.com/markets/options/articles/options-market-predicting-spike-affirm-120000343.html>"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 MRVL +5.46% vs prior close, +3.90% vs open (last 162.3200 at 2026-12-03 10:26 ET; signal_log 2026-12-02 analyst_downgrade; signal_log 2026-12-02 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 MKSI +5.47% vs prior close, +1.43% vs open (last 221.9900 at 2026-12-03 10:26 ET; signal_log 2026-12-03 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 DELL +5.47% vs prior close, +3.08% vs open (last 376.6930 at 2026-12-03 10:26 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 CE +5.48% vs prior close, +1.85% vs open (last 47.6550 at 2026-12-03 10:26 ET; signal_log 2026-12-03 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-03 07:11 ET: UBS Upgrades Celanese to Buy From Neutral, $76 Price Target <https://finance.yahoo.com/markets/stocks/articles/ubs-upgrades-celanese-buy-neutral-121145943.html> || Zacks 12-02 10:30 ET: Celanese (CE) Down 7.3% Since Last Earnings Report: Can It Rebound? <https://finance.yahoo.com/markets/stocks/articles/celanese-ce-down-7-3-153007723.html> || GuruFocus.com 11-27 11:45 ET: Tronox (TROX) Stock Is Up 12.3% Today Without Company News <https://finance.yahoo.com/markets/stocks/articles/tronox-trox-stock-12-3-164534724.html>"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 ASAN -5.52% vs prior close, -2.84% vs open (last 8.5500 at 2026-12-03 10:26 ET; signal_log 2026-12-02 earnings) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-02 20:25 ET: Why Investors Punished Asana Stock Today <https://finance.yahoo.com/markets/stocks/articles/why-investors-punished-asana-stock-012503280.html> || Investing.com 12-02 15:37 ET: Asana earnings analysis: questions answered and next catalysts <https://finance.yahoo.com/markets/stocks/articles/asana-earnings-analysis-questions-answered-203731062.html> || Proactive 12-02 14:47 ET: Asana shares look fully valued despite improving AI momentum, UBS says <https://finance.yahoo.com/technology/ai/articles/asana-shares-look-fully-valued-194700762.html>"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 LITE +6.07% vs prior close, +4.30% vs open (last 622.9690 at 2026-12-03 10:26 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 VSAT +6.09% vs prior close, -0.53% vs open (last 77.5800 at 2026-12-03 10:25 ET; signal_log 2026-11-30 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 LDOS +6.61% vs prior close, +4.53% vs open (last 140.7100 at 2026-12-03 10:26 ET; signal_log 2026-12-02 josh_x) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 MLTX +7.13% vs prior close, +2.42% vs open (last 15.6300 at 2026-12-03 10:26 ET; signal_log 2026-12-03 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-03",
-   "text": "MOVER 2026-12-03 U -7.14% vs prior close, -5.77% vs open (last 49.2700 at 2026-12-03 10:26 ET; held (signals); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
   }
  ],
  "latest_reflection": {
