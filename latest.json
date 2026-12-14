@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-14T11:36:10-05:00",
+ "generated_at": "2026-12-14T12:32:21-05:00",
  "as_of_date": "2026-12-11",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -18,7 +18,7 @@
   "pre_deposit_close": null,
   "cash": 0.0,
   "open_positions": 51,
-  "realized_pnl": -233.36,
+  "realized_pnl": -256.27,
   "valuation_note": "Valued at the last close or quote already recorded in the ledgers; not live prices."
  },
  "benchmark": {
@@ -1851,8 +1851,8 @@
    "cap": "waived (owner-directed assessment size; not a promotion)",
    "parked": false,
    "pre_deposit_close": null,
-   "open_positions": 12,
-   "realized_pnl": -38.72,
+   "open_positions": 10,
+   "realized_pnl": -61.63,
    "base_weight": 0.0,
    "experimental": true,
    "note": "idle cash held in SPY; TWR; contributions $10,000.00 (nav.csv); DX experiment v0.5.11"
@@ -2249,11 +2249,11 @@
    "is_idle_cash_in_spy": true,
    "entry_date": "2026-11-11",
    "entry_time_et": "2026-11-11 16:00 ET (official close; post-close contribution sweep)",
-   "shares": 6.599772,
-   "entry_price": 709.7668,
+   "shares": 8.081439,
+   "entry_price": 708.0091,
    "last_price": 705.29,
-   "cost_basis": 4684.3,
-   "market_value": 4654.75,
+   "cost_basis": 5721.73,
+   "market_value": 5699.76,
    "unrealized_pnl": -45.51,
    "pnl_pct": -0.68,
    "stop_price": null,
@@ -3092,31 +3092,6 @@
    "corr60": 0.1
   },
   {
-   "ticker": "PHM",
-   "sleeve": "daytrade",
-   "lot_id": "dx-PHM-2026-12-09",
-   "status": "open",
-   "is_idle_cash_in_spy": false,
-   "entry_date": "2026-12-09",
-   "entry_time_et": "2026-12-09 09:30 ET (official open)",
-   "shares": 3.197122,
-   "entry_price": 125.1125,
-   "last_price": 123.96,
-   "cost_basis": 400.0,
-   "market_value": 396.32,
-   "unrealized_pnl": -3.88,
-   "pnl_pct": -0.971,
-   "stop_price": 121.1059,
-   "target_price": 131.1225,
-   "exit_by_date": "2026-12-16",
-   "report_date": null,
-   "signal_type": "day-trade experiment v0.5.11",
-   "signal_link": "https://www.streetinsider.com/Upgrades/Citi+Upgrades+PulteGroup+%28PHM%29+to+Buy/27453361.html",
-   "reason": "DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter: Citi upgrade to Buy PT 161 (single source); pc 123.12 > 50d 122.73 (+0.3%); ATR 3.2%; weak homebuilder tape | sources: Citi: https://www.streetinsider.com/Upgrades/Citi+Upgrades+PulteGroup+%28PHM%29+to+Buy/27453361.html",
-   "beta60": 0.13,
-   "corr60": 0.07
-  },
-  {
    "ticker": "VRSK",
    "sleeve": "daytrade",
    "lot_id": "dx-VRSK-2026-12-10",
@@ -3215,31 +3190,6 @@
    "reason": "DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter: JPMorgan Neutral->Overweight PT 570 from 470 on BD Life Sciences integration execution (single source; Investing.com 03:28 ET, Goldesel/NL relays). pc 460.78 > 50d 456.88 (+0.85%); ATR 3.0%; 5d -5.3%; no PM print by 05:50 (post-mkt 460.00) | sources: JPMorgan: https://www.investing.com/news/analyst-ratings/waters-corp-stock-rating-upgraded-by-jpmorgan-on-bd-ls-integration-progress-93CH-5084602",
    "beta60": 0.89,
    "corr60": 0.61
-  },
-  {
-   "ticker": "CLX",
-   "sleeve": "daytrade",
-   "lot_id": "dx-CLX-2026-12-14",
-   "status": "open",
-   "is_idle_cash_in_spy": false,
-   "entry_date": "2026-12-14",
-   "entry_time_et": "2026-12-14 09:30 ET (official open)",
-   "shares": 3.471994,
-   "entry_price": 115.2076,
-   "last_price": 115.15,
-   "cost_basis": 400.0,
-   "market_value": 399.8,
-   "unrealized_pnl": null,
-   "pnl_pct": null,
-   "stop_price": 112.4084,
-   "target_price": 119.4063,
-   "exit_by_date": "2026-12-21",
-   "report_date": null,
-   "signal_type": "day-trade experiment v0.5.11",
-   "signal_link": "https://seekingalpha.com/news/4682060-clorox-attracts-a-bull-rating-from-evercore-with-its-reset-clicking",
-   "reason": "DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter: Evercore ISI In Line->Outperform (new-CEO reset clicking) (single org; Seeking Alpha 07:19 ET). pc 113.39 > 50d 98.07 (+15.6%); 5d +0.6%; PM 115.73 +2.06% (CNBC 07:36 ET, 11k sh) | sources: Evercore ISI: https://seekingalpha.com/news/4682060-clorox-attracts-a-bull-rating-from-evercore-with-its-reset-clicking",
-   "beta60": 0.34,
-   "corr60": 0.21
   },
   {
    "ticker": "WAT",
@@ -3468,6 +3418,40 @@
   }
  ],
  "closed_trades": [
+  {
+   "ticker": "PHM",
+   "sleeve": "daytrade",
+   "lot_id": "dx-PHM-2026-12-09",
+   "entry_date": "2026-12-09",
+   "entry_price": 125.1125,
+   "exit_date": "2026-12-14",
+   "exit_price": 121.0453,
+   "shares": 3.197122,
+   "pnl": -13.0,
+   "return_pct": -3.251,
+   "fees": 0.0,
+   "days_held": 3.0,
+   "exit_reason": "DX STOP (5-min bar stop: 5-min bar 12:15 ET low 121.0801 crossed stop 121.1059) [one_filter; waived two_source]",
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.streetinsider.com/Upgrades/Citi+Upgrades+PulteGroup+%28PHM%29+to+Buy/27453361.html"
+  },
+  {
+   "ticker": "CLX",
+   "sleeve": "daytrade",
+   "lot_id": "dx-CLX-2026-12-14",
+   "entry_date": "2026-12-14",
+   "entry_price": 115.2076,
+   "exit_date": "2026-12-14",
+   "exit_price": 112.3522,
+   "shares": 3.471994,
+   "pnl": -9.91,
+   "return_pct": -2.478,
+   "fees": 0.0,
+   "days_held": 0.0,
+   "exit_reason": "DX STOP (5-min bar stop: 5-min bar 11:45 ET low 112.3350 crossed stop 112.4084) [one_filter; waived two_source]",
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://seekingalpha.com/news/4682060-clorox-attracts-a-bull-rating-from-evercore-with-its-reset-clicking"
+  },
   {
    "ticker": "EW",
    "sleeve": "fiveday",
@@ -5856,6 +5840,70 @@
  "recent_fills": [
   {
    "date": "2026-12-14",
+   "time_et": "2026-12-14 12:31 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "buy",
+   "shares": 1.481667,
+   "quote_price": 699.83,
+   "fill_price": 700.1799,
+   "notional": 1037.43,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "idle sleeve cash held in SPY (v0.5)",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-14",
+   "time_et": "2026-12-14 12:31:32-05:00",
+   "sleeve": "daytrade",
+   "ticker": "IREN261218P00014000",
+   "side": "option_sell",
+   "shares": 1.0,
+   "quote_price": 2.61,
+   "fill_price": 2.61,
+   "notional": 261.0,
+   "fee": 0.65,
+   "price_source": "Yahoo Finance option_chain via yfinance (delayed snapshot; no greeks) (fetch time; Cboe unavailable)",
+   "reason": "PREMIUM TARGET (+75%)",
+   "beta60": null,
+   "corr60": null
+  },
+  {
+   "date": "2026-12-14",
+   "time_et": "2026-12-14 11:45 ET (5-min bar)",
+   "sleeve": "daytrade",
+   "ticker": "CLX",
+   "side": "sell",
+   "shares": 3.471994,
+   "quote_price": 112.4084,
+   "fill_price": 112.3522,
+   "notional": 390.09,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
+   "reason": "DX STOP (5-min bar stop: 5-min bar 11:45 ET low 112.3350 crossed stop 112.4084) [one_filter; waived two_source]",
+   "beta60": 0.34,
+   "corr60": 0.21
+  },
+  {
+   "date": "2026-12-14",
+   "time_et": "2026-12-14 12:15 ET (5-min bar)",
+   "sleeve": "daytrade",
+   "ticker": "PHM",
+   "side": "sell",
+   "shares": 3.197122,
+   "quote_price": 121.1059,
+   "fill_price": 121.0453,
+   "notional": 387.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
+   "reason": "DX STOP (5-min bar stop: 5-min bar 12:15 ET low 121.0801 crossed stop 121.1059) [one_filter; waived two_source]",
+   "beta60": 0.13,
+   "corr60": 0.07
+  },
+  {
+   "date": "2026-12-14",
    "time_et": "2026-12-14 10:38 ET",
    "sleeve": "daytrade",
    "ticker": "TRTX",
@@ -7389,70 +7437,6 @@
    "reason": "5-DAY v0.5.17 analyst_upgrade | Citi (Wuensch) Neutral->Buy PT 72 from 60 (medtech 2027 outlook; SI 05:02 ET, TheFly). pc 59.94 > 50d 59.60; PM 60.88 +1.57% | sources: Citi: https://www.streetinsider.com/Upgrades/Citi+Upgrades+Cooper+Companies+%28COO%29+to+Buy/27453357.html | found 2026-12-09 05:57 ET",
    "beta60": 0.16,
    "corr60": 0.1
-  },
-  {
-   "date": "2026-12-09",
-   "time_et": "2026-12-09 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.687101,
-   "quote_price": 722.22,
-   "fill_price": 721.8589,
-   "notional": 495.99,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "fund COO from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-09",
-   "time_et": "2026-12-09 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "VMC",
-   "side": "buy",
-   "shares": 1.762827,
-   "quote_price": 281.22,
-   "fill_price": 281.3606,
-   "notional": 495.99,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "5-DAY v0.5.17 analyst_upgrade | Berenberg Hold->Buy PT 340 from 283 (pricing power, margins; SI 02:16 ET, Investing 02:20). pc 278.15 > 50d 270.10; PM 280.60 +0.88% | sources: Berenberg: https://www.investing.com/news/analyst-ratings/berenberg-upgrades-vulcan-materials-stock-rating-to-buy-on-margin-outlook-93CH-5075510 | found 2026-12-09 05:57 ET",
-   "beta60": 0.67,
-   "corr60": 0.45
-  },
-  {
-   "date": "2026-12-09",
-   "time_et": "2026-12-09 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.687101,
-   "quote_price": 722.22,
-   "fill_price": 721.8589,
-   "notional": 495.99,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "fund VMC from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-09",
-   "time_et": "2026-12-09 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "DEO",
-   "side": "buy",
-   "shares": 4.71193,
-   "quote_price": 105.21,
-   "fill_price": 105.2626,
-   "notional": 495.99,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "5-DAY v0.5.17 analyst_upgrade | BNP Exane Neutral->Outperform PT GBp2330 from 1850 (cost savings; Investing 02:47 ET, SI 02:42). pc 105.38 > 50d 95.64; PM 105.37 -0.01% | sources: BNP Paribas Exane: https://www.investing.com/news/analyst-ratings/diageo-stock-rating-upgraded-by-bnp-paribas-exane-on-cost-savings-upside-potential-93CH-5075538 | found 2026-12-09 05:57 ET",
-   "beta60": -0.13,
-   "corr60": -0.1
   }
  ],
  "last_fill_date": "2026-12-14",
@@ -13703,6 +13687,90 @@
  "alerts": [
   {
    "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 PL -3.54% vs prior close, -5.18% vs open (last 11.4300 at 2026-12-14 12:31 ET; signal_log 2026-12-11 guidance_cut) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Barrons.com 12-14 12:04 ET: Planet Labs\u2019 Stock Still Grounded While Deals Take Off <https://finance.yahoo.com/m/7921e905-ea63-3600-b1e5-f227618bc5f6/planet-labs%E2%80%99-stock-still.html> || MT Newswires 12-14 11:40 ET: Planet Labs' Strong Gross Margins, European Award Improve Revenue Visibility, Oppenheimer Says <https://finance.yahoo.com/markets/stocks/articles/planet-labs-apos-strong-gross-164020431.html> || MT Newswires 12-14 10:11 ET: Planet Labs Signs Contract Renewal, Expansion With Brazil's Federal Police <https://finance.yahoo.com/technology/articles/planet-labs-signs-contract-renewal-151117570.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 GIII -3.89% vs prior close, -5.61% vs open (last 27.4500 at 2026-12-14 12:30 ET; signal_log 2026-12-08 earnings_mixed) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-12 18:29 ET: G-III Apparel: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/g-iii-apparel-3-key-232949783.html> || Simply Wall St. 12-11 18:08 ET: G III Apparel Group (GIII) Stock Looks About Right Following Cut EPS Outlook <https://finance.yahoo.com/markets/stocks/articles/g-iii-apparel-group-giii-230852813.html> || Simply Wall St. 12-09 21:19 ET: Does Earnings Guidance Reset Change The Bull Case For G III Apparel Group Stock? <https://finance.yahoo.com/markets/stocks/articles/does-earnings-guidance-reset-change-021902671.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 WOOF -3.94% vs prior close, -5.09% vs open (last 1.5850 at 2026-12-14 12:31 ET; signal_log 2026-12-09 guidance_miss) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 SNPS +4.02% vs prior close, +5.21% vs open (last 452.4900 at 2026-12-14 12:31 ET; signal_log 2026-12-09 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 APP -4.33% vs prior close, -5.09% vs open (last 429.1100 at 2026-12-14 12:31 ET; signal_log 2026-12-11 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-14 11:23 ET: Jefferies Adjusts Price Target on AppLovin to $600 From $500 <https://finance.yahoo.com/markets/stocks/articles/jefferies-adjusts-price-target-applovin-162320889.html> || Trefis 12-14 09:28 ET: XLC ETF Owners: What Followed Past Days Like Today? <https://finance.yahoo.com/markets/stocks/articles/xlc-etf-owners-followed-past-142806231.html> || Trefis 12-14 06:02 ET: How Far Can APP Stock Fall Next Year? <https://finance.yahoo.com/markets/options/articles/far-app-stock-fall-next-110258418.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 AVAV -5.27% vs prior close, -5.11% vs open (last 128.6650 at 2026-12-14 12:31 ET; signal_log 2026-12-09 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-14 08:44 ET: Ondas Down 48% in a Year: Can the Stock Rebound in 2027? <https://finance.yahoo.com/markets/stocks/articles/ondas-down-48-stock-rebound-134400199.html> || Insider Monkey 12-13 12:21 ET: AeroVironment Rallied on Earnings a Year After Jim Cramer Backed Its Growth Story <https://finance.yahoo.com/markets/stocks/articles/aerovironment-rallied-earnings-jim-cramer-172133000.html> || Simply Wall St. 12-12 13:13 ET: Top 3 Space Stocks To Watch In December 2026 <https://finance.yahoo.com/markets/stocks/articles/top-3-space-stocks-watch-181320039.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 SFIX -5.51% vs prior close, -6.32% vs open (last 3.2600 at 2026-12-14 12:31 ET; signal_log 2026-12-11 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 PDD -5.79% vs prior close, -3.60% vs open (last 86.2200 at 2026-12-14 12:31 ET; held (signals); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: The Wall Street Journal 12-11 09:46 ET: The Nasdaq-100 Is Broadly Stable. Here\u2019s What\u2019s Moving Under the Surface. <https://finance.yahoo.com/m/c5b34e1e-ef34-356e-a3db-59700bf80854/the-nasdaq-100-is-broadly.html> || Zacks 12-09 11:07 ET: Alibaba Stock Sinks 40.7% Year to Date: Is Holding the Right Move Now? <https://finance.yahoo.com/markets/stocks/articles/alibaba-stock-sinks-40-7-160700519.html> || 24/7 Wall St. 12-05 15:01 ET: Billionaire Duan Yongping\u2019s H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple <https://finance.yahoo.com/markets/stocks/articles/billionaire-duan-yongping-h-h-200132805.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 CTRI +7.11% vs prior close, +6.00% vs open (last 22.4400 at 2026-12-14 12:31 ET; held (fiveday); signal_log 2026-12-14 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-14 06:20 ET: UBS Upgrades Centuri to Buy From Neutral, Price Target is $29 <https://finance.yahoo.com/markets/stocks/articles/ubs-upgrades-centuri-buy-neutral-112033966.html> || Simply Wall St. 12-07 19:14 ET: Centuri Holdings (CTRI) Could Be 29% Undervalued As New Linetec Chief Backs Growth Plan <https://finance.yahoo.com/markets/stocks/articles/centuri-holdings-ctri-could-29-001415549.html> || Barrons.com 12-04 17:09 ET: TripAdvisor and 5 More Stocks See Action From Activist Investors <https://finance.yahoo.com/m/4fb768f3-9c74-3430-b6a3-4af12388a0b8/tripadvisor-and-5-more-stocks.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 IREN -8.00% vs prior close, -7.66% vs open (last 11.0950 at 2026-12-14 12:31 ET; signal_log 2026-12-10 sympathy_readthrough) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-14 12:17 ET: IREN Has a $20.3 Billion Backlog. Could Its Stock Have More Room to Run? <https://finance.yahoo.com/markets/stocks/articles/iren-20-3-billion-backlog-171703614.html> || 24/7 Wall St. 12-14 12:02 ET: David Tepper\u2019s Appaloosa Added CoreWeave Shares Last Quarter. The Stock Has Plunged 43% This Year and Is Now Getting Cut From the Nasdaq-100 <https://finance.yahoo.com/markets/stocks/articles/david-tepper-appaloosa-added-coreweave-170247553.html> || 24/7 Wall St. 12-14 11:55 ET: TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc\u2019s $14 Target by 2028? <https://finance.yahoo.com/markets/stocks/articles/terawulf-down-32-month-despite-165519759.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 NX -8.65% vs prior close, -9.15% vs open (last 15.0000 at 2026-12-14 12:31 ET; signal_log 2026-12-11 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-13 08:13 ET: Quanex: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/quanex-3-key-takeaways-long-131339670.html> || Motley Fool 12-12 22:29 ET: Quanex (NX) Q4 2026 Earnings Call Transcript <https://finance.yahoo.com/markets/stocks/articles/quanex-nx-q4-2026-earnings-032922649.html> || MarketBeat 12-11 13:12 ET: Quanex Building Products Q4 Earnings Call Highlights <https://finance.yahoo.com/markets/stocks/articles/quanex-building-products-q4-earnings-181221738.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 RH -8.87% vs prior close, -8.36% vs open (last 58.7400 at 2026-12-14 12:31 ET; signal_log 2026-12-11 guidance_cut) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 VNDA -10.48% vs prior close, -3.34% vs open (last 5.2100 at 2026-12-14 12:31 ET; held (daytrade); signal_log 2026-12-14 fda_crl; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "--- movers run 2026-12-14 12:31 ET"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "INVALIDATION BREACHED DX day-COHR-2026-12-14 COHR: low 257.9001 <= 259.6300 (5-min bars) | Sonnet 10:38: loss of session low 259.63 is the early warning; hard cancel below pc 255.83 | AWARENESS ONLY: no order, stop unchanged"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "INVALIDATION BREACHED DX day-VNDA-2026-12-14 VNDA: low 5.1816 <= 5.2000 (5-min bars) | 6am watch plan: trades below 5.20 (under 12-11 AH low 5.35/PM low) breaks the bounce | AWARENESS ONLY: no order, stop unchanged"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "PAPER TRADE 2026-12-14 | sleeve daytrade | BUY 1.481667 SPY @ $700.1799 (quote $699.8300 at 2026-12-14 12:31 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $1,037.43, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "PAPER OPTION SELL 2026-12-14 | sleeve daytrade | 1 x IREN261218P00014000 @ $2.6100 (bid at 2026-12-14 12:31:32-05:00, Yahoo Finance option_chain via yfinance (delayed snapshot; no greeks) (fetch time; Cboe unavailable)) | premium $261.00, fee $0.65 | PREMIUM TARGET (+75%)"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "PAPER TRADE 2026-12-14 | sleeve daytrade | SELL 3.471994 CLX @ $112.3522 (quote $112.4084 at 2026-12-14 11:45 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $390.09, fee $0.00 (0.00%) | beta 0.3 | DX STOP (5-min bar stop: 5-min bar 11:45 ET low 112.3350 crossed stop 112.4084) [one_filter; waived two_source]"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "PAPER TRADE 2026-12-14 | sleeve daytrade | SELL 3.197122 PHM @ $121.0453 (quote $121.1059 at 2026-12-14 12:15 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $387.00, fee $0.00 (0.00%) | beta 0.1 | DX STOP (5-min bar stop: 5-min bar 12:15 ET low 121.0801 crossed stop 121.1059) [one_filter; waived two_source]"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "--- intraday run 2026-12-14 12:31 ET"
+  },
+  {
+   "date": "2026-12-14",
    "text": "MOVER 2026-12-14 GIII -4.03% vs prior close, -5.74% vs open (last 27.4100 at 2026-12-14 11:33 ET; signal_log 2026-12-08 earnings_mixed) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-12 18:29 ET: G-III Apparel: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/g-iii-apparel-3-key-232949783.html> || Simply Wall St. 12-11 18:08 ET: G III Apparel Group (GIII) Stock Looks About Right Following Cut EPS Outlook <https://finance.yahoo.com/markets/stocks/articles/g-iii-apparel-group-giii-230852813.html> || Simply Wall St. 12-09 21:19 ET: Does Earnings Guidance Reset Change The Bull Case For G III Apparel Group Stock? <https://finance.yahoo.com/markets/stocks/articles/does-earnings-guidance-reset-change-021902671.html>"
   },
   {
@@ -14216,90 +14284,6 @@
   {
    "date": "2026-12-14",
    "text": "5-DAY REJECTED FHN (analyst_upgrade): no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 07:55 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "5-DAY REJECTED CLX (analyst_upgrade): no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 07:55 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "5-DAY REJECTED UTHR (analyst_upgrade): no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 07:55 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "5-DAY REJECTED KALU (analyst_upgrade): no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 07:55 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "5-DAY REJECTED MRVL (analyst_upgrade): no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 07:55 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "5-DAY REJECTED COHR (analyst_upgrade): no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 07:55 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "CANCELLED 2026-12-11-open-daytrade-buy-VLRS-dx: daytrade buy VLRS $400.00 | stale: Dec 11 open run never executed (routine usage outage Dec 11); signal is 3 sessions old and both closed Dec 11 above +3% gap line | Vibe-Trading paper decision under the owner's 2026-12-01 delegation ('You make the decisions for all of this')"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "CANCELLED 2026-12-11-open-daytrade-buy-DUOL-dx: daytrade buy DUOL $400.00 | stale: Dec 11 open run never executed (routine usage outage Dec 11); signal is 3 sessions old and both closed Dec 11 above +3% gap line | Vibe-Trading paper decision under the owner's 2026-12-01 delegation ('You make the decisions for all of this')"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- cancel run 2026-12-14 05:59 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "PAPER ORDER 2026-12-14 (fills at today's open) | sleeve daytrade | BUY WAT $400.00 | reason: DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter: JPMorgan Neutral->Overweight PT 570 from 470 on BD Life Sciences integration execution (single source; Investing.com 03:28 ET, Goldesel/NL relays). pc 460.78 > 50d 456.88 (+0.85%); ATR 3.0%; 5d -5.3%; no PM print by 05:50 (post-mkt 460.00) | sources: JPMorgan: https://www.investing.com/news/analyst-ratings/waters-corp-stock-rating-upgraded-by-jpmorgan-on-bd-ls-integration-progress-93CH-5084602"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- dx stock run 2026-12-14 05:50 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "5-DAY REJECTED COP (analyst_upgrade): no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 05:50 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "5-DAY REJECTED RMD (analyst_upgrade): no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 05:50 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "5-DAY REJECTED SVV (analyst_upgrade): no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
   }
  ],
  "latest_reflection": {
