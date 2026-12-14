@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-14T12:32:21-05:00",
+ "generated_at": "2026-12-14T13:33:22-05:00",
  "as_of_date": "2026-12-11",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -7595,6 +7595,14 @@
  "skips": [
   {
    "date": "2026-12-14",
+   "logged_et": "2026-12-14 13:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "UTHR",
+   "rule": "dx_rejected",
+   "detail": "fails ['two_source', 'ma50']; DX allows exactly one waived filter (two_source)"
+  },
+  {
+   "date": "2026-12-14",
    "logged_et": "2026-12-14 10:37 ET",
    "sleeve": "daytrade",
    "ticker": "VNDA",
@@ -8384,14 +8392,6 @@
    "ticker": "COIN",
    "rule": "fiveday_rejected",
    "detail": "already held in the 5-day sleeve (one lot per ticker; repeat signal logged only)"
-  },
-  {
-   "date": "2026-12-04",
-   "logged_et": "2026-12-04 13:26 ET",
-   "sleeve": "fiveday",
-   "ticker": "MSTR",
-   "rule": "fiveday_rejected",
-   "detail": "no cash: 5% of $10,296.37 = $514.82; clipped to available cash $0.00 (no leverage)"
   }
  ],
  "signals": [
@@ -13687,6 +13687,62 @@
  "alerts": [
   {
    "date": "2026-12-14",
+   "text": "DX REJECTED UTHR (one_filter): fails ['two_source', 'ma50']; DX allows exactly one waived filter (two_source)"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "--- dx stock run 2026-12-14 13:33 ET"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 GIII -3.38% vs prior close, -5.11% vs open (last 27.5950 at 2026-12-14 13:30 ET; signal_log 2026-12-08 earnings_mixed) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-12 18:29 ET: G-III Apparel: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/g-iii-apparel-3-key-232949783.html> || Simply Wall St. 12-11 18:08 ET: G III Apparel Group (GIII) Stock Looks About Right Following Cut EPS Outlook <https://finance.yahoo.com/markets/stocks/articles/g-iii-apparel-group-giii-230852813.html> || Simply Wall St. 12-09 21:19 ET: Does Earnings Guidance Reset Change The Bull Case For G III Apparel Group Stock? <https://finance.yahoo.com/markets/stocks/articles/does-earnings-guidance-reset-change-021902671.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 SNPS +4.80% vs prior close, +6.00% vs open (last 455.8900 at 2026-12-14 13:31 ET; signal_log 2026-12-09 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 12-14 10:54 ET: Coherent Is the Real Loser in Nvidia\u2019s Filing Saga. Nvidia Paid $2 Billion for Its Stock <https://finance.yahoo.com/markets/stocks/articles/coherent-real-loser-nvidia-filing-155428019.html> || 24/7 Wall St. 12-14 10:47 ET: These 3 Stocks Could Outperform Even Wall Street\u2019s Expectations <https://finance.yahoo.com/markets/stocks/articles/3-stocks-could-outperform-even-154724475.html> || Motley Fool 12-13 04:01 ET: Why 2027 Could Be a Breakout Year for Synopsys Stock <https://finance.yahoo.com/markets/stocks/articles/why-2027-could-breakout-synopsys-090102248.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 TRTX +5.10% vs prior close, +0.07% vs open (last 6.6950 at 2026-12-14 13:31 ET; held (daytrade); signal_log 2026-12-14 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-14 09:18 ET: Monday\u2019s Top Wall Street Dividend Stock Analyst Calls: TPG RE Finance, DTE Energy, Medtronic and More <https://finance.yahoo.com/markets/stocks/articles/monday-top-wall-street-dividend-141826517.html> || MT Newswires 12-14 06:26 ET: BofA Securities Upgrades TPG RE Finance Trust to Buy <https://finance.yahoo.com/markets/stocks/articles/bofa-securities-upgrades-tpg-finance-112658259.html> || Business Wire 12-11 16:10 ET: TPG RE Finance Trust, Inc. Declares Cash Dividend on Common Stock <https://finance.yahoo.com/real-estate/articles/tpg-finance-trust-inc-declares-211000736.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 WOOF -5.45% vs prior close, -6.59% vs open (last 1.5600 at 2026-12-14 13:30 ET; signal_log 2026-12-09 guidance_miss) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 PDD -5.46% vs prior close, -3.26% vs open (last 86.5250 at 2026-12-14 13:31 ET; held (signals); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: The Wall Street Journal 12-11 09:46 ET: The Nasdaq-100 Is Broadly Stable. Here\u2019s What\u2019s Moving Under the Surface. <https://finance.yahoo.com/m/c5b34e1e-ef34-356e-a3db-59700bf80854/the-nasdaq-100-is-broadly.html> || Zacks 12-09 11:07 ET: Alibaba Stock Sinks 40.7% Year to Date: Is Holding the Right Move Now? <https://finance.yahoo.com/markets/stocks/articles/alibaba-stock-sinks-40-7-160700519.html> || 24/7 Wall St. 12-05 15:01 ET: Billionaire Duan Yongping\u2019s H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple <https://finance.yahoo.com/markets/stocks/articles/billionaire-duan-yongping-h-h-200132805.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 UTHR +5.65% vs prior close, +3.00% vs open (last 570.4800 at 2026-12-14 13:31 ET; signal_log 2026-12-14 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 NX -6.67% vs prior close, -7.18% vs open (last 15.3250 at 2026-12-14 13:31 ET; signal_log 2026-12-11 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-13 08:13 ET: Quanex: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/quanex-3-key-takeaways-long-131339670.html> || Motley Fool 12-12 22:29 ET: Quanex (NX) Q4 2026 Earnings Call Transcript <https://finance.yahoo.com/markets/stocks/articles/quanex-nx-q4-2026-earnings-032922649.html> || MarketBeat 12-11 13:12 ET: Quanex Building Products Q4 Earnings Call Highlights <https://finance.yahoo.com/markets/stocks/articles/quanex-building-products-q4-earnings-181221738.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 CTRI +7.68% vs prior close, +6.57% vs open (last 22.5600 at 2026-12-14 13:31 ET; held (fiveday); signal_log 2026-12-14 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-14 06:20 ET: UBS Upgrades Centuri to Buy From Neutral, Price Target is $29 <https://finance.yahoo.com/markets/stocks/articles/ubs-upgrades-centuri-buy-neutral-112033966.html> || Simply Wall St. 12-07 19:14 ET: Centuri Holdings (CTRI) Could Be 29% Undervalued As New Linetec Chief Backs Growth Plan <https://finance.yahoo.com/markets/stocks/articles/centuri-holdings-ctri-could-29-001415549.html> || Barrons.com 12-04 17:09 ET: TripAdvisor and 5 More Stocks See Action From Activist Investors <https://finance.yahoo.com/m/4fb768f3-9c74-3430-b6a3-4af12388a0b8/tripadvisor-and-5-more-stocks.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 SFIX -8.12% vs prior close, -8.91% vs open (last 3.1700 at 2026-12-14 13:31 ET; signal_log 2026-12-11 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Retail Dive 12-14 11:12 ET: Stitch Fix gains from weight-loss boom, but is it enough? <https://finance.yahoo.com/small-business/articles/stitch-fix-gains-weight-loss-161200428.html> || Stocktwits 12-14 04:09 ET: Retail Therapy: Consumer ETFs Sink, But SFIX, CHWY, CHTR Find Buyers\u2014 RH, WOOF, BIRK Stocks Drag <https://finance.yahoo.com/markets/stocks/articles/retail-therapy-consumer-etfs-sink-090912321.html> || 24/7 Wall St. 12-11 14:43 ET: Stitch Fix Stock Jumps as It Promises Positive Free Cash Flow <https://finance.yahoo.com/markets/stocks/articles/stitch-fix-stock-jumps-promises-194331311.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 RH -8.51% vs prior close, -7.99% vs open (last 58.9770 at 2026-12-14 13:31 ET; signal_log 2026-12-11 guidance_cut) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Stocktwits 12-14 09:29 ET: RH Stock Draws Fresh Analyst Scrutiny After Q3 Earnings: A Look At Some Key Highlights <https://finance.yahoo.com/markets/stocks/articles/rh-stock-draws-fresh-analyst-142939247.html> || MT Newswires 12-14 06:33 ET: Guggenheim Downgrades RH to Neutral From Buy <https://finance.yahoo.com/markets/stocks/articles/guggenheim-downgrades-rh-neutral-buy-113305879.html> || Stocktwits 12-14 04:09 ET: Retail Therapy: Consumer ETFs Sink, But SFIX, CHWY, CHTR Find Buyers\u2014 RH, WOOF, BIRK Stocks Drag <https://finance.yahoo.com/markets/stocks/articles/retail-therapy-consumer-etfs-sink-090912321.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 VNDA -10.52% vs prior close, -3.38% vs open (last 5.2080 at 2026-12-14 13:31 ET; held (daytrade); signal_log 2026-12-14 fda_crl; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "--- movers run 2026-12-14 13:32 ET"
+  },
+  {
+   "date": "2026-12-14",
    "text": "MOVER 2026-12-14 PL -3.54% vs prior close, -5.18% vs open (last 11.4300 at 2026-12-14 12:31 ET; signal_log 2026-12-11 guidance_cut) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Barrons.com 12-14 12:04 ET: Planet Labs\u2019 Stock Still Grounded While Deals Take Off <https://finance.yahoo.com/m/7921e905-ea63-3600-b1e5-f227618bc5f6/planet-labs%E2%80%99-stock-still.html> || MT Newswires 12-14 11:40 ET: Planet Labs' Strong Gross Margins, European Award Improve Revenue Visibility, Oppenheimer Says <https://finance.yahoo.com/markets/stocks/articles/planet-labs-apos-strong-gross-164020431.html> || MT Newswires 12-14 10:11 ET: Planet Labs Signs Contract Renewal, Expansion With Brazil's Federal Police <https://finance.yahoo.com/technology/articles/planet-labs-signs-contract-renewal-151117570.html>"
   },
   {
@@ -14228,62 +14284,6 @@
   {
    "date": "2026-12-14",
    "text": "5-DAY SKIPPED CE @ open: gap-up >3%, premarket 42.9900 vs prior close 41.6300 = 3.27% (any premarket last 08:28 ET); GAP RECHECK PENDING 2026-12-14-fiveday-buy-CE"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 08:48 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "PAPER ORDER 2026-12-14 (fills at today's open) | sleeve fiveday | BUY MDT $492.32 | reason: 5-DAY v0.5.17 analyst_upgrade | Raymond James (Bedford) Market Perform->Outperform PT 105 on improving revenue growth -> earnings (Investing.com 03:42 ET; TheFly). pc 91.30 < 50d 95.76 (-4.7%); ATR 2.9%; PM 93.05 +1.92% thin | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: Raymond James: https://www.investing.com/news/analyst-ratings/medtronic-stock-rating-upgraded-by-raymond-james-on-earnings-growth-outlook-93CH-5084631 | found 2026-12-14 05:50 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 08:48 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "PAPER ORDER 2026-12-14 (fills at today's open) | sleeve fiveday | BUY WAT $492.32 | reason: 5-DAY v0.5.17 analyst_upgrade | JPMorgan Neutral->Overweight PT 570 from 470 on BD Life Sciences integration execution (Investing.com 03:28 ET). pc 460.78 > 50d 456.88 (+0.85%); ATR 3.0%; no PM print yet (post-mkt 460.00) | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: JPMorgan: https://www.investing.com/news/analyst-ratings/waters-corp-stock-rating-upgraded-by-jpmorgan-on-bd-ls-integration-progress-93CH-5084602 | found 2026-12-14 05:50 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 08:48 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "DX REJECTED TRTX (one_filter): fails ['two_source', 'gap_up_3pct']; DX allows exactly one waived filter (two_source)"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- dx stock run 2026-12-14 07:56 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "PAPER ORDER 2026-12-14 (fills at today's open) | sleeve daytrade | BUY CLX $400.00 | reason: DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter: Evercore ISI In Line->Outperform (new-CEO reset clicking) (single org; Seeking Alpha 07:19 ET). pc 113.39 > 50d 98.07 (+15.6%); 5d +0.6%; PM 115.73 +2.06% (CNBC 07:36 ET, 11k sh) | sources: Evercore ISI: https://seekingalpha.com/news/4682060-clorox-attracts-a-bull-rating-from-evercore-with-its-reset-clicking"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- dx stock run 2026-12-14 07:56 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "DX REJECTED COHR (one_filter): fails ['two_source', 'gap_up_3pct']; DX allows exactly one waived filter (two_source)"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- dx stock run 2026-12-14 07:56 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "5-DAY REJECTED TRTX (analyst_upgrade): no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 07:55 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "5-DAY REJECTED FHN (analyst_upgrade): no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
   }
  ],
  "latest_reflection": {
