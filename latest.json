@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-14T13:33:22-05:00",
+ "generated_at": "2026-12-14T14:30:39-05:00",
  "as_of_date": "2026-12-11",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -13687,6 +13687,50 @@
  "alerts": [
   {
    "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 SNPS +3.93% vs prior close, +5.12% vs open (last 452.0800 at 2026-12-14 14:30 ET; signal_log 2026-12-09 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 12-14 10:54 ET: Coherent Is the Real Loser in Nvidia\u2019s Filing Saga. Nvidia Paid $2 Billion for Its Stock <https://finance.yahoo.com/markets/stocks/articles/coherent-real-loser-nvidia-filing-155428019.html> || 24/7 Wall St. 12-14 10:47 ET: These 3 Stocks Could Outperform Even Wall Street\u2019s Expectations <https://finance.yahoo.com/markets/stocks/articles/3-stocks-could-outperform-even-154724475.html> || Motley Fool 12-13 04:01 ET: Why 2027 Could Be a Breakout Year for Synopsys Stock <https://finance.yahoo.com/markets/stocks/articles/why-2027-could-breakout-synopsys-090102248.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 GIII -4.66% vs prior close, -6.36% vs open (last 27.2300 at 2026-12-14 14:30 ET; signal_log 2026-12-08 earnings_mixed) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-12 18:29 ET: G-III Apparel: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/g-iii-apparel-3-key-232949783.html> || Simply Wall St. 12-11 18:08 ET: G III Apparel Group (GIII) Stock Looks About Right Following Cut EPS Outlook <https://finance.yahoo.com/markets/stocks/articles/g-iii-apparel-group-giii-230852813.html> || Simply Wall St. 12-09 21:19 ET: Does Earnings Guidance Reset Change The Bull Case For G III Apparel Group Stock? <https://finance.yahoo.com/markets/stocks/articles/does-earnings-guidance-reset-change-021902671.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 PDD -5.56% vs prior close, -3.37% vs open (last 86.4300 at 2026-12-14 14:30 ET; held (signals); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: The Wall Street Journal 12-11 09:46 ET: The Nasdaq-100 Is Broadly Stable. Here\u2019s What\u2019s Moving Under the Surface. <https://finance.yahoo.com/m/c5b34e1e-ef34-356e-a3db-59700bf80854/the-nasdaq-100-is-broadly.html> || Zacks 12-09 11:07 ET: Alibaba Stock Sinks 40.7% Year to Date: Is Holding the Right Move Now? <https://finance.yahoo.com/markets/stocks/articles/alibaba-stock-sinks-40-7-160700519.html> || 24/7 Wall St. 12-05 15:01 ET: Billionaire Duan Yongping\u2019s H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple <https://finance.yahoo.com/markets/stocks/articles/billionaire-duan-yongping-h-h-200132805.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 UTHR +5.58% vs prior close, +2.93% vs open (last 570.0900 at 2026-12-14 14:30 ET; signal_log 2026-12-14 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: The Fly 12-14 09:49 ET: Anthropic initiated, Costco downgraded: Wall Street's top analyst calls <https://finance.yahoo.com/markets/stocks/articles/intel-downgraded-marvell-upgraded-wall-133448639.html> || MT Newswires 12-14 05:49 ET: BofA Adjusts Price Target on United Therapeutics to $676 From $650, Keeps Buy Rating <https://finance.yahoo.com/markets/stocks/articles/bofa-adjusts-price-target-united-104952109.html> || The Fly 12-11 09:44 ET: Netflix downgraded, Roblox upgraded: Wall Street's top analyst calls <https://finance.yahoo.com/markets/stocks/articles/airbnb-upgraded-zscaler-downgraded-wall-133507400.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 WOOF -5.70% vs prior close, -6.83% vs open (last 1.5560 at 2026-12-14 14:30 ET; signal_log 2026-12-09 guidance_miss) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 NX -6.64% vs prior close, -7.15% vs open (last 15.3300 at 2026-12-14 14:30 ET; signal_log 2026-12-11 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-13 08:13 ET: Quanex: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/quanex-3-key-takeaways-long-131339670.html> || Motley Fool 12-12 22:29 ET: Quanex (NX) Q4 2026 Earnings Call Transcript <https://finance.yahoo.com/markets/stocks/articles/quanex-nx-q4-2026-earnings-032922649.html> || MarketBeat 12-11 13:12 ET: Quanex Building Products Q4 Earnings Call Highlights <https://finance.yahoo.com/markets/stocks/articles/quanex-building-products-q4-earnings-181221738.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 CTRI +7.73% vs prior close, +6.61% vs open (last 22.5700 at 2026-12-14 14:30 ET; held (fiveday); signal_log 2026-12-14 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-14 06:20 ET: UBS Upgrades Centuri to Buy From Neutral, Price Target is $29 <https://finance.yahoo.com/markets/stocks/articles/ubs-upgrades-centuri-buy-neutral-112033966.html> || Simply Wall St. 12-07 19:14 ET: Centuri Holdings (CTRI) Could Be 29% Undervalued As New Linetec Chief Backs Growth Plan <https://finance.yahoo.com/markets/stocks/articles/centuri-holdings-ctri-could-29-001415549.html> || Barrons.com 12-04 17:09 ET: TripAdvisor and 5 More Stocks See Action From Activist Investors <https://finance.yahoo.com/m/4fb768f3-9c74-3430-b6a3-4af12388a0b8/tripadvisor-and-5-more-stocks.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 RH -9.40% vs prior close, -8.89% vs open (last 58.4000 at 2026-12-14 14:30 ET; signal_log 2026-12-11 guidance_cut) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Stocktwits 12-14 09:29 ET: RH Stock Draws Fresh Analyst Scrutiny After Q3 Earnings: A Look At Some Key Highlights <https://finance.yahoo.com/markets/stocks/articles/rh-stock-draws-fresh-analyst-142939247.html> || MT Newswires 12-14 06:33 ET: Guggenheim Downgrades RH to Neutral From Buy <https://finance.yahoo.com/markets/stocks/articles/guggenheim-downgrades-rh-neutral-buy-113305879.html> || Stocktwits 12-14 04:09 ET: Retail Therapy: Consumer ETFs Sink, But SFIX, CHWY, CHTR Find Buyers\u2014 RH, WOOF, BIRK Stocks Drag <https://finance.yahoo.com/markets/stocks/articles/retail-therapy-consumer-etfs-sink-090912321.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 SFIX -9.71% vs prior close, -10.49% vs open (last 3.1150 at 2026-12-14 14:30 ET; signal_log 2026-12-11 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Retail Dive 12-14 11:12 ET: Stitch Fix gains from weight-loss boom, but is it enough? <https://finance.yahoo.com/small-business/articles/stitch-fix-gains-weight-loss-161200428.html> || Stocktwits 12-14 04:09 ET: Retail Therapy: Consumer ETFs Sink, But SFIX, CHWY, CHTR Find Buyers\u2014 RH, WOOF, BIRK Stocks Drag <https://finance.yahoo.com/markets/stocks/articles/retail-therapy-consumer-etfs-sink-090912321.html> || 24/7 Wall St. 12-11 14:43 ET: Stitch Fix Stock Jumps as It Promises Positive Free Cash Flow <https://finance.yahoo.com/markets/stocks/articles/stitch-fix-stock-jumps-promises-194331311.html>"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "MOVER 2026-12-14 VNDA -10.74% vs prior close, -3.62% vs open (last 5.1950 at 2026-12-14 14:30 ET; held (daytrade); signal_log 2026-12-14 fda_crl; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "--- movers run 2026-12-14 14:30 ET"
+  },
+  {
+   "date": "2026-12-14",
    "text": "DX REJECTED UTHR (one_filter): fails ['two_source', 'ma50']; DX allows exactly one waived filter (two_source)"
   },
   {
@@ -14240,50 +14284,6 @@
   {
    "date": "2026-12-14",
    "text": "--- fiveday enter run 2026-12-14 08:48 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "PAPER ORDER 2026-12-14 (fills at today's open) | sleeve fiveday | BUY CTRI $492.32 | reason: 5-DAY v0.5.17 analyst_upgrade | UBS Neutral->Buy (PT cut 36->29) on 2027 earnings momentum (Investing.com 00:32 ET). pc 20.95 < 50d 21.01 (-0.3%); ATR 6.9%; PM 21.48 +2.5% (04:58) | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: UBS: https://www.investing.com/news/analyst-ratings/centuri-holdings-stock-rating-upgraded-by-ubs-on-2027-earnings-momentum-93CH-5084319 | found 2026-12-14 05:50 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 08:48 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "PAPER ORDER 2026-12-14 (fills at today's open) | sleeve fiveday | BUY SLDE $492.32 | reason: 5-DAY v0.5.17 analyst_upgrade | Morgan Stanley (Huang) Equalweight->Overweight PT 28 from 27 on growth outlook (SI 03:05 ET; Investing.com 03:10). pc 24.22 < 50d 25.93 (-6.6%); ATR 4.1% | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: Morgan Stanley: https://www.streetinsider.com/Analyst+Comments/Morgan+Stanley+Upgrades+Slide+Insurance+Holdings+%28SLDE%29+to+Overweight/27469054.html | found 2026-12-14 05:50 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 08:48 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "PAPER ORDER 2026-12-14 (fills at today's open) | sleeve fiveday | BUY ORA $492.32 | reason: 5-DAY v0.5.17 analyst_upgrade | JPMorgan Neutral->Overweight on pullback, geothermal outlook (Investing.com 00:45 ET; SI 00:41). pc 81.46 < 50d 89.29 (-8.8%); ATR 4.0%; PM 82.50 +1.3% (05:23) | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: JPMorgan: https://www.investing.com/news/analyst-ratings/ormat-technologies-stock-rating-upgraded-by-jpmorgan-on-pullback-geothermal-outlook-93CH-5084332 | found 2026-12-14 05:50 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 08:48 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "PAPER ORDER 2026-12-14 (fills at today's open) | sleeve fiveday | BUY MTB $492.32 | reason: 5-DAY v0.5.17 analyst_upgrade | Baird (George) Neutral->Outperform PT 250 unchanged; selloff = opportunity, capital strength (Investing.com 02:24 ET; TheFly; SI 02:16). pc 190.81 < 50d 215.70 (-11.5%); ATR 2.6% | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: Baird: https://www.investing.com/news/analyst-ratings/mt-bank-stock-rating-upgraded-by-baird-to-outperform-on-valuation-capital-strength-93CH-5084491 | found 2026-12-14 05:50 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 08:48 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "PAPER ORDER 2026-12-14 (fills at today's open) | sleeve fiveday | BUY HXL $492.32 | reason: 5-DAY v0.5.17 analyst_upgrade | BMO (McNulty) Market Perform->Outperform PT 109, ~26% annual EPS growth through 2028 (SI 04:21 ET; Investing.com 04:26). pc 75.98 < 50d 80.88 (-6.1%); ATR 3.1%; PM 77.13 +1.5% (04:09 thin) | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: BMO Capital: https://www.streetinsider.com/Analyst+Comments/BMO+Capital+Upgrades+Hexcel+Corp.+%28HXL%29+to+Outperform/27469156.html | found 2026-12-14 05:50 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- fiveday enter run 2026-12-14 08:48 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "5-DAY SKIPPED CE @ open: gap-up >3%, premarket 42.9900 vs prior close 41.6300 = 3.27% (any premarket last 08:28 ET); GAP RECHECK PENDING 2026-12-14-fiveday-buy-CE"
   }
  ],
  "latest_reflection": {
