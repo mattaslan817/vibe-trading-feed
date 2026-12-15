@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-15T12:33:30-05:00",
+ "generated_at": "2026-12-15T12:34:47-05:00",
  "as_of_date": "2026-12-14",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -2304,11 +2304,11 @@
    "is_idle_cash_in_spy": true,
    "entry_date": "2026-11-11",
    "entry_time_et": "2026-11-11 16:00 ET (official close; post-close contribution sweep)",
-   "shares": 8.806647,
+   "shares": 7.985015,
    "entry_price": 703.7978,
    "last_price": 697.43,
-   "cost_basis": 6198.1,
-   "market_value": 6142.02,
+   "cost_basis": 5619.84,
+   "market_value": 5568.99,
    "unrealized_pnl": -89.46,
    "pnl_pct": -1.302,
    "stop_price": null,
@@ -6697,6 +6697,38 @@
  "recent_fills": [
   {
    "date": "2026-12-15",
+   "time_et": "2026-12-15 12:34:23-05:00",
+   "sleeve": "daytrade",
+   "ticker": "CRWV261218C00042000",
+   "side": "option_buy",
+   "shares": 3.0,
+   "quote_price": 1.89,
+   "fill_price": 1.89,
+   "notional": 567.0,
+   "fee": 1.95,
+   "price_source": "Yahoo Finance option_chain via yfinance (delayed snapshot; no greeks) (fetch time; Cboe unavailable)",
+   "reason": "DX v0.5.11 sympathy up (bought call) on ORCL earnings -> CRWV (peer) | DX2 sympathy (6 AM watch name; 11:27 rejected on ratio 0.61, now passes): ORCL +11.05% on FQ2 beat + cloud-infra growth (Yahoo 11:08 ET; Reuters 12:18 ET); AI-cloud peer CRWV +5.21% = ratio 0.47 <0.50, 41.61 > pc 39.55 and VWAP 41.25; CFO 'demand outstrips supply' (TIKR 09:07); neocloud default opinion piece noted, not company news",
+   "beta60": null,
+   "corr60": null
+  },
+  {
+   "date": "2026-12-15",
+   "time_et": "2026-12-15 12:34 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.821632,
+   "quote_price": 692.81,
+   "fill_price": 692.4636,
+   "notional": 568.95,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "fund CRWV261218C00042000 from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-15",
    "time_et": "2026-12-15 12:32 ET",
    "sleeve": "daytrade",
    "ticker": "AKAM",
@@ -8262,38 +8294,6 @@
    "reason": "idle sleeve cash held in SPY (v0.5)",
    "beta60": 1.0,
    "corr60": 1.0
-  },
-  {
-   "date": "2026-12-10",
-   "time_et": "2026-12-10 15:50 ET (5-min bar)",
-   "sleeve": "daytrade",
-   "ticker": "AYI",
-   "side": "sell",
-   "shares": 1.249375,
-   "quote_price": 309.3659,
-   "fill_price": 309.2112,
-   "notional": 386.32,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
-   "reason": "DX STOP (5-min bar stop: 5-min bar 15:50 ET low 309.1700 crossed stop 309.3659) [one_filter; waived two_source]",
-   "beta60": 0.92,
-   "corr60": 0.6
-  },
-  {
-   "date": "2026-12-10",
-   "time_et": "2026-12-10 16:00 ET (daily close)",
-   "sleeve": "daytrade",
-   "ticker": "UDR",
-   "side": "sell",
-   "shares": 10.896705,
-   "quote_price": 36.36,
-   "fill_price": 36.3418,
-   "notional": 396.01,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-10 16:39 ET",
-   "reason": "DX TIME STOP (5 trading days) [one_filter; waived two_source]",
-   "beta60": 0.11,
-   "corr60": 0.12
   }
  ],
  "last_fill_date": "2026-12-15",
@@ -9252,6 +9252,27 @@
   }
  ],
  "signals": [
+  {
+   "date": "2026-12-15",
+   "ticker": "CRWV",
+   "signal_type": "sympathy",
+   "source": "Yahoo Finance: ORCL FQ2 beat (Yahoo 11:08 ET; Reuters 12:18 ET); CRWV 5m bars + Yahoo option chain",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html"
+    }
+   ],
+   "description": "Hourly 12:34: DX2 up read-through from leader ORCL +11.05% (earnings); AI-cloud peer CRWV 41.61 +5.21% (ratio 0.47), > pc 39.55 and VWAP 41.25, open 40.22, vol ~30.4M; entered 3x CRWV 12/18 42C @1.89 (spread 6.0%, delta 0.49, OI 1291)",
+   "sentiment": "positive",
+   "prior_close": 39.55,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-15 12:34 ET"
+  },
   {
    "date": "2026-12-15",
    "ticker": "AKAM",
@@ -10278,27 +10299,6 @@
    "ret_20d": null,
    "beta60": -0.55,
    "corr60": -0.15,
-   "beta_asof": "2026-12-09",
-   "found_at": "2026-12-10 12:36 ET"
-  },
-  {
-   "date": "2026-12-10",
-   "ticker": "FIVE",
-   "signal_type": "analyst_upgrade",
-   "source": "CNBC 09:56 ET; Benzinga 08:59 ET",
-   "sources": [
-    {
-     "url": "https://www.cnbc.com/2026/12/10/five-below-loop-capital-upgrade.html"
-    }
-   ],
-   "description": "Loop Capital Hold->Buy PT 260; below 50d 224.55; 5-day no cash (fiveday row found_at mis-entered 12:39, actual find ~12:36)",
-   "sentiment": "positive",
-   "prior_close": 196.55,
-   "ret_1d": -0.022,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 0.65,
-   "corr60": 0.33,
    "beta_asof": "2026-12-09",
    "found_at": "2026-12-10 12:36 ET"
   }
@@ -15006,6 +15006,18 @@
  "alerts": [
   {
    "date": "2026-12-15",
+   "text": "PAPER OPTION BUY 2026-12-15 | sleeve daytrade | 3 x CRWV261218C00042000 @ $1.8900 (ask at 2026-12-15 12:34:23-05:00, Yahoo Finance option_chain via yfinance (delayed snapshot; no greeks) (fetch time; Cboe unavailable)) | premium $567.00, fee $1.95 | DX v0.5.11 sympathy up (bought call) on ORCL earnings -> CRWV (peer) | DX2 sympathy (6 AM watch name; 11:27 rejected on ratio 0.61, now passes): ORCL +11.05% on FQ2 beat + cloud-infra growth (Yahoo 11:08 ET; Reuters 12:18 ET); AI-cloud peer CRWV +5.21% = ratio 0.47 <0.50, 41.61 > pc 39.55 and VWAP 41.25; CFO 'demand outstrips supply' (TIKR 09:07); neocloud default opinion piece noted, not company news"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | SELL 0.821632 SPY @ $692.4636 (quote $692.8100 at 2026-12-15 12:34 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $568.95, fee $0.00 (0.00%) | beta 1.0 | fund CRWV261218C00042000 from idle SPY"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "--- dx option run 2026-12-15 12:34 ET"
+  },
+  {
+   "date": "2026-12-15",
    "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | BUY 3.593547 AKAM @ $111.3106 (quote $111.2550 at 2026-12-15 12:32 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.6 | DX v0.5.11 sympathy (waived: sympathy_readthrough) | DX2 sympathy: NET +9.7% on 7-yr >$8.6B AI compute deal + raised Q4 guide (Reuters 12-14 17:31 ET; RBC 'inflection point' 11:25 ET); edge/CDN peer AKAM (Akamai Inference Cloud, eyes up to $1.3B 2027 cloud rev) +2.25% = ratio 0.23 <0.50, above prior close 108.72 and VWAP 108.63; no AKAM negative news | sources: Yahoo Finance (NET $8.6B AI compute deal coverage; AKAM 5m bars)"
   },
   {
@@ -15591,18 +15603,6 @@
   {
    "date": "2026-12-14",
    "text": "INVALIDATION BREACHED DX dx-MSGK-2026-12-07 MSGK: low 321.9800 <= 322.5800 (5-min bars) | prior close (tighter of pc and 50d) | AWARENESS ONLY: no order, stop unchanged"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "--- intraday run 2026-12-14 15:33 ET"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "MOVER 2026-12-14 SNPS +3.93% vs prior close, +5.12% vs open (last 452.0800 at 2026-12-14 14:30 ET; signal_log 2026-12-09 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 12-14 10:54 ET: Coherent Is the Real Loser in Nvidia\u2019s Filing Saga. Nvidia Paid $2 Billion for Its Stock <https://finance.yahoo.com/markets/stocks/articles/coherent-real-loser-nvidia-filing-155428019.html> || 24/7 Wall St. 12-14 10:47 ET: These 3 Stocks Could Outperform Even Wall Street\u2019s Expectations <https://finance.yahoo.com/markets/stocks/articles/3-stocks-could-outperform-even-154724475.html> || Motley Fool 12-13 04:01 ET: Why 2027 Could Be a Breakout Year for Synopsys Stock <https://finance.yahoo.com/markets/stocks/articles/why-2027-could-breakout-synopsys-090102248.html>"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "MOVER 2026-12-14 GIII -4.66% vs prior close, -6.36% vs open (last 27.2300 at 2026-12-14 14:30 ET; signal_log 2026-12-08 earnings_mixed) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-12 18:29 ET: G-III Apparel: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/g-iii-apparel-3-key-232949783.html> || Simply Wall St. 12-11 18:08 ET: G III Apparel Group (GIII) Stock Looks About Right Following Cut EPS Outlook <https://finance.yahoo.com/markets/stocks/articles/g-iii-apparel-group-giii-230852813.html> || Simply Wall St. 12-09 21:19 ET: Does Earnings Guidance Reset Change The Bull Case For G III Apparel Group Stock? <https://finance.yahoo.com/markets/stocks/articles/does-earnings-guidance-reset-change-021902671.html>"
   }
  ],
  "latest_reflection": {
