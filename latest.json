@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-15T16:43:25-05:00",
+ "generated_at": "2026-12-16T10:36:25-05:00",
  "as_of_date": "2026-12-15",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -18,7 +18,7 @@
   "pre_deposit_close": null,
   "cash": 0.0,
   "open_positions": 59,
-  "realized_pnl": -548.51,
+  "realized_pnl": -675.68,
   "valuation_note": "Valued at the last close or quote already recorded in the ledgers; not live prices."
  },
  "benchmark": {
@@ -1939,8 +1939,8 @@
    "cap": "waived (owner-directed assessment size; not a promotion)",
    "parked": false,
    "pre_deposit_close": null,
-   "open_positions": 6,
-   "realized_pnl": -48.87,
+   "open_positions": 5,
+   "realized_pnl": -127.82,
    "base_weight": 0.15,
    "experimental": true,
    "note": "idle cash held in SPY; TWR; contributions $9,852.34 (nav.csv)"
@@ -1961,8 +1961,8 @@
    "cap": "waived (owner-directed assessment size; not a promotion)",
    "parked": false,
    "pre_deposit_close": null,
-   "open_positions": 8,
-   "realized_pnl": -173.5,
+   "open_positions": 7,
+   "realized_pnl": -221.72,
    "base_weight": 0.0,
    "experimental": true,
    "note": "idle cash held in SPY; TWR; contributions $10,000.00 (nav.csv); DX experiment v0.5.11"
@@ -1983,7 +1983,7 @@
    "cap": "waived (owner-directed assessment size; not a promotion)",
    "parked": false,
    "pre_deposit_close": null,
-   "open_positions": 14,
+   "open_positions": 21,
    "realized_pnl": -304.11,
    "base_weight": 0.0,
    "experimental": true,
@@ -2334,11 +2334,11 @@
    "is_idle_cash_in_spy": true,
    "entry_date": "2026-11-11",
    "entry_time_et": "2026-11-11 16:00 ET (official close; post-close contribution sweep)",
-   "shares": 8.499599,
-   "entry_price": 755.3833,
+   "shares": 9.805595,
+   "entry_price": 746.7929,
    "last_price": 688.57,
-   "cost_basis": 6420.46,
-   "market_value": 5852.57,
+   "cost_basis": 7322.75,
+   "market_value": 6751.84,
    "unrealized_pnl": -570.81,
    "pnl_pct": -8.891,
    "stop_price": null,
@@ -2359,11 +2359,11 @@
    "is_idle_cash_in_spy": true,
    "entry_date": "2026-11-11",
    "entry_time_et": "2026-11-11 16:00 ET (official close; post-close contribution sweep)",
-   "shares": 8.550625,
-   "entry_price": 702.8132,
+   "shares": 10.643571,
+   "entry_price": 698.5231,
    "last_price": 688.57,
-   "cost_basis": 6009.49,
-   "market_value": 5887.7,
+   "cost_basis": 7434.78,
+   "market_value": 7328.84,
    "unrealized_pnl": -124.73,
    "pnl_pct": -2.076,
    "stop_price": null,
@@ -2652,31 +2652,6 @@
    "corr60": 0.04
   },
   {
-   "ticker": "HUM",
-   "sleeve": "signals",
-   "lot_id": "sig-HUM-2026-12-04",
-   "status": "open",
-   "is_idle_cash_in_spy": false,
-   "entry_date": "2026-12-04",
-   "entry_time_et": "2026-12-04 11:37 ET",
-   "shares": 1.09716,
-   "entry_price": 438.8543,
-   "last_price": 417.03,
-   "cost_basis": 481.49,
-   "market_value": 457.55,
-   "unrealized_pnl": -24.17,
-   "pnl_pct": -5.021,
-   "stop_price": 403.746,
-   "target_price": 526.6252,
-   "exit_by_date": "2027-01-05",
-   "report_date": null,
-   "signal_type": "signal (v0.3-v0.4.1 rules)",
-   "signal_link": "https://www.investing.com/news/analyst-ratings/argus-upgrades-humana-stock-to-buy-on-20272028-earnings-growth-93CH-5067273",
-   "reason": "Signals v0.3/v0.5.1: found_at 2026-12-04 11:40 ET. (1) Argus Hold->Buy PT 480 (Investing.com 07:56 ET https://www.investing.com/news/analyst-ratings/argus-upgrades-humana-stock-to-buy-on-20272028-earnings-growth-93CH-5067273 ; TheFly/TipRanks https://www.tipranks.com/news/the-fly/humana-upgraded-to-buy-from-hold-at-argus-thefly-news-2) + Raymond James Strong Buy PT 520 12-03 (https://www.investing.com/news/analyst-ratings/raymond-james-upgrades-humana-stock-to-strong-buy-on-selloff-entry-point-93CH-5063557) = 2 independent orgs; (2) 438.69 > 50d 413.61; (3) no new negative news (CMS Star proposal 11-23 predates both upgrades; countercase). -0.15% vs open. Sonnet 1 call SUPPORT; countercase Dec 10 investor-update event risk, stacks on DX HUM lot.",
-   "beta60": 0.14,
-   "corr60": 0.06
-  },
-  {
    "ticker": "STZ",
    "sleeve": "earnings",
    "lot_id": "ern-STZ-2026-12-04",
@@ -2700,31 +2675,6 @@
    "reason": "J4 run-up: reports 2027-01-06 (not-supplied); buy today's close, sell 2027-01-05 close (last pre-report close); 5% of sleeve",
    "beta60": -0.19,
    "corr60": -0.12
-  },
-  {
-   "ticker": "VMC",
-   "sleeve": "daytrade",
-   "lot_id": "dx-VMC-2026-12-09",
-   "status": "open",
-   "is_idle_cash_in_spy": false,
-   "entry_date": "2026-12-09",
-   "entry_time_et": "2026-12-09 09:30 ET (official open)",
-   "shares": 1.421663,
-   "entry_price": 281.3606,
-   "last_price": 276.66,
-   "cost_basis": 400.0,
-   "market_value": 393.32,
-   "unrealized_pnl": -6.88,
-   "pnl_pct": -1.72,
-   "stop_price": 273.2791,
-   "target_price": 293.4829,
-   "exit_by_date": "2026-12-16",
-   "report_date": null,
-   "signal_type": "day-trade experiment v0.5.11",
-   "signal_link": "https://www.investing.com/news/analyst-ratings/berenberg-upgrades-vulcan-materials-stock-rating-to-buy-on-margin-outlook-93CH-5075510",
-   "reason": "DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter: Berenberg Hold->Buy PT 340 (single source); pc 278.15 > 50d 270.10 (+3.0%); ATR 2.9%; PM +0.88% | sources: Berenberg: https://www.investing.com/news/analyst-ratings/berenberg-upgrades-vulcan-materials-stock-rating-to-buy-on-margin-outlook-93CH-5075510",
-   "beta60": 0.67,
-   "corr60": 0.45
   },
   {
    "ticker": "VRSK",
@@ -2977,31 +2927,6 @@
    "corr60": 0.65
   },
   {
-   "ticker": "TRTX",
-   "sleeve": "daytrade",
-   "lot_id": "day-TRTX-2026-12-14",
-   "status": "open",
-   "is_idle_cash_in_spy": false,
-   "entry_date": "2026-12-14",
-   "entry_time_et": "2026-12-14 10:38 ET",
-   "shares": 59.760852,
-   "entry_price": 6.6933,
-   "last_price": 6.63,
-   "cost_basis": 400.0,
-   "market_value": 396.21,
-   "unrealized_pnl": -3.98,
-   "pnl_pct": -0.996,
-   "stop_price": 6.4838,
-   "target_price": 7.0076,
-   "exit_by_date": "2026-12-21",
-   "report_date": null,
-   "signal_type": "day-trade experiment v0.5.11",
-   "signal_link": "TheFly / MarketBeat double upgrade Underperform->Buy",
-   "reason": "DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter now: BofA double upgrade Underperform->Buy, PT 8.25 unchanged (single org). 10:35 ET: 6.66 at VWAP 6.663, -0.45% vs open 6.69, last +5.1% above 50d 6.335; spread ~0.15%. Sonnet 10:38 synthesis SUPPORT lower conviction (stalled gap, PT unchanged, thin volume). | sources: BofA Securities: TheFly / MarketBeat double upgrade Underperform->Buy",
-   "beta60": 0.26,
-   "corr60": 0.15
-  },
-  {
    "ticker": "C",
    "sleeve": "earnings",
    "lot_id": "ern-C-2026-12-14",
@@ -3250,31 +3175,6 @@
    "reason": "5-DAY v0.5.17 analyst_upgrade | JPMorgan Neutral->Overweight PT 100; same morning RBC initiates Outperform PT 130, Scotiabank initiates Sector Outperform PT 114 (Investing.com 05:55 ET). Minor: SVP sold ~9,987 sh 12-11. pc 81.65 < 50d 104.48 (-21.9%); 5d -8.9%; ATR 3.9%; PM 82.04 +0.48% (CNBC 07:28, 4k sh) | sources: JPMorgan (Investing.com 05:55 ET) | found 2026-12-15 07:52",
    "beta60": 0.4,
    "corr60": 0.19
-  },
-  {
-   "ticker": "AMRZ",
-   "sleeve": "daytrade",
-   "lot_id": "dx-AMRZ-2026-12-15",
-   "status": "open",
-   "is_idle_cash_in_spy": false,
-   "entry_date": "2026-12-15",
-   "entry_time_et": "2026-12-15 09:30 ET (official open)",
-   "shares": 9.218356,
-   "entry_price": 43.3917,
-   "last_price": 42.27,
-   "cost_basis": 400.0,
-   "market_value": 389.66,
-   "unrealized_pnl": -10.53,
-   "pnl_pct": -2.634,
-   "stop_price": 41.9729,
-   "target_price": 45.5198,
-   "exit_by_date": "2026-12-22",
-   "report_date": null,
-   "signal_type": "day-trade experiment v0.5.11",
-   "signal_link": "15 ET headline = same note): https://www.tipranks.com/news/the-fly/amrize-upgraded-to-buy-from-neutral-at-ubs-thefly-news",
-   "reason": "DX v0.5.11 one_filter (waived: two_source) | UBS Neutral->Buy PT 55 from 46 (single org); pc 42.51 > 50d 40.60 (+4.7%); PM 43.38 +2.05% (CNBC 07:45, 37k sh); ATR 3.3% | sources: UBS (TheFly relay; Benzinga 07:15 ET headline = same note): https://www.tipranks.com/news/the-fly/amrize-upgraded-to-buy-from-neutral-at-ubs-thefly-news",
-   "beta60": 0.81,
-   "corr60": 0.49
   },
   {
    "ticker": "DINO",
@@ -3527,32 +3427,334 @@
    "corr60": 0.53
   },
   {
-   "ticker": "SPY",
+   "ticker": "NDSN",
    "sleeve": "fiveday",
-   "lot_id": "fiv-SPY-idle",
-   "status": "idle_spy",
-   "is_idle_cash_in_spy": true,
-   "entry_date": "2026-12-15",
-   "entry_time_et": "2026-12-15 16:00 ET (daily close)",
-   "shares": 4.353311,
-   "entry_price": 688.9143,
-   "last_price": 688.57,
-   "cost_basis": 2999.06,
-   "market_value": 2997.56,
-   "unrealized_pnl": -3.0,
-   "pnl_pct": -0.1,
-   "stop_price": null,
+   "lot_id": "fiv-NDSN-2026-12-16",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-16",
+   "entry_time_et": "2026-12-16 09:30 ET (official open)",
+   "shares": 1.460091,
+   "entry_price": 332.4862,
+   "last_price": 332.32,
+   "cost_basis": 485.46,
+   "market_value": 485.22,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 299.2376,
    "target_price": null,
-   "exit_by_date": null,
+   "exit_by_date": "2026-12-22",
    "report_date": null,
-   "signal_type": "idle cash in SPY",
-   "signal_link": null,
-   "reason": "v0.5.8 contribution contrib-2026-11-27-fiveday: idle sleeve cash held in SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
+   "signal_type": "5-day signal v0.5.17",
+   "signal_link": "42 ET): https://finance.yahoo.com/markets/stocks/articles/nordson-beats-q4-estimates-stock-224208827.html",
+   "reason": "5-DAY v0.5.17 earnings_beat | Q4 FY26 beat on EPS and revenue + FY27 guide above consensus (Business Wire PR 12-15 16:30 ET; AP/Zacks 16:52 ET). pc 319.09 vs 50d 325.29 (-1.9%); ATR 2.6%; no PM print at 06:0x | sources: Investing.com (Q4 adj EPS 3.52 vs 3.46, rev 848M vs 828.6M, FY27 rev guide mid 3.305B vs 3.218B cons; 12-15 17:42 ET): https://finance.yahoo.com/markets/stocks/articles/nordson-beats-q4-estimates-stock-224208827.html | found 2026-12-16 06:02 ET",
+   "beta60": 1.14,
+   "corr60": 0.83
+  },
+  {
+   "ticker": "HEI",
+   "sleeve": "fiveday",
+   "lot_id": "fiv-HEI-2026-12-16",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-16",
+   "entry_time_et": "2026-12-16 09:30 ET (official open)",
+   "shares": 1.446726,
+   "entry_price": 335.5577,
+   "last_price": 335.39,
+   "cost_basis": 485.46,
+   "market_value": 485.22,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 302.0019,
+   "target_price": null,
+   "exit_by_date": "2026-12-22",
+   "report_date": null,
+   "signal_type": "5-day signal v0.5.17",
+   "signal_link": "https://www.investing.com/news/earnings/heico-earnings-beat-by-012-revenue-topped-estimates-5088617",
+   "reason": "5-DAY v0.5.17 earnings_beat | Q4 FY26 record: sales +21% to 1.459B, EPS 1.77 beat cons by 0.12 (company PR/8-K 12-15 16:50 ET; MarketBeat). Stock fell ~3.5% AH (MLQ 17:23 ET), Yahoo PM 338.77 -5.2% (04:00 ET, thin) - reaction negative, news not. pc 357.50 vs 50d 329.66 (+8.4%); ATR 2.6% | sources: Investing.com (Q4 EPS 1.77 beat by 0.12, revenue topped; 12-15 evening): https://www.investing.com/news/earnings/heico-earnings-beat-by-012-revenue-topped-estimates-5088617 | found 2026-12-16 06:02 ET",
+   "beta60": 0.74,
+   "corr60": 0.51
+  },
+  {
+   "ticker": "WERN",
+   "sleeve": "fiveday",
+   "lot_id": "fiv-WERN-2026-12-16",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-16",
+   "entry_time_et": "2026-12-16 09:30 ET (official open)",
+   "shares": 19.565218,
+   "entry_price": 24.8124,
+   "last_price": 24.8,
+   "cost_basis": 485.46,
+   "market_value": 485.22,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 22.3312,
+   "target_price": null,
+   "exit_by_date": "2026-12-22",
+   "report_date": null,
+   "signal_type": "5-day signal v0.5.17",
+   "signal_link": "35 ET): https://www.investing.com/news/analyst-ratings",
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Baird upgrades Werner Enterprises to Outperform on valuation. pc 24.29 vs 50d 28.31 (-14.2%); ATR 3.9%; no PM print 06:0x | sources: Baird Neutral->Outperform (Investing.com ~05:35 ET): https://www.investing.com/news/analyst-ratings | found 2026-12-16 05:58 ET",
+   "beta60": 0.67,
+   "corr60": 0.36
+  },
+  {
+   "ticker": "PBA",
+   "sleeve": "fiveday",
+   "lot_id": "fiv-PBA-2026-12-16",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-16",
+   "entry_time_et": "2026-12-16 09:30 ET (official open)",
+   "shares": 9.93687,
+   "entry_price": 48.8544,
+   "last_price": 48.83,
+   "cost_basis": 485.46,
+   "market_value": 485.22,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 43.969,
+   "target_price": null,
+   "exit_by_date": "2026-12-22",
+   "report_date": null,
+   "signal_type": "5-day signal v0.5.17",
+   "signal_link": "30 ET): https://www.investing.com/news/analyst-ratings",
+   "reason": "5-DAY v0.5.17 analyst_upgrade | CIBC upgrades Pembina Pipeline to Outperformer on growth outlook. pc 48.58 vs 50d 49.56 (-2.0%); ATR 1.8%; no PM print | sources: CIBC Neutral->Outperformer, PT C$80 (Investing.com ~04:30 ET): https://www.investing.com/news/analyst-ratings | found 2026-12-16 05:58 ET",
+   "beta60": 0.15,
+   "corr60": 0.14
+  },
+  {
+   "ticker": "PG",
+   "sleeve": "fiveday",
+   "lot_id": "fiv-PG-2026-12-16",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-16",
+   "entry_time_et": "2026-12-16 09:30 ET (official open)",
+   "shares": 2.849945,
+   "entry_price": 170.3401,
+   "last_price": 170.255,
+   "cost_basis": 485.46,
+   "market_value": 485.22,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 153.3061,
+   "target_price": null,
+   "exit_by_date": "2026-12-22",
+   "report_date": null,
+   "signal_type": "5-day signal v0.5.17",
+   "signal_link": "https://www.tipranks.com/news/the-fly/piper-upgrades-procter-gamble-on-favorable-2027-setup-thefly-news",
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Piper upgrades P&G on favorable 2027 setup / productivity pipeline (Benzinga dated 12-16). pc 171.84 vs 50d 165.55 (+3.8%); ATR 1.4%; PM 172.21 +0.2% (Yahoo 05:10 ET) | sources: Piper Sandler Neutral->Overweight PT 194 from 167 (TheFly 12-15 after close): https://www.tipranks.com/news/the-fly/piper-upgrades-procter-gamble-on-favorable-2027-setup-thefly-news | found 2026-12-16 06:00 ET",
+   "beta60": -0.01,
+   "corr60": -0.01
+  },
+  {
+   "ticker": "ADBE",
+   "sleeve": "fiveday",
+   "lot_id": "fiv-ADBE-2026-12-16",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-16",
+   "entry_time_et": "2026-12-16 09:30 ET (official open)",
+   "shares": 2.475599,
+   "entry_price": 196.098,
+   "last_price": 196.0,
+   "cost_basis": 485.46,
+   "market_value": 485.22,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 176.4882,
+   "target_price": null,
+   "exit_by_date": "2026-12-22",
+   "report_date": null,
+   "signal_type": "5-day signal v0.5.17",
+   "signal_link": "https://www.benzinga.com/analyst-stock-ratings/upgrades",
+   "reason": "5-DAY v0.5.17 analyst_upgrade | KeyBanc lifts Adobe to Sector Weight from Underweight. pc 198.12 vs 50d 235.55 (-15.9%); ATR 4.4%; PM 198.26 +0.1% (Yahoo 05:31 ET) | sources: KeyBanc Underweight->Sector Weight (Benzinga 12-16): https://www.benzinga.com/analyst-stock-ratings/upgrades | found 2026-12-16 06:00 ET",
+   "beta60": 0.24,
+   "corr60": 0.14
+  },
+  {
+   "ticker": "PG",
+   "sleeve": "daytrade",
+   "lot_id": "dx-PG-2026-12-16",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-16",
+   "entry_time_et": "2026-12-16 09:30 ET (official open)",
+   "shares": 2.348243,
+   "entry_price": 170.3401,
+   "last_price": 170.255,
+   "cost_basis": 400.0,
+   "market_value": 399.8,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 166.9333,
+   "target_price": 175.4503,
+   "exit_by_date": "2026-12-23",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.tipranks.com/news/the-fly/piper-upgrades-procter-gamble-on-favorable-2027-setup-thefly-news",
+   "reason": "DX v0.5.11 one_filter (waived: two_source) | Piper upgrade (single org; Benzinga/AskTraders relay same note). pc 171.84 > 50d 165.55 (+3.8%); PM 172.21 +0.2% (Yahoo 05:10 ET, thin); ATR 1.4%; defensive staples leader (XLP RS3m +16%) | sources: Piper Sandler (Neutral->Overweight PT 194 from 167; TheFly 12-15 after close): https://www.tipranks.com/news/the-fly/piper-upgrades-procter-gamble-on-favorable-2027-setup-thefly-news",
+   "beta60": -0.01,
+   "corr60": -0.01
+  },
+  {
+   "ticker": "RSG",
+   "sleeve": "fiveday",
+   "lot_id": "fiv-RSG-2026-12-16",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-16",
+   "entry_time_et": "2026-12-16 09:30 ET (official open)",
+   "shares": 0.410282,
+   "entry_price": 238.3491,
+   "last_price": 238.23,
+   "cost_basis": 97.79,
+   "market_value": 97.74,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 214.5142,
+   "target_price": null,
+   "exit_by_date": "2026-12-22",
+   "report_date": null,
+   "signal_type": "5-day signal v0.5.17",
+   "signal_link": "22 ET): https://in.investing.com/news/stock-market-news/republic-services-stock-rating-upgraded-by-barclays-on-2027-growth-outlook-93CH-5760228",
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Barclays upgrades RSG to Overweight on 2027 EPS/EBITDA growth acceleration + defensive appeal. pc 240.72 vs 50d 241.35 (-0.3%); PM 240.02 -0.29% (CNBC 07:39 ET) | sources: Barclays Equal Weight->Overweight PT 254->274 (Investing.com 12-16; Quantisnow 07:22 ET): https://in.investing.com/news/stock-market-news/republic-services-stock-rating-upgraded-by-barclays-on-2027-growth-outlook-93CH-5760228 | found 2026-12-16 07:52",
+   "beta60": -0.14,
+   "corr60": -0.15
+  },
+  {
+   "ticker": "ACM",
+   "sleeve": "daytrade",
+   "lot_id": "dx-ACM-2026-12-16",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-16",
+   "entry_time_et": "2026-12-16 09:30 ET (official open)",
+   "shares": 4.906125,
+   "entry_price": 81.5307,
+   "last_price": 81.49,
+   "cost_basis": 400.0,
+   "market_value": 399.8,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 79.0545,
+   "target_price": 85.2452,
+   "exit_by_date": "2026-12-23",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.marketbeat.com/instant-alerts/analyst-aecom-nyse-acm-stock-rating-upgraded-by-barclays-2026-12-16/",
+   "reason": "DX v0.5.11 one_filter (waived: two_source) | DX v0.5.11 one_filter (waived: two_source) | Barclays EW->OW PT 90->100 (single org). pc 81.21 > 50d 71.12 (+14.2%); PM 82.00 +0.97% (CNBC 02:01 ET, thin) | sources: Barclays: https://www.marketbeat.com/instant-alerts/analyst-aecom-nyse-acm-stock-rating-upgraded-by-barclays-2026-12-16/",
+   "beta60": 0.52,
+   "corr60": 0.28
   }
  ],
  "closed_trades": [
+  {
+   "ticker": "LLY",
+   "sleeve": "signals",
+   "lot_id": "sig-LLY-2026-11-12",
+   "entry_date": "2026-11-12",
+   "entry_price": 1447.2733,
+   "exit_date": "2026-12-16",
+   "exit_price": 1330.8258,
+   "shares": 0.345305,
+   "pnl": -40.21,
+   "return_pct": -8.046,
+   "fees": 0.0,
+   "days_held": 23.0,
+   "exit_reason": "STOP (-8%) (5-min bar stop: 5-min bar 09:30 ET low 1320.2037 crossed stop 1331.4915)",
+   "signal_type": "signal (v0.3-v0.4.1 rules)",
+   "signal_link": "https://www.streetinsider.com/Reuters/China+approves+Eli+Lilly%E2%80%99s+weight-loss+pill+orforglipron/27328506.html"
+  },
+  {
+   "ticker": "HUM",
+   "sleeve": "signals",
+   "lot_id": "sig-HUM-2026-12-04",
+   "entry_date": "2026-12-04",
+   "entry_price": 438.8543,
+   "exit_date": "2026-12-16",
+   "exit_price": 403.5441,
+   "shares": 1.09716,
+   "pnl": -38.74,
+   "return_pct": -8.046,
+   "fees": 0.0,
+   "days_held": 8.0,
+   "exit_reason": "STOP (-8%) (5-min bar stop: 5-min bar 09:30 ET low 400.0001 crossed stop 403.7460)",
+   "signal_type": "signal (v0.3-v0.4.1 rules)",
+   "signal_link": "https://www.investing.com/news/analyst-ratings/argus-upgrades-humana-stock-to-buy-on-20272028-earnings-growth-93CH-5067273"
+  },
+  {
+   "ticker": "VMC",
+   "sleeve": "daytrade",
+   "lot_id": "dx-VMC-2026-12-09",
+   "entry_date": "2026-12-09",
+   "entry_price": 281.3606,
+   "exit_date": "2026-12-16",
+   "exit_price": 273.1425,
+   "shares": 1.421663,
+   "pnl": -11.68,
+   "return_pct": -2.921,
+   "fees": 0.0,
+   "days_held": 5.0,
+   "exit_reason": "DX STOP (5-min bar stop: 5-min bar 09:30 ET low 272.8400 crossed stop 273.2791) [one_filter; waived two_source]",
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.investing.com/news/analyst-ratings/berenberg-upgrades-vulcan-materials-stock-rating-to-buy-on-margin-outlook-93CH-5075510"
+  },
+  {
+   "ticker": "TRTX",
+   "sleeve": "daytrade",
+   "lot_id": "day-TRTX-2026-12-14",
+   "entry_date": "2026-12-14",
+   "entry_price": 6.6933,
+   "exit_date": "2026-12-16",
+   "exit_price": 6.4806,
+   "shares": 59.760852,
+   "pnl": -12.72,
+   "return_pct": -3.179,
+   "fees": 0.0,
+   "days_held": 2.0,
+   "exit_reason": "DX STOP (5-min bar stop: 5-min bar 10:30 ET low 6.4750 crossed stop 6.4838) [one_filter; waived two_source]",
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "TheFly / MarketBeat double upgrade Underperform->Buy"
+  },
+  {
+   "ticker": "AMRZ",
+   "sleeve": "daytrade",
+   "lot_id": "dx-AMRZ-2026-12-15",
+   "entry_date": "2026-12-15",
+   "entry_price": 43.3917,
+   "exit_date": "2026-12-16",
+   "exit_price": 41.9519,
+   "shares": 9.218356,
+   "pnl": -13.27,
+   "return_pct": -3.318,
+   "fees": 0.0,
+   "days_held": 1.0,
+   "exit_reason": "DX STOP (5-min bar stop: 5-min bar 09:40 ET low 41.9450 crossed stop 41.9729) [one_filter; waived two_source]",
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "15 ET headline = same note): https://www.tipranks.com/news/the-fly/amrize-upgraded-to-buy-from-neutral-at-ubs-thefly-news"
+  },
+  {
+   "ticker": "NDSN",
+   "sleeve": "daytrade",
+   "lot_id": "dx-NDSN-2026-12-16",
+   "entry_date": "2026-12-16",
+   "entry_price": 332.4862,
+   "exit_date": "2026-12-16",
+   "exit_price": 323.7137,
+   "shares": 1.203058,
+   "pnl": -10.55,
+   "return_pct": -2.638,
+   "fees": 0.0,
+   "days_held": 0.0,
+   "exit_reason": "DX STOP (5-min bar stop: 5-min bar 09:50 ET low 323.7000 crossed stop 323.8756) [one_filter; waived ma50]",
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "30 ET): https://markets.ft.com/data/announce/detail?dockey=600-202612151630BIZWIRE_USPRX____20261215_BW564398-1"
+  },
   {
    "ticker": "U",
    "sleeve": "signals",
@@ -7118,6 +7320,470 @@
  ],
  "recent_fills": [
   {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 10:34 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "buy",
+   "shares": 3.828168,
+   "quote_price": 690.54,
+   "fill_price": 690.8853,
+   "notional": 2644.82,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "idle sleeve cash held in SPY (v0.5)",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 10:34:43-05:00",
+   "sleeve": "daytrade",
+   "ticker": "CRWV261218C00042000",
+   "side": "option_sell",
+   "shares": 3.0,
+   "quote_price": 3.65,
+   "fill_price": 3.65,
+   "notional": 1095.0,
+   "fee": 1.95,
+   "price_source": "Yahoo Finance option_chain via yfinance (delayed snapshot; no greeks) (fetch time; Cboe unavailable)",
+   "reason": "PREMIUM TARGET (+75%)",
+   "beta60": null,
+   "corr60": null
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:50 ET (5-min bar)",
+   "sleeve": "daytrade",
+   "ticker": "NDSN",
+   "side": "sell",
+   "shares": 1.203058,
+   "quote_price": 323.8756,
+   "fill_price": 323.7137,
+   "notional": 389.45,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
+   "reason": "DX STOP (5-min bar stop: 5-min bar 09:50 ET low 323.7000 crossed stop 323.8756) [one_filter; waived ma50]",
+   "beta60": 1.14,
+   "corr60": 0.83
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:40 ET (5-min bar)",
+   "sleeve": "daytrade",
+   "ticker": "AMRZ",
+   "side": "sell",
+   "shares": 9.218356,
+   "quote_price": 41.9729,
+   "fill_price": 41.9519,
+   "notional": 386.73,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
+   "reason": "DX STOP (5-min bar stop: 5-min bar 09:40 ET low 41.9450 crossed stop 41.9729) [one_filter; waived two_source]",
+   "beta60": 0.81,
+   "corr60": 0.49
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 10:30 ET (5-min bar)",
+   "sleeve": "daytrade",
+   "ticker": "TRTX",
+   "side": "sell",
+   "shares": 59.760852,
+   "quote_price": 6.4838,
+   "fill_price": 6.4806,
+   "notional": 387.28,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
+   "reason": "DX STOP (5-min bar stop: 5-min bar 10:30 ET low 6.4750 crossed stop 6.4838) [one_filter; waived two_source]",
+   "beta60": 0.27,
+   "corr60": 0.15
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (5-min bar)",
+   "sleeve": "daytrade",
+   "ticker": "VMC",
+   "side": "sell",
+   "shares": 1.421663,
+   "quote_price": 273.2791,
+   "fill_price": 273.1425,
+   "notional": 388.32,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
+   "reason": "DX STOP (5-min bar stop: 5-min bar 09:30 ET low 272.8400 crossed stop 273.2791) [one_filter; waived two_source]",
+   "beta60": 0.75,
+   "corr60": 0.49
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 10:34 ET",
+   "sleeve": "signals",
+   "ticker": "SPY",
+   "side": "buy",
+   "shares": 1.305996,
+   "quote_price": 690.54,
+   "fill_price": 690.8853,
+   "notional": 902.29,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "idle sleeve cash held in SPY (v0.5)",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (5-min bar)",
+   "sleeve": "signals",
+   "ticker": "HUM",
+   "side": "sell",
+   "shares": 1.09716,
+   "quote_price": 403.746,
+   "fill_price": 403.5441,
+   "notional": 442.75,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
+   "reason": "STOP (-8%) (5-min bar stop: 5-min bar 09:30 ET low 400.0001 crossed stop 403.7460)",
+   "beta60": 0.11,
+   "corr60": 0.05
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (5-min bar)",
+   "sleeve": "signals",
+   "ticker": "LLY",
+   "side": "sell",
+   "shares": 0.345305,
+   "quote_price": 1331.4915,
+   "fill_price": 1330.8258,
+   "notional": 459.54,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
+   "reason": "STOP (-8%) (5-min bar stop: 5-min bar 09:30 ET low 1320.2037 crossed stop 1331.4915)",
+   "beta60": 0.36,
+   "corr60": 0.24
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "ACM",
+   "side": "buy",
+   "shares": 4.906125,
+   "quote_price": 81.49,
+   "fill_price": 81.5307,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "DX v0.5.11 one_filter (waived: two_source) | DX v0.5.11 one_filter (waived: two_source) | Barclays EW->OW PT 90->100 (single org). pc 81.21 > 50d 71.12 (+14.2%); PM 82.00 +0.97% (CNBC 02:01 ET, thin) | sources: Barclays: https://www.marketbeat.com/instant-alerts/analyst-aecom-nyse-acm-stock-rating-upgraded-by-barclays-2026-12-16/",
+   "beta60": 0.52,
+   "corr60": 0.28
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.578407,
+   "quote_price": 691.9,
+   "fill_price": 691.5541,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund ACM from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "RSG",
+   "side": "buy",
+   "shares": 0.410282,
+   "quote_price": 238.23,
+   "fill_price": 238.3491,
+   "notional": 97.79,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Barclays upgrades RSG to Overweight on 2027 EPS/EBITDA growth acceleration + defensive appeal. pc 240.72 vs 50d 241.35 (-0.3%); PM 240.02 -0.29% (CNBC 07:39 ET) | sources: Barclays Equal Weight->Overweight PT 254->274 (Investing.com 12-16; Quantisnow 07:22 ET): https://in.investing.com/news/stock-market-news/republic-services-stock-rating-upgraded-by-barclays-on-2027-growth-outlook-93CH-5760228 | found 2026-12-16 07:52",
+   "beta60": -0.14,
+   "corr60": -0.15
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.141406,
+   "quote_price": 691.9,
+   "fill_price": 691.5541,
+   "notional": 97.79,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund RSG from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "NDSN",
+   "side": "buy",
+   "shares": 1.203058,
+   "quote_price": 332.32,
+   "fill_price": 332.4862,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "DX v0.5.11 one_filter (waived: ma50) | Q4 FY26 EPS/revenue beat + FY27 guide above consensus; backlog +36% y/y. pc 319.09 < 50d 325.29 (-1.9%) = waived; no PM print 06:0x (AH 'rises' per Investing.com); ATR 2.6% | sources: Nordson (company PR, Business Wire 12-15 16:30 ET): https://markets.ft.com/data/announce/detail?dockey=600-202612151630BIZWIRE_USPRX____20261215_BW564398-1 | Investing.com (adj EPS 3.52 vs 3.46 cons, rev 848M vs 828.6M; FY27 rev guide above cons; 12-15 17:42 ET): https://finance.yahoo.com/markets/stocks/articles/nordson-beats-q4-estimates-stock-224208827.html | AP/Zacks (beat; 12-15 16:52 ET): https://wtop.com/national/2026/12/nordson-fiscal-q4-earnings-snapshot/",
+   "beta60": 1.14,
+   "corr60": 0.83
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.578407,
+   "quote_price": 691.9,
+   "fill_price": 691.5541,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund NDSN from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "PG",
+   "side": "buy",
+   "shares": 2.348243,
+   "quote_price": 170.255,
+   "fill_price": 170.3401,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "DX v0.5.11 one_filter (waived: two_source) | Piper upgrade (single org; Benzinga/AskTraders relay same note). pc 171.84 > 50d 165.55 (+3.8%); PM 172.21 +0.2% (Yahoo 05:10 ET, thin); ATR 1.4%; defensive staples leader (XLP RS3m +16%) | sources: Piper Sandler (Neutral->Overweight PT 194 from 167; TheFly 12-15 after close): https://www.tipranks.com/news/the-fly/piper-upgrades-procter-gamble-on-favorable-2027-setup-thefly-news",
+   "beta60": -0.01,
+   "corr60": -0.01
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.578408,
+   "quote_price": 691.9,
+   "fill_price": 691.5541,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund PG from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "ADBE",
+   "side": "buy",
+   "shares": 2.475599,
+   "quote_price": 196.0,
+   "fill_price": 196.098,
+   "notional": 485.46,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "5-DAY v0.5.17 analyst_upgrade | KeyBanc lifts Adobe to Sector Weight from Underweight. pc 198.12 vs 50d 235.55 (-15.9%); ATR 4.4%; PM 198.26 +0.1% (Yahoo 05:31 ET) | sources: KeyBanc Underweight->Sector Weight (Benzinga 12-16): https://www.benzinga.com/analyst-stock-ratings/upgrades | found 2026-12-16 06:00 ET",
+   "beta60": 0.24,
+   "corr60": 0.14
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.701984,
+   "quote_price": 691.9,
+   "fill_price": 691.5541,
+   "notional": 485.46,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund ADBE from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "PG",
+   "side": "buy",
+   "shares": 2.849945,
+   "quote_price": 170.255,
+   "fill_price": 170.3401,
+   "notional": 485.46,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Piper upgrades P&G on favorable 2027 setup / productivity pipeline (Benzinga dated 12-16). pc 171.84 vs 50d 165.55 (+3.8%); ATR 1.4%; PM 172.21 +0.2% (Yahoo 05:10 ET) | sources: Piper Sandler Neutral->Overweight PT 194 from 167 (TheFly 12-15 after close): https://www.tipranks.com/news/the-fly/piper-upgrades-procter-gamble-on-favorable-2027-setup-thefly-news | found 2026-12-16 06:00 ET",
+   "beta60": -0.01,
+   "corr60": -0.01
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.701984,
+   "quote_price": 691.9,
+   "fill_price": 691.5541,
+   "notional": 485.46,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund PG from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "PBA",
+   "side": "buy",
+   "shares": 9.93687,
+   "quote_price": 48.83,
+   "fill_price": 48.8544,
+   "notional": 485.46,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "5-DAY v0.5.17 analyst_upgrade | CIBC upgrades Pembina Pipeline to Outperformer on growth outlook. pc 48.58 vs 50d 49.56 (-2.0%); ATR 1.8%; no PM print | sources: CIBC Neutral->Outperformer, PT C$80 (Investing.com ~04:30 ET): https://www.investing.com/news/analyst-ratings | found 2026-12-16 05:58 ET",
+   "beta60": 0.15,
+   "corr60": 0.14
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.701984,
+   "quote_price": 691.9,
+   "fill_price": 691.5541,
+   "notional": 485.46,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund PBA from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "WERN",
+   "side": "buy",
+   "shares": 19.565218,
+   "quote_price": 24.8,
+   "fill_price": 24.8124,
+   "notional": 485.46,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Baird upgrades Werner Enterprises to Outperform on valuation. pc 24.29 vs 50d 28.31 (-14.2%); ATR 3.9%; no PM print 06:0x | sources: Baird Neutral->Outperform (Investing.com ~05:35 ET): https://www.investing.com/news/analyst-ratings | found 2026-12-16 05:58 ET",
+   "beta60": 0.67,
+   "corr60": 0.36
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.701984,
+   "quote_price": 691.9,
+   "fill_price": 691.5541,
+   "notional": 485.46,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund WERN from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "HEI",
+   "side": "buy",
+   "shares": 1.446726,
+   "quote_price": 335.39,
+   "fill_price": 335.5577,
+   "notional": 485.46,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "5-DAY v0.5.17 earnings_beat | Q4 FY26 record: sales +21% to 1.459B, EPS 1.77 beat cons by 0.12 (company PR/8-K 12-15 16:50 ET; MarketBeat). Stock fell ~3.5% AH (MLQ 17:23 ET), Yahoo PM 338.77 -5.2% (04:00 ET, thin) - reaction negative, news not. pc 357.50 vs 50d 329.66 (+8.4%); ATR 2.6% | sources: Investing.com (Q4 EPS 1.77 beat by 0.12, revenue topped; 12-15 evening): https://www.investing.com/news/earnings/heico-earnings-beat-by-012-revenue-topped-estimates-5088617 | found 2026-12-16 06:02 ET",
+   "beta60": 0.74,
+   "corr60": 0.51
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.701984,
+   "quote_price": 691.9,
+   "fill_price": 691.5541,
+   "notional": 485.46,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund HEI from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "NDSN",
+   "side": "buy",
+   "shares": 1.460091,
+   "quote_price": 332.32,
+   "fill_price": 332.4862,
+   "notional": 485.46,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "5-DAY v0.5.17 earnings_beat | Q4 FY26 beat on EPS and revenue + FY27 guide above consensus (Business Wire PR 12-15 16:30 ET; AP/Zacks 16:52 ET). pc 319.09 vs 50d 325.29 (-1.9%); ATR 2.6%; no PM print at 06:0x | sources: Investing.com (Q4 adj EPS 3.52 vs 3.46, rev 848M vs 828.6M, FY27 rev guide mid 3.305B vs 3.218B cons; 12-15 17:42 ET): https://finance.yahoo.com/markets/stocks/articles/nordson-beats-q4-estimates-stock-224208827.html | found 2026-12-16 06:02 ET",
+   "beta60": 1.14,
+   "corr60": 0.83
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "2026-12-16 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.701985,
+   "quote_price": 691.9,
+   "fill_price": 691.5541,
+   "notional": 485.46,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund NDSN from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
    "date": "2026-12-15",
    "time_et": "2026-12-15 16:00 ET (daily close)",
    "sleeve": "fiveday",
@@ -8252,473 +8918,9 @@
    "reason": "idle sleeve cash held in SPY (v0.5)",
    "beta60": 1.0,
    "corr60": 1.0
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 15:55 ET (5-min bar)",
-   "sleeve": "daytrade",
-   "ticker": "COHR",
-   "side": "sell",
-   "shares": 1.507201,
-   "quote_price": 252.123,
-   "fill_price": 251.9969,
-   "notional": 379.81,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
-   "reason": "DX STOP (5-min bar stop: 5-min bar 15:55 ET low 251.4600 crossed stop 252.1230) [one_filter; waived two_source]",
-   "beta60": 3.59,
-   "corr60": 0.69
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 15:45 ET (5-min bar)",
-   "sleeve": "daytrade",
-   "ticker": "VNDA",
-   "side": "sell",
-   "shares": 73.831967,
-   "quote_price": 5.1468,
-   "fill_price": 5.1442,
-   "notional": 379.81,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
-   "reason": "DX STOP (5-min bar stop: 5-min bar 15:45 ET low 5.1350 crossed stop 5.1468) [bounce; waived bounce_reversal]",
-   "beta60": 0.26,
-   "corr60": 0.07
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 16:00 ET (daily close)",
-   "sleeve": "daytrade",
-   "ticker": "MSGK",
-   "side": "sell",
-   "shares": 1.215013,
-   "quote_price": 323.05,
-   "fill_price": 322.8885,
-   "notional": 392.31,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-14 16:40 ET",
-   "reason": "DX TIME STOP (5 trading days) [one_filter; waived two_source]",
-   "beta60": 0.52,
-   "corr60": 0.39
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 16:00 ET (daily close)",
-   "sleeve": "earnings",
-   "ticker": "WFC",
-   "side": "buy",
-   "shares": 0.089039,
-   "quote_price": 73.94,
-   "fill_price": 73.977,
-   "notional": 6.59,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-14 16:40 ET",
-   "reason": "J4 run-up: reports 2027-01-14 (pre-market); buy today's close, sell 2027-01-13 close (last pre-report close); 5% of sleeve",
-   "beta60": 0.58,
-   "corr60": 0.51
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 16:00 ET (daily close)",
-   "sleeve": "earnings",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.009449,
-   "quote_price": 697.43,
-   "fill_price": 697.0813,
-   "notional": 6.59,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-14 16:40 ET",
-   "reason": "fund WFC from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 16:00 ET (daily close)",
-   "sleeve": "earnings",
-   "ticker": "JPM",
-   "side": "buy",
-   "shares": 0.022387,
-   "quote_price": 294.09,
-   "fill_price": 294.237,
-   "notional": 6.59,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-14 16:40 ET",
-   "reason": "J4 run-up: reports 2027-01-14 (pre-market); buy today's close, sell 2027-01-13 close (last pre-report close); 5% of sleeve",
-   "beta60": 0.74,
-   "corr60": 0.68
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 16:00 ET (daily close)",
-   "sleeve": "earnings",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.00945,
-   "quote_price": 697.43,
-   "fill_price": 697.0813,
-   "notional": 6.59,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-14 16:40 ET",
-   "reason": "fund JPM from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 16:00 ET (daily close)",
-   "sleeve": "earnings",
-   "ticker": "C",
-   "side": "buy",
-   "shares": 0.061929,
-   "quote_price": 106.32,
-   "fill_price": 106.3732,
-   "notional": 6.59,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-14 16:40 ET",
-   "reason": "J4 run-up: reports 2027-01-14 (pre-market); buy today's close, sell 2027-01-13 close (last pre-report close); 5% of sleeve",
-   "beta60": 0.98,
-   "corr60": 0.72
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 16:00 ET (daily close)",
-   "sleeve": "earnings",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.00945,
-   "quote_price": 697.43,
-   "fill_price": 697.0813,
-   "notional": 6.59,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-14 16:40 ET",
-   "reason": "fund C from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 12:31 ET",
-   "sleeve": "daytrade",
-   "ticker": "SPY",
-   "side": "buy",
-   "shares": 1.481667,
-   "quote_price": 699.83,
-   "fill_price": 700.1799,
-   "notional": 1037.43,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "idle sleeve cash held in SPY (v0.5)",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 12:31:32-05:00",
-   "sleeve": "daytrade",
-   "ticker": "IREN261218P00014000",
-   "side": "option_sell",
-   "shares": 1.0,
-   "quote_price": 2.61,
-   "fill_price": 2.61,
-   "notional": 261.0,
-   "fee": 0.65,
-   "price_source": "Yahoo Finance option_chain via yfinance (delayed snapshot; no greeks) (fetch time; Cboe unavailable)",
-   "reason": "PREMIUM TARGET (+75%)",
-   "beta60": null,
-   "corr60": null
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 11:45 ET (5-min bar)",
-   "sleeve": "daytrade",
-   "ticker": "CLX",
-   "side": "sell",
-   "shares": 3.471994,
-   "quote_price": 112.4084,
-   "fill_price": 112.3522,
-   "notional": 390.09,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
-   "reason": "DX STOP (5-min bar stop: 5-min bar 11:45 ET low 112.3350 crossed stop 112.4084) [one_filter; waived two_source]",
-   "beta60": 0.34,
-   "corr60": 0.21
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 12:15 ET (5-min bar)",
-   "sleeve": "daytrade",
-   "ticker": "PHM",
-   "side": "sell",
-   "shares": 3.197122,
-   "quote_price": 121.1059,
-   "fill_price": 121.0453,
-   "notional": 387.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
-   "reason": "DX STOP (5-min bar stop: 5-min bar 12:15 ET low 121.0801 crossed stop 121.1059) [one_filter; waived two_source]",
-   "beta60": 0.13,
-   "corr60": 0.07
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 10:38 ET",
-   "sleeve": "daytrade",
-   "ticker": "TRTX",
-   "side": "buy",
-   "shares": 59.760852,
-   "quote_price": 6.69,
-   "fill_price": 6.6933,
-   "notional": 400.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter now: BofA double upgrade Underperform->Buy, PT 8.25 unchanged (single org). 10:35 ET: 6.66 at VWAP 6.663, -0.45% vs open 6.69, last +5.1% above 50d 6.335; spread ~0.15%. Sonnet 10:38 synthesis SUPPORT lower conviction (stalled gap, PT unchanged, thin volume). | sources: BofA Securities: TheFly / MarketBeat double upgrade Underperform->Buy",
-   "beta60": 0.26,
-   "corr60": 0.15
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 10:38 ET",
-   "sleeve": "daytrade",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.564314,
-   "quote_price": 709.18,
-   "fill_price": 708.8254,
-   "notional": 400.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "fund TRTX from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 10:38 ET",
-   "sleeve": "daytrade",
-   "ticker": "COHR",
-   "side": "buy",
-   "shares": 1.507201,
-   "quote_price": 265.26,
-   "fill_price": 265.3926,
-   "notional": 400.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter now: BofA Neutral->Buy PT 325 from 240 (single org). 10:35 ET: +2.2% vs open 261.19, above 50d 239.72, above pc 255.83; below VWAP 270.92 after fading from 273.53. Sonnet 10:38 3 roles + synthesis SUPPORT (countercase: upgrade-day gap-and-fade, DX1 no edge). Reviews: [redacted]claude-specialists-2026-12-14-1037 | sources: BofA Securities: https://www.investing.com/news/analyst-ratings (Investing.com 06:54 ET; TheFly)",
-   "beta60": 3.59,
-   "corr60": 0.69
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 10:38 ET",
-   "sleeve": "daytrade",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.564329,
-   "quote_price": 709.161,
-   "fill_price": 708.8064,
-   "notional": 400.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "fund COHR from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 10:37 ET",
-   "sleeve": "daytrade",
-   "ticker": "VNDA",
-   "side": "buy",
-   "shares": 73.831967,
-   "quote_price": 5.415,
-   "fill_price": 5.4177,
-   "notional": 400.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "DX v0.5.11 bounce (waived: bounce_reversal) | DX3 bounce: FDA CRL for QUIMILZA cites third-party manufacturing only (no efficacy/safety issues); Bausch 7 USD bid rejected 12-10. Trigger confirmed 10:35 ET: open 5.39 gapped -7.4% vs pc 5.82, last 5.42 reclaimed VWAP 5.377 and opening-15m high 5.39 after 09:45 on 1.53M sh; 6am Sonnet watch SUPPORT. Cancel level 5.20. | sources: Vanda Pharmaceuticals PR: https://vandapharmaceuticalsinc.gcs-web.com/news-releases/news-release-details/vanda-pharmaceuticals-receives-fda-complete-response-letter/",
-   "beta60": 0.26,
-   "corr60": 0.07
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 10:37 ET",
-   "sleeve": "daytrade",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.564218,
-   "quote_price": 709.3,
-   "fill_price": 708.9453,
-   "notional": 400.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "fund VNDA from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "CTRI",
-   "side": "buy",
-   "shares": 19.527081,
-   "quote_price": 21.17,
-   "fill_price": 21.1806,
-   "notional": 413.6,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "5-DAY v0.5.17 analyst_upgrade | UBS Neutral->Buy (PT cut 36->29) on 2027 earnings momentum (Investing.com 00:32 ET). pc 20.95 < 50d 21.01 (-0.3%); ATR 6.9%; PM 21.48 +2.5% (04:58) | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: UBS: https://www.investing.com/news/analyst-ratings/centuri-holdings-stock-rating-upgraded-by-ubs-on-2027-earnings-momentum-93CH-5084319 | found 2026-12-14 05:50 ET",
-   "beta60": 1.97,
-   "corr60": 0.65
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.584837,
-   "quote_price": 707.55,
-   "fill_price": 707.1962,
-   "notional": 413.59,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "fund CTRI from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "ORA",
-   "side": "buy",
-   "shares": 5.935753,
-   "quote_price": 82.9,
-   "fill_price": 82.9415,
-   "notional": 492.32,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "5-DAY v0.5.17 analyst_upgrade | JPMorgan Neutral->Overweight on pullback, geothermal outlook (Investing.com 00:45 ET; SI 00:41). pc 81.46 < 50d 89.29 (-8.8%); ATR 4.0%; PM 82.50 +1.3% (05:23) | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: JPMorgan: https://www.investing.com/news/analyst-ratings/ormat-technologies-stock-rating-upgraded-by-jpmorgan-on-pullback-geothermal-outlook-93CH-5084332 | found 2026-12-14 05:50 ET",
-   "beta60": 0.82,
-   "corr60": 0.41
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.696158,
-   "quote_price": 707.55,
-   "fill_price": 707.1962,
-   "notional": 492.32,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "fund ORA from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "MTB",
-   "side": "buy",
-   "shares": 2.543149,
-   "quote_price": 193.49,
-   "fill_price": 193.5868,
-   "notional": 492.32,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "5-DAY v0.5.17 analyst_upgrade | Baird (George) Neutral->Outperform PT 250 unchanged; selloff = opportunity, capital strength (Investing.com 02:24 ET; TheFly; SI 02:16). pc 190.81 < 50d 215.70 (-11.5%); ATR 2.6% | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: Baird: https://www.investing.com/news/analyst-ratings/mt-bank-stock-rating-upgraded-by-baird-to-outperform-on-valuation-capital-strength-93CH-5084491 | found 2026-12-14 05:50 ET",
-   "beta60": 0.45,
-   "corr60": 0.52
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.696158,
-   "quote_price": 707.55,
-   "fill_price": 707.1962,
-   "notional": 492.32,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "fund MTB from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "HXL",
-   "side": "buy",
-   "shares": 6.398881,
-   "quote_price": 76.9,
-   "fill_price": 76.9385,
-   "notional": 492.32,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "5-DAY v0.5.17 analyst_upgrade | BMO (McNulty) Market Perform->Outperform PT 109, ~26% annual EPS growth through 2028 (SI 04:21 ET; Investing.com 04:26). pc 75.98 < 50d 80.88 (-6.1%); ATR 3.1%; PM 77.13 +1.5% (04:09 thin) | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: BMO Capital: https://www.streetinsider.com/Analyst+Comments/BMO+Capital+Upgrades+Hexcel+Corp.+%28HXL%29+to+Outperform/27469156.html | found 2026-12-14 05:50 ET",
-   "beta60": 0.83,
-   "corr60": 0.5
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.696158,
-   "quote_price": 707.55,
-   "fill_price": 707.1962,
-   "notional": 492.32,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "fund HXL from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "MDT",
-   "side": "buy",
-   "shares": 5.30996,
-   "quote_price": 92.67,
-   "fill_price": 92.7163,
-   "notional": 492.32,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "5-DAY v0.5.17 analyst_upgrade | Raymond James (Bedford) Market Perform->Outperform PT 105 on improving revenue growth -> earnings (Investing.com 03:42 ET; TheFly). pc 91.30 < 50d 95.76 (-4.7%); ATR 2.9%; PM 93.05 +1.92% thin | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: Raymond James: https://www.investing.com/news/analyst-ratings/medtronic-stock-rating-upgraded-by-raymond-james-on-earnings-growth-outlook-93CH-5084631 | found 2026-12-14 05:50 ET",
-   "beta60": 0.19,
-   "corr60": 0.14
-  },
-  {
-   "date": "2026-12-14",
-   "time_et": "2026-12-14 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.696158,
-   "quote_price": 707.55,
-   "fill_price": 707.1962,
-   "notional": 492.32,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "fund MDT from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
   }
  ],
- "last_fill_date": "2026-12-15",
+ "last_fill_date": "2026-12-16",
  "pending_orders": [
   {
    "trade_date": "2026-12-02",
@@ -8869,9 +9071,135 @@
    "dollars": 492.32,
    "shares": null,
    "reason": "5-DAY v0.5.17 analyst_upgrade | UBS Neutral->Buy PT 25. pc 20.24 < 50d 22.74 (-11%); PM 20.27 +0.15% | RE-EVALUATED 2026-12-14 after the Dec 11 backfill freed 5-day cash | sources: UBS (TheFly; Quantisnow 07:32 ET) | found 2026-12-14 07:54 ET"
+  },
+  {
+   "trade_date": "2026-12-16",
+   "fill_at": "open",
+   "sleeve": "fiveday",
+   "ticker": "CLH",
+   "side": "buy",
+   "dollars": 485.46,
+   "shares": null,
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Barclays upgrades CLH to Overweight on valuation vs solid-waste peers; PT trimmed. pc 282.00 vs 50d 299.62 (-5.9%); PM 285.55 +1.26% (CNBC 03:15 ET, thin) | sources: Barclays Equal Weight->Overweight PT 338->323 (Investing.com 12-16): https://in.investing.com/news/stock-market-news/barclays-upgrades-clean-harbors-stock-rating-to-overweight-on-valuation-93CH-5760227 | found 2026-12-16 07:52"
+  },
+  {
+   "trade_date": "2026-12-16",
+   "fill_at": "open",
+   "sleeve": "fiveday",
+   "ticker": "ACM",
+   "side": "buy",
+   "dollars": 485.46,
+   "shares": null,
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Barclays upgrades AECOM to Overweight, PT 90->100. pc 81.21 vs 50d 71.12 (+14.2%); PM 82.00 +0.97% (CNBC 02:01 ET, thin) | sources: Barclays upgrade to Overweight PT 100 (MarketBeat citing StreetInsider 12-16): https://www.marketbeat.com/instant-alerts/analyst-aecom-nyse-acm-stock-rating-upgraded-by-barclays-2026-12-16/ | found 2026-12-16 07:53"
+  },
+  {
+   "trade_date": "2026-12-16",
+   "fill_at": "open",
+   "sleeve": "fiveday",
+   "ticker": "GM",
+   "side": "buy",
+   "dollars": 485.46,
+   "shares": null,
+   "reason": "5-DAY v0.5.17 analyst_upgrade | HSBC upgrades GM to Buy, PT 105. Seen at 6 AM in Benzinga table without firm (not counted); firm now confirmed (TradingView/TheFly, InvestingChannel). pc 80.89 vs 50d 83.49 (-3.1%); PM 81.70 +1.00% (CNBC 07:02 ET) | sources: HSBC Hold->Buy PT 75->105 (TradingView/TheFly 12-16): https://www.tradingview.com/news/tradingview:1b558f2e94f93:0-hsbc-upgrades-general-motors-to-buy-from-hold-raises-price-target-to-105-from-75/ | found 2026-12-16 07:53"
   }
  ],
  "skips": [
+  {
+   "date": "2026-12-16",
+   "logged_et": "2026-12-16 10:34 ET",
+   "sleeve": "fiveday",
+   "ticker": "GM",
+   "rule": "no_cash",
+   "detail": "2026-12-16-open-fiveday-buy-GM"
+  },
+  {
+   "date": "2026-12-16",
+   "logged_et": "2026-12-16 10:34 ET",
+   "sleeve": "fiveday",
+   "ticker": "ICHR",
+   "rule": "gap-up >3%",
+   "detail": "2026-12-16-open-fiveday-buy-ICHR: premarket 27.1317 vs prior close 24.9000 = 8.96% (8:30-9:15 last 09:10 ET)"
+  },
+  {
+   "date": "2026-12-16",
+   "logged_et": "2026-12-16 10:34 ET",
+   "sleeve": "fiveday",
+   "ticker": "LGN",
+   "rule": "gap-up >3%",
+   "detail": "2026-12-16-open-fiveday-buy-LGN: premarket 36.0000 vs prior close 34.7000 = 3.75% (any premarket last 08:05 ET)"
+  },
+  {
+   "date": "2026-12-16",
+   "logged_et": "2026-12-16 10:34 ET",
+   "sleeve": "fiveday",
+   "ticker": "ACM",
+   "rule": "no_cash",
+   "detail": "2026-12-16-open-fiveday-buy-ACM"
+  },
+  {
+   "date": "2026-12-16",
+   "logged_et": "2026-12-16 10:34 ET",
+   "sleeve": "fiveday",
+   "ticker": "CLH",
+   "rule": "no_cash",
+   "detail": "2026-12-16-open-fiveday-buy-CLH"
+  },
+  {
+   "date": "2026-12-16",
+   "logged_et": "2026-12-16 10:34 ET",
+   "sleeve": "fiveday",
+   "ticker": "CAT",
+   "rule": "gap-up >3%",
+   "detail": "2026-12-16-open-fiveday-buy-CAT: premarket 549.6489 vs prior close 528.5000 = 4.00% (8:30-9:15 last 09:10 ET)"
+  },
+  {
+   "date": "2026-12-16",
+   "logged_et": "2026-12-16 10:34 ET",
+   "sleeve": "fiveday",
+   "ticker": "CLF",
+   "rule": "gap-up >3%",
+   "detail": "2026-12-16-open-fiveday-buy-CLF: premarket 10.5094 vs prior close 10.1700 = 3.34% (8:30-9:15 last 09:10 ET)"
+  },
+  {
+   "date": "2026-12-16",
+   "logged_et": "2026-12-16 08:32 ET",
+   "sleeve": "fiveday",
+   "ticker": "JBL",
+   "rule": "gap-up >3% (8:30-9:15 recheck)",
+   "detail": "2026-12-16-fiveday-buy-JBL: 8:30-9:15 quote 282.7408 vs prior close 237.5600 = 19.02% (8:30-9:15 last 08:32 ET); early skip was 15.83% at 07:54 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "logged_et": "2026-12-16 08:32 ET",
+   "sleeve": "fiveday",
+   "ticker": "WOR",
+   "rule": "gap-up >3% (8:30-9:15 recheck)",
+   "detail": "2026-12-16-fiveday-buy-WOR: 8:30-9:15 quote 62.7500 vs prior close 54.3000 = 15.56% (8:30-9:15 last 08:31 ET); early skip was 10.65% at 04:11 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "logged_et": "2026-12-16 07:55 ET",
+   "sleeve": "fiveday",
+   "ticker": "LUXE",
+   "rule": "gap-up >3%",
+   "detail": "premarket 11.0200 vs prior close 10.6900 = 3.09% (any premarket last 06:34 ET); reason=Jefferies upgrades LuxExperience to Buy on YNAP integration progress. pc 10.77 vs 50d 10.25 (+5.0%); PM 11.02 +2.32% vs true pc (CNBC 06:13 ET, thin)"
+  },
+  {
+   "date": "2026-12-16",
+   "logged_et": "2026-12-16 07:55 ET",
+   "sleeve": "fiveday",
+   "ticker": "JBL",
+   "rule": "gap-up >3%",
+   "detail": "premarket 270.4350 vs prior close 233.4700 = 15.83% (any premarket last 07:54 ET); reason=Q1 FY27 core EPS 4.96 vs 4.03 Zacks cons, rev 12.5B vs 11.03B; FY27 guide raised to rev 50.4B / core EPS 22.25. pc 237.56 vs 50d 261.95 (-9.3%); PM 269.92 +13.6% (CNBC 07:54 ET) -> gap gate expected to skip"
+  },
+  {
+   "date": "2026-12-16",
+   "logged_et": "2026-12-16 05:59 ET",
+   "sleeve": "fiveday",
+   "ticker": "WOR",
+   "rule": "gap-up >3%",
+   "detail": "premarket 61.1000 vs prior close 55.2200 = 10.65% (any premarket last 04:11 ET); reason=FQ2 FY27 beat on EPS and revenue (+16.4% y/y; 8-K 12-15 ~16:26 ET; GuruFocus). pc 54.30 vs 50d 60.41 (-10.1%); ATR 3.4%; PM 61.10 +12.5% (Yahoo 04:11 ET, ~410 sh thin) -> gap gate likely skips"
+  },
   {
    "date": "2026-12-15",
    "logged_et": "2026-12-15 12:32 ET",
@@ -9575,105 +9903,219 @@
    "ticker": "SNPS",
    "rule": "gap-up >3% (8:30-9:15 recheck)",
    "detail": "2026-12-09-fiveday-buy-SNPS: 8:30-9:15 quote 435.0011 vs prior close 419.8100 = 3.62% (8:30-9:15 last 08:51 ET); early skip was 6.60% at 05:54 ET"
-  },
-  {
-   "date": "2026-12-09",
-   "logged_et": "2026-12-09 05:57 ET",
-   "sleeve": "fiveday",
-   "ticker": "NAVN",
-   "rule": "gap-up >3%",
-   "detail": "premarket 32.1000 vs prior close 28.7500 = 11.65% (any premarket last 04:40 ET); reason=Q3 EPS -0.04 vs -0.06, rev 273.5M vs 254.4M, Q4 rev guide 237-239M vs 223.6M. PM 32.30 +12.35% -> expect gap skip"
-  },
-  {
-   "date": "2026-12-09",
-   "logged_et": "2026-12-09 05:57 ET",
-   "sleeve": "fiveday",
-   "ticker": "AVAV",
-   "rule": "gap-up >3%",
-   "detail": "premarket 121.3300 vs prior close 104.6400 = 15.95% (any premarket last 05:57 ET); reason=FQ2 EPS 0.89 vs 0.42, rev 549.5M vs 510.6M, FY27 EPS guide raised 3.50-3.82 vs 3.25. PM 120.00 +14.68% -> expect gap skip"
-  },
-  {
-   "date": "2026-12-09",
-   "logged_et": "2026-12-09 05:57 ET",
-   "sleeve": "fiveday",
-   "ticker": "SNPS",
-   "rule": "gap-up >3%",
-   "detail": "premarket 447.5100 vs prior close 419.8100 = 6.60% (any premarket last 05:54 ET); reason=FQ4 beat; Q1 EPS guide 5.24-5.30 vs 4.50 (CNBC); backlog ~14B. PM 447.51 +6.60% (05:54) -> expect gap skip"
-  },
-  {
-   "date": "2026-12-08",
-   "logged_et": "2026-12-08 11:34 ET",
-   "sleeve": "daytrade",
-   "ticker": "CHKP",
-   "rule": "dx_rejected",
-   "detail": "size: exposure room: room $174.06 (80% of $9,717.58 less $7,600.00 open) / cash $2111.23 below the $250 minimum ticket"
-  },
-  {
-   "date": "2026-12-08",
-   "logged_et": "2026-12-08 10:29 ET",
-   "sleeve": "daytrade",
-   "ticker": "DHI",
-   "rule": "dx_rejected",
-   "detail": "option: needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
-  },
-  {
-   "date": "2026-12-08",
-   "logged_et": "2026-12-08 10:26 ET",
-   "sleeve": "daytrade",
-   "ticker": "SUNB",
-   "rule": "gap-up >3%",
-   "detail": "2026-12-08-open-daytrade-buy-SUNB-dx: premarket 83.9500 vs prior close 80.6400 = 4.10% (8:30-9:15 last 09:05 ET)"
-  },
-  {
-   "date": "2026-12-08",
-   "logged_et": "2026-12-08 10:26 ET",
-   "sleeve": "fiveday",
-   "ticker": "SUNB",
-   "rule": "gap-up >3%",
-   "detail": "2026-12-08-open-fiveday-buy-SUNB: premarket 83.9500 vs prior close 80.6400 = 4.10% (8:30-9:15 last 09:05 ET)"
-  },
-  {
-   "date": "2026-12-08",
-   "logged_et": "2026-12-08 10:26 ET",
-   "sleeve": "fiveday",
-   "ticker": "CMCSA",
-   "rule": "gap-up >3%",
-   "detail": "2026-12-08-open-fiveday-buy-CMCSA: premarket 26.0000 vs prior close 25.1600 = 3.34% (8:30-9:15 last 09:10 ET)"
-  },
-  {
-   "date": "2026-12-08",
-   "logged_et": "2026-12-08 07:56 ET",
-   "sleeve": "fiveday",
-   "ticker": "KRT",
-   "rule": "gap-up >3%",
-   "detail": "premarket 38.0000 vs prior close 36.3200 = 4.63% (any premarket last 07:15 ET); reason=Double upgrade Underperform->Buy PT 45 from 30 (customer wins, cost outlook); pc 36.32 < 50d 45.24; PM 38.48 +5.95% thin (gap gate decides)"
-  },
-  {
-   "date": "2026-12-08",
-   "logged_et": "2026-12-08 05:59 ET",
-   "sleeve": "signals",
-   "ticker": "CMCSA",
-   "rule": "signals_paused_v0.5.21",
-   "detail": "signals_paused_v0.5.21: new Signals-sleeve entries are paused (rule_gates.SIGNALS_ENTRIES_PAUSED = True; set False to resume); open Signals lots keep being managed; reason=6AM 2026-12-08 found 05:55 ET: Wolfe Research Peer Perform->Outperform (StreetInsider 05:02 ET) + company CFO UBS-conference plan (12-07) to separate NBCU/Sky by mid-2027 with >$1B Q4 transformation charges (Investing.com 05:32 ET). Two evidence types (broker upgrade + company disclosure). pc 25.16 > 50d 23.36; PM 25.46 +1.19% 05:51"
-  },
-  {
-   "date": "2026-12-08",
-   "logged_et": "2026-12-08 05:58 ET",
-   "sleeve": "fiveday",
-   "ticker": "MSA",
-   "rule": "fiveday_rejected",
-   "detail": "already held in the 5-day sleeve (one lot per ticker; repeat signal logged only)"
-  },
-  {
-   "date": "2026-12-07",
-   "logged_et": "2026-12-07 10:32 ET",
-   "sleeve": "daytrade",
-   "ticker": "AVGO",
-   "rule": "dx_rejected",
-   "detail": "option: no liquid P contract fits (checked 264): AVGO261207P00297500: spread 50.0% of mid > 10%, expires in 0 trading day(s) (< 2; no same/next-day expiry), |delta| 0.04 outside (0.3, 0.6); AVGO261207P00300000: spread 10.9% of mid > 10%, expires in 0 trading day(s) (< 2; no same/next-day expiry), |delta| 0.08 outside (0.3, 0.6); AVGO261207P00302500: open interest 402 < 500, expires in 0 trading day(s) (< 2; no same/next-day expiry), |delta| 0.15 outside (0.3, 0.6); AVGO261207P00305000: open interest 381 < 500, expires in 0 trading day(s) (< 2; no same/next-day expiry), |delta| 0.27 outside (0.3, 0.6) | logged as no-money shadow (over_budget); scored on AVGO's move"
   }
  ],
  "signals": [
+  {
+   "date": "2026-12-16",
+   "ticker": "PRAX",
+   "signal_type": "regulatory",
+   "source": "Benzinga premarket 05:00 ET (company statement)",
+   "sources": [
+    {
+     "url": "https://www.benzinga.com/markets/equities/26/12/64194215/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-backs-jensen-huang-amid-china-chip-probe-hei-ndsn-prax-in-focus"
+    }
+   ],
+   "description": "6AM: quiet period; EMERALD readout pushed to Q1 2027; PM 335.00 -13.8% -> DX3 rejected (thesis-breaking delay)",
+   "sentiment": "negative",
+   "prior_close": 388.65,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 1.51,
+   "corr60": 0.44,
+   "beta_asof": "2026-12-14",
+   "found_at": "2026-12-16 06:01 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "STM",
+   "signal_type": "product",
+   "source": "Benzinga premarket 05:00 ET (single org)",
+   "sources": [
+    {
+     "url": "https://www.benzinga.com/markets/equities/26/12/64194215/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-backs-jensen-huang-amid-china-chip-probe-hei-ndsn-prax-in-focus"
+    }
+   ],
+   "description": "6AM: multi-billion AWS AI laser supply deal + warrants to AWS up to 13.6M sh @40.7966; PM 42.02 +5.2%; -11% vs 50d -> DX2 leader for COHR watch",
+   "sentiment": "positive",
+   "prior_close": 39.96,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 2.54,
+   "corr60": 0.76,
+   "beta_asof": "2026-12-14",
+   "found_at": "2026-12-16 06:01 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "ADBE",
+   "signal_type": "upgrade",
+   "source": "KeyBanc via Benzinga (12-16)",
+   "sources": [
+    {
+     "url": "https://www.benzinga.com/analyst-stock-ratings/upgrades"
+    }
+   ],
+   "description": "6AM: KeyBanc UW->Sector Weight; -15.9% vs 50d; PM +0.1% -> 5-day (weakest)",
+   "sentiment": "positive",
+   "prior_close": 198.12,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 0.22,
+   "corr60": 0.12,
+   "beta_asof": "2026-12-14",
+   "found_at": "2026-12-16 05:57 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "PBA",
+   "signal_type": "upgrade",
+   "source": "CIBC via Investing.com (~04:30 ET)",
+   "sources": [
+    {
+     "url": "https://www.investing.com/news/analyst-ratings"
+    }
+   ],
+   "description": "6AM: CIBC N->Outperformer PT C$80; -2.0% vs 50d -> 5-day",
+   "sentiment": "positive",
+   "prior_close": 48.58,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 0.09,
+   "corr60": 0.08,
+   "beta_asof": "2026-12-14",
+   "found_at": "2026-12-16 05:58 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "CLF",
+   "signal_type": "upgrade",
+   "source": "Goldman Sachs via Investing.com (~17:30-18:00 ET 12-15)",
+   "sources": [
+    {
+     "url": "https://www.investing.com/news/analyst-ratings"
+    }
+   ],
+   "description": "6AM: GS N->Buy on steel pricing; -17.6% vs 50d; PM +1.6% -> 5-day",
+   "sentiment": "positive",
+   "prior_close": 10.17,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 1.57,
+   "corr60": 0.45,
+   "beta_asof": "2026-12-14",
+   "found_at": "2026-12-16 05:58 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "WERN",
+   "signal_type": "upgrade",
+   "source": "Baird via Investing.com (~05:35 ET)",
+   "sources": [
+    {
+     "url": "https://www.investing.com/news/analyst-ratings"
+    }
+   ],
+   "description": "6AM: Baird N->Outperform on valuation; -14.2% vs 50d -> 5-day",
+   "sentiment": "positive",
+   "prior_close": 24.29,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 0.63,
+   "corr60": 0.34,
+   "beta_asof": "2026-12-14",
+   "found_at": "2026-12-16 05:58 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "PG",
+   "signal_type": "upgrade",
+   "source": "Piper Sandler via TheFly (12-15 after close); Benzinga relay (1 org)",
+   "sources": [
+    {
+     "url": "https://www.tipranks.com/news/the-fly/piper-upgrades-procter-gamble-on-favorable-2027-setup-thefly-news"
+    }
+   ],
+   "description": "6AM: Piper N->OW PT 194 from 167; +3.8% vs 50d; PM +0.2% -> DX1 (waived two_source) + 5-day",
+   "sentiment": "positive",
+   "prior_close": 171.84,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": -0.03,
+   "corr60": -0.03,
+   "beta_asof": "2026-12-14",
+   "found_at": "2026-12-16 05:57 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "WOR",
+   "signal_type": "earnings",
+   "source": "MarketBeat; GuruFocus; Lician (8-K 12-15)",
+   "sources": [
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/earnings-worthington-enterprises-nyse-wor-announces-quarterly-earnings-results-2026-12-15/"
+    }
+   ],
+   "description": "6AM: FQ2 EPS 0.90 vs 0.71, rev 381M vs 356M; PM 61.10 +12.5% (thin) -> 5-day gap-skipped, recheck pending; -10% vs 50d",
+   "sentiment": "positive",
+   "prior_close": 54.3,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 0.97,
+   "corr60": 0.63,
+   "beta_asof": "2026-12-14",
+   "found_at": "2026-12-16 05:57 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "HEI",
+   "signal_type": "earnings",
+   "source": "HEICO PR/8-K 12-15 16:50 ET; Investing.com; MarketBeat; IBD (2+ orgs)",
+   "sources": [
+    {
+     "url": "https://www.investing.com/news/earnings/heico-earnings-beat-by-012-revenue-topped-estimates-5088617"
+    }
+   ],
+   "description": "6AM: Q4 EPS 1.77 beat by 0.12, sales +21% record; Q4 OCF down (one-time); no numeric FY27 guide; AH -3.5%, PM -4.2/-5.2%. Passes Signals filters (paused) -> 5-day + DX3 bounce watch",
+   "sentiment": "mixed",
+   "prior_close": 357.5,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 0.73,
+   "corr60": 0.51,
+   "beta_asof": "2026-12-14",
+   "found_at": "2026-12-16 05:57 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "NDSN",
+   "signal_type": "earnings",
+   "source": "Nordson PR (Business Wire 12-15 16:30 ET); AP/Zacks 16:52 ET; Investing.com 17:42 ET; Benzinga 05:00 ET (3+ orgs)",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-beats-q4-estimates-stock-224208827.html"
+    }
+   ],
+   "description": "6AM: Q4 adj EPS 3.52 vs 3.46, rev 848M vs 828.6M; FY27 rev guide mid 3.305B vs 3.218B cons; Q1 EPS guide 2.65-2.85 vs 2.61; backlog +36%. pc < 50d (-1.9%); PM +2.48% (Benzinga 05:00) -> DX1 (waived ma50) + 5-day",
+   "sentiment": "positive",
+   "prior_close": 319.09,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 1.11,
+   "corr60": 0.82,
+   "beta_asof": "2026-12-14",
+   "found_at": "2026-12-16 05:57 ET"
+  },
   {
    "date": "2026-12-15",
    "ticker": "CRWV",
@@ -9690,9 +10132,9 @@
    "ret_1d": null,
    "ret_5d": null,
    "ret_20d": null,
-   "beta60": null,
-   "corr60": null,
-   "beta_asof": null,
+   "beta60": 3.85,
+   "corr60": 0.69,
+   "beta_asof": "2026-12-14",
    "found_at": "2026-12-15 12:34 ET"
   },
   {
@@ -9711,9 +10153,9 @@
    "ret_1d": null,
    "ret_5d": null,
    "ret_20d": null,
-   "beta60": null,
-   "corr60": null,
-   "beta_asof": null,
+   "beta60": 1.61,
+   "corr60": 0.5,
+   "beta_asof": "2026-12-14",
    "found_at": "2026-12-15 12:31 ET"
   },
   {
@@ -10513,216 +10955,6 @@
    "corr60": 0.34,
    "beta_asof": "2026-12-10",
    "found_at": "2026-12-11 06:00 ET"
-  },
-  {
-   "date": "2026-12-11",
-   "ticker": "COST",
-   "signal_type": "earnings_beat",
-   "source": "Costco IR FQ1 FY27 release 12-10; Reuters 16:28 ET 12-10; Benzinga 16:35 ET",
-   "sources": [
-    {
-     "url": "https://www.investing.com/news/stock-market-news/costco-beats-quarterly-estimates-on-resilient-demand-5080447"
-    }
-   ],
-   "description": "EPS 5.66 (incl 0.26 tariff refunds) vs ~4.92-4.96; rev 75.77B beat; comps +7.7% ex fuel; pc 1066.32 > 50d (+3.1%); PM -0.04%; Signals candidate (paused); 5-day rejected no cash",
-   "sentiment": "positive",
-   "prior_close": 1066.32,
-   "ret_1d": -0.016,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": -0.12,
-   "corr60": -0.13,
-   "beta_asof": "2026-12-08",
-   "found_at": "2026-12-11 06:00 ET"
-  },
-  {
-   "date": "2026-12-11",
-   "ticker": "NET",
-   "signal_type": "analyst_upgrade",
-   "source": "Jefferies Hold->Buy PT 500 from 315 (Investing.com 01:36 ET)",
-   "sources": [
-    {
-     "url": "https://www.investing.com/news/analyst-ratings/jefferies-upgrades-cloudflare-stock-rating-to-buy-lifts-price-target-to-500-93CH-5081133"
-    }
-   ],
-   "description": "Single source; pc 330.87 > 50d 316.71 (+4.5%); PM +3.51% -> two fails; breach-rumor overhang (denied by CFO 12-10); gap watch; 5-day rejected no cash",
-   "sentiment": "positive",
-   "prior_close": 330.87,
-   "ret_1d": -0.065,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 2.09,
-   "corr60": 0.56,
-   "beta_asof": "2026-12-10",
-   "found_at": "2026-12-11 06:00 ET"
-  },
-  {
-   "date": "2026-12-11",
-   "ticker": "VLRS",
-   "signal_type": "analyst_upgrade",
-   "source": "HSBC (Orcan) Hold->Buy PT MXN20 from 13 (StreetInsider 02:19 ET)",
-   "sources": [
-    {
-     "url": "https://www.streetinsider.com/Analyst+Comments/HSBC+Upgrades+Controladora+Vuela+Cia+de+Aviacion+SAB+de+CV+%28VOLARA%3AMM%29+%28VLRS%29+to+Buy/27464196.html"
-    }
-   ],
-   "description": "Single source; pc 7.73 > 50d 7.16 (+8.0%); no PM print; DX1 queued (two_source waived) order 2026-12-11-open-daytrade-buy-VLRS-dx; 5-day rejected no cash",
-   "sentiment": "positive",
-   "prior_close": 7.73,
-   "ret_1d": 0.11,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 0.92,
-   "corr60": 0.4,
-   "beta_asof": "2026-12-10",
-   "found_at": "2026-12-11 06:00 ET"
-  },
-  {
-   "date": "2026-12-11",
-   "ticker": "BKR",
-   "signal_type": "analyst_upgrade",
-   "source": "UBS (Silverstein) Neutral->Buy PT 64 from 69 (StreetInsider 02:18 ET)",
-   "sources": [
-    {
-     "url": "https://www.streetinsider.com/Analyst+Comments/UBS+Upgrades+Baker+Hughes+%28BKR%29+to+Buy/27464195.html"
-    }
-   ],
-   "description": "Single source; PT cut; pc 46.72 < 50d 51.58 (-9.4%); PM -3.66% with oil -5% -> two fails; 5-day rejected no cash",
-   "sentiment": "positive",
-   "prior_close": 46.72,
-   "ret_1d": -0.007,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 0.9,
-   "corr60": 0.47,
-   "beta_asof": "2026-12-08",
-   "found_at": "2026-12-11 06:00 ET"
-  },
-  {
-   "date": "2026-12-11",
-   "ticker": "AFRM",
-   "signal_type": "analyst_upgrade",
-   "source": "RBC Capital Sector Perform->Outperform PT 96 (TheFly; Investing.com 04:20 ET)",
-   "sources": [
-    {
-     "url": "https://www.tipranks.com/news/the-fly/affirm-upgraded-to-outperform-from-sector-perform-at-rbc-capital-thefly-news"
-    }
-   ],
-   "description": "Single source; pc 61.64 < 50d 68.48 (-10.0%) -> two fails; 5-day rejected no cash",
-   "sentiment": "positive",
-   "prior_close": 61.64,
-   "ret_1d": 0.073,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 1.61,
-   "corr60": 0.62,
-   "beta_asof": "2026-12-10",
-   "found_at": "2026-12-11 06:00 ET"
-  },
-  {
-   "date": "2026-12-11",
-   "ticker": "DUOL",
-   "signal_type": "analyst_upgrade",
-   "source": "JPMorgan Neutral->OW PT 200 from 155 (Investing.com)",
-   "sources": [
-    {
-     "url": "https://ph.investing.com/news/stock-market-news/duolingo-stock-rating-upgraded-by-jpmorgan-on-dau-growth-price-target-raised-to-200-93CH-2748744"
-    }
-   ],
-   "description": "Single source; pc 157.59 > 50d 150.05 (+5.0%); PM +2.23%; DX1 queued (two_source waived) order 2026-12-11-open-daytrade-buy-DUOL-dx; 5-day rejected no cash",
-   "sentiment": "positive",
-   "prior_close": 157.59,
-   "ret_1d": 0.056,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 1.06,
-   "corr60": 0.3,
-   "beta_asof": "2026-12-10",
-   "found_at": "2026-12-11 06:00 ET"
-  },
-  {
-   "date": "2026-12-11",
-   "ticker": "APP",
-   "signal_type": "analyst_upgrade",
-   "source": "JPMorgan (Smilek) Neutral->OW PT 525 (TheFly)",
-   "sources": [
-    {
-     "url": "https://www.tipranks.com/news/the-fly/applovin-upgraded-to-overweight-from-neutral-at-jpmorgan-thefly-news"
-    }
-   ],
-   "description": "Single source; pc 438.37 > 50d (+31.9%); PM +4.01% -> two fails, not DX1; gap watch; 5-day rejected no cash",
-   "sentiment": "positive",
-   "prior_close": 438.37,
-   "ret_1d": 0.023,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 0.45,
-   "corr60": 0.1,
-   "beta_asof": "2026-12-08",
-   "found_at": "2026-12-11 06:00 ET"
-  },
-  {
-   "date": "2026-12-11",
-   "ticker": "ABNB",
-   "signal_type": "analyst_upgrade",
-   "source": "JPMorgan (Anmuth) Neutral->OW PT 225 (Investing.com 04:11 ET); Piper Sandler (Champion) Neutral->OW PT 215 (StreetInsider 03:49 ET)",
-   "sources": [
-    {
-     "url": "https://www.investing.com/news/analyst-ratings/airbnb-stock-rating-upgraded-by-jpmorgan-on-ai-growth-2027-outlook-93CH-5081374"
-    }
-   ],
-   "description": "Two independent broker upgrades; pc 184.07 > 50d 174.70 (+5.4%); PM +2.67% 05:15; Signals candidate (paused); 5-day rejected no cash; DX2 leader for BKNG/EXPE watch",
-   "sentiment": "positive",
-   "prior_close": 184.07,
-   "ret_1d": 0.03,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 0.69,
-   "corr60": 0.33,
-   "beta_asof": "2026-12-08",
-   "found_at": "2026-12-11 06:00 ET"
-  },
-  {
-   "date": "2026-12-11",
-   "ticker": "RBLX",
-   "signal_type": "analyst_upgrade",
-   "source": "JPMorgan (Smilek) Neutral->OW PT 80 (StreetInsider 04:22 ET); Piper Sandler Neutral->OW PT 86 (TheFly)",
-   "sources": [
-    {
-     "url": "https://www.streetinsider.com/Analyst+Comments/JPMorgan+Upgrades+Roblox+Corp.+%28RBLX%29+to+Overweight/27464328.html"
-    }
-   ],
-   "description": "Two independent broker upgrades; pc 69.66 > 50d 51.74 (+34.6%, +22% 5d); PM +2.78% 06:01; Signals candidate (paused, logged only); 5-day rejected no cash; contra: SA author strong-sell valuation 03:53 ET, Bernstein Neutral 12-07",
-   "sentiment": "positive",
-   "prior_close": 69.66,
-   "ret_1d": 0.028,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 1.73,
-   "corr60": 0.5,
-   "beta_asof": "2026-12-10",
-   "found_at": "2026-12-11 06:00 ET"
-  },
-  {
-   "date": "2026-12-10",
-   "ticker": "ARDT",
-   "signal_type": "analyst_upgrade",
-   "source": "Investing.com 02:16 ET; TheFly",
-   "sources": [
-    {
-     "url": "https://www.investing.com/news/analyst-ratings/ardent-health-partners-stock-rating-upgraded-by-bmo-capital-on-improved-outlook-93CH-5078288"
-    }
-   ],
-   "description": "BMO MP->Outperform PT 24 from 16; above 50d 14.11; DX1 rejected 65% DX stock cap; 5-day no cash; no option chain",
-   "sentiment": "positive",
-   "prior_close": 16.71,
-   "ret_1d": 0.019,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": -0.55,
-   "corr60": -0.15,
-   "beta_asof": "2026-12-09",
-   "found_at": "2026-12-10 12:36 ET"
   }
  ],
  "shadow_tests": [
@@ -10743,7 +10975,7 @@
   {
    "setup": "B_rsi2_swing",
    "trades": 37,
-   "open_or_pending": 4,
+   "open_or_pending": 7,
    "win_rate_pct": 64.9,
    "net_per_trade_pct": 0.294,
    "total_net_pct_sum": 10.87,
@@ -10766,7 +10998,7 @@
    "weeks": 5,
    "weeks_positive": 3,
    "pass_bar": "judged after 8 weeks: 30+ trades, net/trade > 0 after costs with t >= 2, beats SPY on the same windows",
-   "status": "6.9 of 8 weeks, 18 trades; not judged yet (not meeting the bar so far)"
+   "status": "7.0 of 8 weeks, 18 trades; not judged yet (not meeting the bar so far)"
   },
   {
    "setup": "squeeze_bb30",
@@ -15427,6 +15659,402 @@
  ],
  "alerts": [
   {
+   "date": "2026-12-16",
+   "text": "MOVER 2026-12-16 IREN -1.35% vs prior close, -6.03% vs open (last 11.6800 at 2026-12-16 10:35 ET; signal_log 2026-12-10 sympathy_readthrough) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 12-16 04:46 ET: CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce? <https://finance.yahoo.com/markets/stocks/articles/coreweave-down-42-2026-dead-094636679.html> || TIKR 12-15 17:50 ET: BTIG\u2019s $65 Target Says IREN\u2019s 83% Selloff Went Too Far <https://finance.yahoo.com/markets/stocks/articles/btig-65-target-says-iren-225026940.html> || TipRanks 12-15 15:50 ET: Strategy\u2019s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders <https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bitcoin-flywheel-could-205000069.html>"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "MOVER 2026-12-16 OXM -4.54% vs prior close, -5.46% vs open (last 22.5100 at 2026-12-16 10:33 ET; signal_log 2026-12-10 earnings_miss) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-10 16:18 ET: Oxford Industries: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/oxford-industries-3-key-takeaways-211845017.html> || 24/7 Wall St. 12-10 12:13 ET: Oxford Industries Stock Sinks 19% After Hours on a Surprise Holiday-Quarter Loss Forecast <https://finance.yahoo.com/markets/stocks/articles/oxford-industries-stock-sinks-19-171307522.html> || Proactive 12-10 11:25 ET: Oxford Industries shares reverse early slide after sharp guidance cut <https://finance.yahoo.com/markets/stocks/articles/oxford-industries-shares-reverse-early-162500242.html>"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "MOVER 2026-12-16 MU +5.62% vs prior close, -0.47% vs open (last 785.0150 at 2026-12-16 10:35 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: International Business Times 12-16 10:14 ET: Apple Announced a Memory Deal With Micron. The Chipmaker's Stock is Soaring. <https://finance.yahoo.com/markets/stocks/articles/apple-announced-memory-deal-micron-151443690.html> || TIKR 12-16 10:07 ET: Opinion: Stephanie Link\u2019s Chip Stocks Have \u201cAlready Seen the Correction.\u201d Micron Holders Can Exhale <https://finance.yahoo.com/markets/stocks/articles/opinion-stephanie-chip-stocks-already-150734490.html>"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "MOVER 2026-12-16 AMD +6.03% vs prior close, -0.87% vs open (last 440.8450 at 2026-12-16 10:35 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 12-16 09:56 ET: AMD Rises 4% as China Says Trump Is \u201cWilling to Export More Chips to China\u201d <https://finance.yahoo.com/markets/stocks/articles/amd-rises-4-china-says-145640618.html> || 24/7 Wall St. 12-16 09:54 ET: Intel Climbs 3% Despite Cantor Fitzgerald Cutting Its Price Target to $60 From $90 as Chip Stocks Rally on Trump\u2019s China Talks <https://finance.yahoo.com/markets/stocks/articles/intel-climbs-3-despite-cantor-145450118.html> || Yahoo Finance 12-16 09:39 ET: Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day <https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html>"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "MOVER 2026-12-16 CRWV +6.11% vs prior close, +0.16% vs open (last 43.7600 at 2026-12-16 10:35 ET; signal_log 2026-12-15 sympathy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 12-16 09:37 ET: Nebius Pushed Its $7-9 Billion ARR Target to \u201cPerhaps in February or March,\u201d per Ankur Crawford. Neocloud Delays Keep Spreading <https://finance.yahoo.com/markets/stocks/articles/nebius-pushed-7-9-billion-143709706.html> || Trefis 12-16 09:14 ET: Nvidia Stock Gave Back Its 31% Huang Jump. It Now Waits 64 Days To Get Paid <https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-gave-back-31-141453200.html> || TIKR 12-16 04:46 ET: CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce? <https://finance.yahoo.com/markets/stocks/articles/coreweave-down-42-2026-dead-094636679.html>"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "MOVER 2026-12-16 RH +6.50% vs prior close, +4.24% vs open (last 60.0450 at 2026-12-16 10:35 ET; signal_log 2026-12-11 guidance_cut) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Insider Monkey 12-14 21:06 ET: RH (RH) Just Lost 10%. What Made Investors Exit? <https://finance.yahoo.com/markets/stocks/articles/rh-rh-just-lost-10-020644778.html> || Motley Fool 12-14 16:34 ET: Why RH Plunged For The Second Day In a Row <https://finance.yahoo.com/markets/stocks/articles/why-rh-plunged-second-day-213403604.html> || Stocktwits 12-14 09:29 ET: RH Stock Draws Fresh Analyst Scrutiny After Q3 Earnings: A Look At Some Key Highlights <https://finance.yahoo.com/markets/stocks/articles/rh-stock-draws-fresh-analyst-142939247.html>"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "MOVER 2026-12-16 HEI -7.23% vs prior close, -1.12% vs open (last 331.6400 at 2026-12-16 10:35 ET; held (fiveday); signal_log 2026-12-16 earnings; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-16 10:08 ET: Is the Aerospace Aftermarket Peaking? HEICO Stock Slips After Record Results <https://finance.yahoo.com/markets/stocks/articles/aerospace-aftermarket-peaking-heico-stock-150812518.html> || Investor's Business Daily 12-16 09:44 ET: Stock Market Today: Dow Falls As Salesforce, UnitedHealth Slide; Anthropic, Nvidia Shares Rally (Live Coverage) <https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-falls.html> || Investor's Business Daily 12-16 08:16 ET: Dow Jones Futures: Techs Signal Strong Open Again. Anthropic, Nvidia, Cloudflare Are Early Movers. <https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html>"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "MOVER 2026-12-16 STX +7.24% vs prior close, -0.18% vs open (last 547.6700 at 2026-12-16 10:35 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "MOVER 2026-12-16 STM +7.73% vs prior close, -0.09% vs open (last 43.0500 at 2026-12-16 10:35 ET; signal_log 2026-12-16 product) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "MOVER 2026-12-16 PRAX -8.12% vs prior close, +9.38% vs open (last 357.1100 at 2026-12-16 10:35 ET; signal_log 2026-12-16 regulatory) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Barrons.com 12-16 09:58 ET: Praxis Stock Falls: A $5B Epilepsy Drug Opportunity Might Have to Wait Another Year <https://finance.yahoo.com/m/126f6e22-4b40-3b0d-b85e-9d1a0985aa59/praxis-stock-falls%3A-a-%245b.html> || MT Newswires 12-16 09:57 ET: UBS Adjusts Price Target on Praxis Precision Medicines to $695 From $706, Maintains Buy Rating <https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-praxis-145752069.html> || Investor's Business Daily 12-16 09:56 ET: The Shocking News That Sent This Top 5% Biotech Stock Into A Dive <https://finance.yahoo.com/m/e52dac56-efbb-3ee1-89d6-1868ad390729/the-shocking-news-that-sent.html>"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "MOVER 2026-12-16 SNDK +8.56% vs prior close, +2.73% vs open (last 89.2900 at 2026-12-16 10:35 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "MOVER 2026-12-16 WOR +18.86% vs prior close, +3.30% vs open (last 64.5430 at 2026-12-16 10:35 ET; signal_log 2026-12-16 earnings) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- movers run 2026-12-16 10:35 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "INVALIDATION BREACHED DX dx-ACM-2026-12-16 ACM: low 80.5200 <= 81.2100 (5-min bars) | prior close 12-15 (tighter of pc 81.21 and 50d 71.12) | AWARENESS ONLY: no order, stop unchanged"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "INVALIDATION BREACHED DX dx-PG-2026-12-16 PG: low 169.6900 <= 171.8400 (5-min bars) | losing prior close 171.84 (12-15) = upgrade pop failed (alert only) | AWARENESS ONLY: no order, stop unchanged"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve daytrade | BUY 3.828168 SPY @ $690.8853 (quote $690.5400 at 2026-12-16 10:34 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $2,644.82, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER OPTION SELL 2026-12-16 | sleeve daytrade | 3 x CRWV261218C00042000 @ $3.6500 (bid at 2026-12-16 10:34:43-05:00, Yahoo Finance option_chain via yfinance (delayed snapshot; no greeks) (fetch time; Cboe unavailable)) | premium $1,095.00, fee $1.95 | PREMIUM TARGET (+75%)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve daytrade | SELL 1.203058 NDSN @ $323.7137 (quote $323.8756 at 2026-12-16 09:50 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $389.45, fee $0.00 (0.00%) | beta 1.1 | DX STOP (5-min bar stop: 5-min bar 09:50 ET low 323.7000 crossed stop 323.8756) [one_filter; waived ma50]"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve daytrade | SELL 9.218356 AMRZ @ $41.9519 (quote $41.9729 at 2026-12-16 09:40 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $386.73, fee $0.00 (0.00%) | beta 0.8 | DX STOP (5-min bar stop: 5-min bar 09:40 ET low 41.9450 crossed stop 41.9729) [one_filter; waived two_source]"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve daytrade | SELL 59.760852 TRTX @ $6.4806 (quote $6.4838 at 2026-12-16 10:30 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $387.28, fee $0.00 (0.00%) | beta 0.3 | DX STOP (5-min bar stop: 5-min bar 10:30 ET low 6.4750 crossed stop 6.4838) [one_filter; waived two_source]"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve daytrade | SELL 1.421663 VMC @ $273.1425 (quote $273.2791 at 2026-12-16 09:30 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $388.32, fee $0.00 (0.00%) | beta 0.7 | DX STOP (5-min bar stop: 5-min bar 09:30 ET low 272.8400 crossed stop 273.2791) [one_filter; waived two_source]"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve signals | BUY 1.305996 SPY @ $690.8853 (quote $690.5400 at 2026-12-16 10:34 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $902.29, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve signals | SELL 1.097160 HUM @ $403.5441 (quote $403.7460 at 2026-12-16 09:30 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $442.75, fee $0.00 (0.00%) | beta 0.1 | STOP (-8%) (5-min bar stop: 5-min bar 09:30 ET low 400.0001 crossed stop 403.7460)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve signals | SELL 0.345305 LLY @ $1,330.8258 (quote $1,331.4915 at 2026-12-16 09:30 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $459.54, fee $0.00 (0.00%) | beta 0.4 | STOP (-8%) (5-min bar stop: 5-min bar 09:30 ET low 1320.2037 crossed stop 1331.4915)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- intraday run 2026-12-16 10:34 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve daytrade | BUY 4.906125 ACM @ $81.5307 (quote $81.4900 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.5 | DX v0.5.11 one_filter (waived: two_source) | DX v0.5.11 one_filter (waived: two_source) | Barclays EW->OW PT 90->100 (single org). pc 81.21 > 50d 71.12 (+14.2%); PM 82.00 +0.97% (CNBC 02:01 ET, thin) | sources: Barclays: https://www.marketbeat.com/instant-alerts/analyst-aecom-nyse-acm-stock-rating-upgraded-by-barclays-2026-12-16/"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve daytrade | SELL 0.578407 SPY @ $691.5541 (quote $691.9000 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund ACM from idle SPY"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "NOT FILLED 2026-12-16-open-fiveday-buy-GM: no sleeve cash"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "SKIPPED 2026-12-16-open-fiveday-buy-ICHR: gap-up >3%, premarket 27.1317 vs prior close 24.9000 = 8.96% (8:30-9:15 last 09:10 ET)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "SKIPPED 2026-12-16-open-fiveday-buy-LGN: gap-up >3%, premarket 36.0000 vs prior close 34.7000 = 3.75% (any premarket last 08:05 ET)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "NOT FILLED 2026-12-16-open-fiveday-buy-ACM: no sleeve cash"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "NOT FILLED 2026-12-16-open-fiveday-buy-CLH: no sleeve cash"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | BUY 0.410282 RSG @ $238.3491 (quote $238.2300 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $97.79, fee $0.00 (0.00%) | beta -0.1 | 5-DAY v0.5.17 analyst_upgrade | Barclays upgrades RSG to Overweight on 2027 EPS/EBITDA growth acceleration + defensive appeal. pc 240.72 vs 50d 241.35 (-0.3%); PM 240.02 -0.29% (CNBC 07:39 ET) | sources: Barclays Equal Weight->Overweight PT 254->274 (Investing.com 12-16; Quantisnow 07:22 ET): https://in.investing.com/news/stock-market-news/republic-services-stock-rating-upgraded-by-barclays-on-2027-growth-outlook-93CH-5760228 | found 2026-12-16 07:52"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | SELL 0.141406 SPY @ $691.5541 (quote $691.9000 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $97.79, fee $0.00 (0.00%) | beta 1.0 | fund RSG from idle SPY"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "SKIPPED 2026-12-16-open-fiveday-buy-CAT: gap-up >3%, premarket 549.6489 vs prior close 528.5000 = 4.00% (8:30-9:15 last 09:10 ET)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve daytrade | BUY 1.203058 NDSN @ $332.4862 (quote $332.3200 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.1 | DX v0.5.11 one_filter (waived: ma50) | Q4 FY26 EPS/revenue beat + FY27 guide above consensus; backlog +36% y/y. pc 319.09 < 50d 325.29 (-1.9%) = waived; no PM print 06:0x (AH 'rises' per Investing.com); ATR 2.6% | sources: Nordson (company PR, Business Wire 12-15 16:30 ET): https://markets.ft.com/data/announce/detail?dockey=600-202612151630BIZWIRE_USPRX____20261215_BW564398-1 | Investing.com (adj EPS 3.52 vs 3.46 cons, rev 848M vs 828.6M; FY27 rev guide above cons; 12-15 17:42 ET): https://finance.yahoo.com/markets/stocks/articles/nordson-beats-q4-estimates-stock-224208827.html | AP/Zacks (beat; 12-15 16:52 ET): https://wtop.com/national/2026/12/nordson-fiscal-q4-earnings-snapshot/"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve daytrade | SELL 0.578407 SPY @ $691.5541 (quote $691.9000 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund NDSN from idle SPY"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve daytrade | BUY 2.348243 PG @ $170.3401 (quote $170.2550 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta -0.0 | DX v0.5.11 one_filter (waived: two_source) | Piper upgrade (single org; Benzinga/AskTraders relay same note). pc 171.84 > 50d 165.55 (+3.8%); PM 172.21 +0.2% (Yahoo 05:10 ET, thin); ATR 1.4%; defensive staples leader (XLP RS3m +16%) | sources: Piper Sandler (Neutral->Overweight PT 194 from 167; TheFly 12-15 after close): https://www.tipranks.com/news/the-fly/piper-upgrades-procter-gamble-on-favorable-2027-setup-thefly-news"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve daytrade | SELL 0.578408 SPY @ $691.5541 (quote $691.9000 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund PG from idle SPY"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | BUY 2.475599 ADBE @ $196.0980 (quote $196.0000 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $485.46, fee $0.00 (0.00%) | beta 0.2 | 5-DAY v0.5.17 analyst_upgrade | KeyBanc lifts Adobe to Sector Weight from Underweight. pc 198.12 vs 50d 235.55 (-15.9%); ATR 4.4%; PM 198.26 +0.1% (Yahoo 05:31 ET) | sources: KeyBanc Underweight->Sector Weight (Benzinga 12-16): https://www.benzinga.com/analyst-stock-ratings/upgrades | found 2026-12-16 06:00 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | SELL 0.701984 SPY @ $691.5541 (quote $691.9000 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $485.46, fee $0.00 (0.00%) | beta 1.0 | fund ADBE from idle SPY"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | BUY 2.849945 PG @ $170.3401 (quote $170.2550 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $485.46, fee $0.00 (0.00%) | beta -0.0 | 5-DAY v0.5.17 analyst_upgrade | Piper upgrades P&G on favorable 2027 setup / productivity pipeline (Benzinga dated 12-16). pc 171.84 vs 50d 165.55 (+3.8%); ATR 1.4%; PM 172.21 +0.2% (Yahoo 05:10 ET) | sources: Piper Sandler Neutral->Overweight PT 194 from 167 (TheFly 12-15 after close): https://www.tipranks.com/news/the-fly/piper-upgrades-procter-gamble-on-favorable-2027-setup-thefly-news | found 2026-12-16 06:00 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | SELL 0.701984 SPY @ $691.5541 (quote $691.9000 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $485.46, fee $0.00 (0.00%) | beta 1.0 | fund PG from idle SPY"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | BUY 9.936870 PBA @ $48.8544 (quote $48.8300 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $485.46, fee $0.00 (0.00%) | beta 0.2 | 5-DAY v0.5.17 analyst_upgrade | CIBC upgrades Pembina Pipeline to Outperformer on growth outlook. pc 48.58 vs 50d 49.56 (-2.0%); ATR 1.8%; no PM print | sources: CIBC Neutral->Outperformer, PT C$80 (Investing.com ~04:30 ET): https://www.investing.com/news/analyst-ratings | found 2026-12-16 05:58 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | SELL 0.701984 SPY @ $691.5541 (quote $691.9000 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $485.46, fee $0.00 (0.00%) | beta 1.0 | fund PBA from idle SPY"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "SKIPPED 2026-12-16-open-fiveday-buy-CLF: gap-up >3%, premarket 10.5094 vs prior close 10.1700 = 3.34% (8:30-9:15 last 09:10 ET)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | BUY 19.565218 WERN @ $24.8124 (quote $24.8000 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $485.46, fee $0.00 (0.00%) | beta 0.7 | 5-DAY v0.5.17 analyst_upgrade | Baird upgrades Werner Enterprises to Outperform on valuation. pc 24.29 vs 50d 28.31 (-14.2%); ATR 3.9%; no PM print 06:0x | sources: Baird Neutral->Outperform (Investing.com ~05:35 ET): https://www.investing.com/news/analyst-ratings | found 2026-12-16 05:58 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | SELL 0.701984 SPY @ $691.5541 (quote $691.9000 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $485.46, fee $0.00 (0.00%) | beta 1.0 | fund WERN from idle SPY"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | BUY 1.446726 HEI @ $335.5577 (quote $335.3900 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $485.46, fee $0.00 (0.00%) | beta 0.7 | 5-DAY v0.5.17 earnings_beat | Q4 FY26 record: sales +21% to 1.459B, EPS 1.77 beat cons by 0.12 (company PR/8-K 12-15 16:50 ET; MarketBeat). Stock fell ~3.5% AH (MLQ 17:23 ET), Yahoo PM 338.77 -5.2% (04:00 ET, thin) - reaction negative, news not. pc 357.50 vs 50d 329.66 (+8.4%); ATR 2.6% | sources: Investing.com (Q4 EPS 1.77 beat by 0.12, revenue topped; 12-15 evening): https://www.investing.com/news/earnings/heico-earnings-beat-by-012-revenue-topped-estimates-5088617 | found 2026-12-16 06:02 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | SELL 0.701984 SPY @ $691.5541 (quote $691.9000 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $485.46, fee $0.00 (0.00%) | beta 1.0 | fund HEI from idle SPY"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | BUY 1.460091 NDSN @ $332.4862 (quote $332.3200 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $485.46, fee $0.00 (0.00%) | beta 1.1 | 5-DAY v0.5.17 earnings_beat | Q4 FY26 beat on EPS and revenue + FY27 guide above consensus (Business Wire PR 12-15 16:30 ET; AP/Zacks 16:52 ET). pc 319.09 vs 50d 325.29 (-1.9%); ATR 2.6%; no PM print at 06:0x | sources: Investing.com (Q4 adj EPS 3.52 vs 3.46, rev 848M vs 828.6M, FY27 rev guide mid 3.305B vs 3.218B cons; 12-15 17:42 ET): https://finance.yahoo.com/markets/stocks/articles/nordson-beats-q4-estimates-stock-224208827.html | found 2026-12-16 06:02 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER TRADE 2026-12-16 | sleeve fiveday | SELL 0.701985 SPY @ $691.5541 (quote $691.9000 at 2026-12-16 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $485.46, fee $0.00 (0.00%) | beta 1.0 | fund NDSN from idle SPY"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- am run 2026-12-16 10:34 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "GAP RECHECK 2026-12-16 LUXE (fiveday): no 8:30-9:15 ET quote yet (any premarket last 06:34 ET); still skipped (re-run inside the window)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- recheck-gaps run 2026-12-16 08:44 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "GAP RECHECK 2026-12-16 LUXE (fiveday): no 8:30-9:15 ET quote yet (any premarket last 06:34 ET); still skipped (re-run inside the window)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "GAP RECHECK 2026-12-16 JBL (fiveday): STILL SKIPPED, 8:30-9:15 quote 282.7408 vs prior close 237.5600 = 19.02% (8:30-9:15 last 08:32 ET); early skip was 15.83% at 07:54 ET (no chasing after the open)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "GAP RECHECK 2026-12-16 WOR (fiveday): STILL SKIPPED, 8:30-9:15 quote 62.7500 vs prior close 54.3000 = 15.56% (8:30-9:15 last 08:31 ET); early skip was 10.65% at 04:11 ET (no chasing after the open)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- recheck-gaps run 2026-12-16 08:32 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve daytrade | BUY ACM $400.00 | reason: DX v0.5.11 one_filter (waived: two_source) | DX v0.5.11 one_filter (waived: two_source) | Barclays EW->OW PT 90->100 (single org). pc 81.21 > 50d 71.12 (+14.2%); PM 82.00 +0.97% (CNBC 02:01 ET, thin) | sources: Barclays: https://www.marketbeat.com/instant-alerts/analyst-aecom-nyse-acm-stock-rating-upgraded-by-barclays-2026-12-16/"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- dx stock run 2026-12-16 07:56 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY GM $485.46 | reason: 5-DAY v0.5.17 analyst_upgrade | HSBC upgrades GM to Buy, PT 105. Seen at 6 AM in Benzinga table without firm (not counted); firm now confirmed (TradingView/TheFly, InvestingChannel). pc 80.89 vs 50d 83.49 (-3.1%); PM 81.70 +1.00% (CNBC 07:02 ET) | sources: HSBC Hold->Buy PT 75->105 (TradingView/TheFly 12-16): https://www.tradingview.com/news/tradingview:1b558f2e94f93:0-hsbc-upgrades-general-motors-to-buy-from-hold-raises-price-target-to-105-from-75/ | found 2026-12-16 07:53"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 07:55 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "5-DAY SKIPPED LUXE @ open: gap-up >3%, premarket 11.0200 vs prior close 10.6900 = 3.09% (any premarket last 06:34 ET); GAP RECHECK PENDING 2026-12-16-fiveday-buy-LUXE"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 07:55 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY ICHR $485.46 | reason: 5-DAY v0.5.17 analyst_upgrade | Oppenheimer upgrades Ichor to Outperform. pc 24.90 vs 50d 36.58 (-31.9%); PM 26.30 +5.62% vs true pc (CNBC 07:00 ET) - engine pc is stale 12-14 close; 8:30-9:15 recheck vs true pc required | sources: Oppenheimer Perform->Outperform PT 50 (StreetInsider 12-16 06:14 ET): https://www.streetinsider.com/Upgrades/Oppenheimer+Upgrades+Ichor+Holdings+%28ICHR%29+to+Outperform/27481488.html | found 2026-12-16 07:53"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 07:55 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY LGN $485.46 | reason: 5-DAY v0.5.17 analyst_upgrade | Barclays (Adam Seiden) upgrades Legence to Overweight/Buy, PT 50. pc 34.70 vs 50d 38.14 (-9.0%); PM 35.75 +3.03% (CNBC 07:35 ET, 859 sh thin) | sources: Barclays upgrade to Overweight PT 50 (TipRanks 12-16 via Flipboard; StockNews.AI list): https://flipboard.com/article/positive-report-for-legence-corp-class-a-lgn-from-barclays/f-7641ae8800%2Ftipranks.com | found 2026-12-16 07:53"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 07:55 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY ACM $485.46 | reason: 5-DAY v0.5.17 analyst_upgrade | Barclays upgrades AECOM to Overweight, PT 90->100. pc 81.21 vs 50d 71.12 (+14.2%); PM 82.00 +0.97% (CNBC 02:01 ET, thin) | sources: Barclays upgrade to Overweight PT 100 (MarketBeat citing StreetInsider 12-16): https://www.marketbeat.com/instant-alerts/analyst-aecom-nyse-acm-stock-rating-upgraded-by-barclays-2026-12-16/ | found 2026-12-16 07:53"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 07:55 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY CLH $485.46 | reason: 5-DAY v0.5.17 analyst_upgrade | Barclays upgrades CLH to Overweight on valuation vs solid-waste peers; PT trimmed. pc 282.00 vs 50d 299.62 (-5.9%); PM 285.55 +1.26% (CNBC 03:15 ET, thin) | sources: Barclays Equal Weight->Overweight PT 338->323 (Investing.com 12-16): https://in.investing.com/news/stock-market-news/barclays-upgrades-clean-harbors-stock-rating-to-overweight-on-valuation-93CH-5760227 | found 2026-12-16 07:52"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 07:55 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY RSG $485.46 | reason: 5-DAY v0.5.17 analyst_upgrade | Barclays upgrades RSG to Overweight on 2027 EPS/EBITDA growth acceleration + defensive appeal. pc 240.72 vs 50d 241.35 (-0.3%); PM 240.02 -0.29% (CNBC 07:39 ET) | sources: Barclays Equal Weight->Overweight PT 254->274 (Investing.com 12-16; Quantisnow 07:22 ET): https://in.investing.com/news/stock-market-news/republic-services-stock-rating-upgraded-by-barclays-on-2027-growth-outlook-93CH-5760228 | found 2026-12-16 07:52"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 07:55 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY CAT $485.46 | reason: 5-DAY v0.5.17 analyst_upgrade | Barclays upgrades CAT to Overweight (machines/mining replacement cycle; valuation vs DE); PT cut to 625 still ~18% above pc. Investing.com stamp 05:25 AM (zone unclear) - not in 6 AM scan. pc 528.50 vs 50d 633.18 (-16.5%); PM 544.43 +3.01% (CNBC 07:49 ET) - borderline gap | sources: Barclays Equal Weight->Overweight, PT cut 900->625 (CNBC 12-16 07:39 ET): https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html | found 2026-12-16 07:52"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 07:55 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "5-DAY SKIPPED JBL @ open: gap-up >3%, premarket 270.4350 vs prior close 233.4700 = 15.83% (any premarket last 07:54 ET); GAP RECHECK PENDING 2026-12-16-fiveday-buy-JBL"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 07:55 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve daytrade | BUY NDSN $400.00 | reason: DX v0.5.11 one_filter (waived: ma50) | Q4 FY26 EPS/revenue beat + FY27 guide above consensus; backlog +36% y/y. pc 319.09 < 50d 325.29 (-1.9%) = waived; no PM print 06:0x (AH 'rises' per Investing.com); ATR 2.6% | sources: Nordson (company PR, Business Wire 12-15 16:30 ET): https://markets.ft.com/data/announce/detail?dockey=600-202612151630BIZWIRE_USPRX____20261215_BW564398-1 | Investing.com (adj EPS 3.52 vs 3.46 cons, rev 848M vs 828.6M; FY27 rev guide above cons; 12-15 17:42 ET): https://finance.yahoo.com/markets/stocks/articles/nordson-beats-q4-estimates-stock-224208827.html | AP/Zacks (beat; 12-15 16:52 ET): https://wtop.com/national/2026/12/nordson-fiscal-q4-earnings-snapshot/"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- dx stock run 2026-12-16 06:00 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve daytrade | BUY PG $400.00 | reason: DX v0.5.11 one_filter (waived: two_source) | Piper upgrade (single org; Benzinga/AskTraders relay same note). pc 171.84 > 50d 165.55 (+3.8%); PM 172.21 +0.2% (Yahoo 05:10 ET, thin); ATR 1.4%; defensive staples leader (XLP RS3m +16%) | sources: Piper Sandler (Neutral->Overweight PT 194 from 167; TheFly 12-15 after close): https://www.tipranks.com/news/the-fly/piper-upgrades-procter-gamble-on-favorable-2027-setup-thefly-news"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- dx stock run 2026-12-16 06:00 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY ADBE $485.46 | reason: 5-DAY v0.5.17 analyst_upgrade | KeyBanc lifts Adobe to Sector Weight from Underweight. pc 198.12 vs 50d 235.55 (-15.9%); ATR 4.4%; PM 198.26 +0.1% (Yahoo 05:31 ET) | sources: KeyBanc Underweight->Sector Weight (Benzinga 12-16): https://www.benzinga.com/analyst-stock-ratings/upgrades | found 2026-12-16 06:00 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 06:00 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY PG $485.46 | reason: 5-DAY v0.5.17 analyst_upgrade | Piper upgrades P&G on favorable 2027 setup / productivity pipeline (Benzinga dated 12-16). pc 171.84 vs 50d 165.55 (+3.8%); ATR 1.4%; PM 172.21 +0.2% (Yahoo 05:10 ET) | sources: Piper Sandler Neutral->Overweight PT 194 from 167 (TheFly 12-15 after close): https://www.tipranks.com/news/the-fly/piper-upgrades-procter-gamble-on-favorable-2027-setup-thefly-news | found 2026-12-16 06:00 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 06:00 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY PBA $485.46 | reason: 5-DAY v0.5.17 analyst_upgrade | CIBC upgrades Pembina Pipeline to Outperformer on growth outlook. pc 48.58 vs 50d 49.56 (-2.0%); ATR 1.8%; no PM print | sources: CIBC Neutral->Outperformer, PT C$80 (Investing.com ~04:30 ET): https://www.investing.com/news/analyst-ratings | found 2026-12-16 05:58 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 06:00 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY CLF $485.46 | reason: 5-DAY v0.5.17 analyst_upgrade | Goldman upgrades Cleveland-Cliffs to Buy on improving steel pricing outlook. pc 10.17 vs 50d 12.35 (-17.6%); ATR 6.6%; PM 10.33 +1.5% (Yahoo 05:56 ET) | sources: Goldman Sachs Neutral->Buy (Investing.com ~17:30 ET 12-15, after close): https://www.investing.com/news/analyst-ratings | found 2026-12-16 05:58 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 06:00 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY WERN $485.46 | reason: 5-DAY v0.5.17 analyst_upgrade | Baird upgrades Werner Enterprises to Outperform on valuation. pc 24.29 vs 50d 28.31 (-14.2%); ATR 3.9%; no PM print 06:0x | sources: Baird Neutral->Outperform (Investing.com ~05:35 ET): https://www.investing.com/news/analyst-ratings | found 2026-12-16 05:58 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 06:00 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "5-DAY SKIPPED WOR @ open: gap-up >3%, premarket 61.1000 vs prior close 55.2200 = 10.65% (any premarket last 04:11 ET); GAP RECHECK PENDING 2026-12-16-fiveday-buy-WOR"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 05:59 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY HEI $485.46 | reason: 5-DAY v0.5.17 earnings_beat | Q4 FY26 record: sales +21% to 1.459B, EPS 1.77 beat cons by 0.12 (company PR/8-K 12-15 16:50 ET; MarketBeat). Stock fell ~3.5% AH (MLQ 17:23 ET), Yahoo PM 338.77 -5.2% (04:00 ET, thin) - reaction negative, news not. pc 357.50 vs 50d 329.66 (+8.4%); ATR 2.6% | sources: Investing.com (Q4 EPS 1.77 beat by 0.12, revenue topped; 12-15 evening): https://www.investing.com/news/earnings/heico-earnings-beat-by-012-revenue-topped-estimates-5088617 | found 2026-12-16 06:02 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 05:59 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "PAPER ORDER 2026-12-16 (fills at today's open) | sleeve fiveday | BUY NDSN $485.46 | reason: 5-DAY v0.5.17 earnings_beat | Q4 FY26 beat on EPS and revenue + FY27 guide above consensus (Business Wire PR 12-15 16:30 ET; AP/Zacks 16:52 ET). pc 319.09 vs 50d 325.29 (-1.9%); ATR 2.6%; no PM print at 06:0x | sources: Investing.com (Q4 adj EPS 3.52 vs 3.46, rev 848M vs 828.6M, FY27 rev guide mid 3.305B vs 3.218B cons; 12-15 17:42 ET): https://finance.yahoo.com/markets/stocks/articles/nordson-beats-q4-estimates-stock-224208827.html | found 2026-12-16 06:02 ET"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "--- fiveday enter run 2026-12-16 05:59 ET"
+  },
+  {
    "date": "2026-12-15",
    "text": "EQUITY 2026-12-15 close: total $28,905.17 vs SPY-equivalent $28,333.47 | core $360.79 (-9.80% vs SPY -9.80%), momentum $113.71 (-24.20% vs SPY -9.80%), dividend $135.30 (-9.80% vs SPY -9.80%), earnings $130.01 (-13.33% vs SPY -9.80%), signals $9,125.77 (-10.17% vs SPY -9.85%), daytrade $9,330.41 (-6.70% vs SPY -9.42%), fiveday $9,709.17 (-2.91% vs SPY -5.50%) | contribution-aware: account TWR -9.83% vs SPY -9.86% (+0.03 pts), net contributions $29,852.34"
   },
@@ -15629,402 +16257,6 @@
   {
    "date": "2026-12-15",
    "text": "PAPER OPTION BUY 2026-12-15 | sleeve daytrade | 3 x CRWV261218C00042000 @ $1.8900 (ask at 2026-12-15 12:34:23-05:00, Yahoo Finance option_chain via yfinance (delayed snapshot; no greeks) (fetch time; Cboe unavailable)) | premium $567.00, fee $1.95 | DX v0.5.11 sympathy up (bought call) on ORCL earnings -> CRWV (peer) | DX2 sympathy (6 AM watch name; 11:27 rejected on ratio 0.61, now passes): ORCL +11.05% on FQ2 beat + cloud-infra growth (Yahoo 11:08 ET; Reuters 12:18 ET); AI-cloud peer CRWV +5.21% = ratio 0.47 <0.50, 41.61 > pc 39.55 and VWAP 41.25; CFO 'demand outstrips supply' (TIKR 09:07); neocloud default opinion piece noted, not company news"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | SELL 0.821632 SPY @ $692.4636 (quote $692.8100 at 2026-12-15 12:34 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $568.95, fee $0.00 (0.00%) | beta 1.0 | fund CRWV261218C00042000 from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx option run 2026-12-15 12:34 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | BUY 3.593547 AKAM @ $111.3106 (quote $111.2550 at 2026-12-15 12:32 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.6 | DX v0.5.11 sympathy (waived: sympathy_readthrough) | DX2 sympathy: NET +9.7% on 7-yr >$8.6B AI compute deal + raised Q4 guide (Reuters 12-14 17:31 ET; RBC 'inflection point' 11:25 ET); edge/CDN peer AKAM (Akamai Inference Cloud, eyes up to $1.3B 2027 cloud rev) +2.25% = ratio 0.23 <0.50, above prior close 108.72 and VWAP 108.63; no AKAM negative news | sources: Yahoo Finance (NET $8.6B AI compute deal coverage; AKAM 5m bars)"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | SELL 0.577640 SPY @ $692.4736 (quote $692.8200 at 2026-12-15 12:32 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund AKAM from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 12:32 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "DX REJECTED AKAM (sympathy): quote 2026-12-15 12:31:00-05:00 is before found_at 2026-12-15 12:34:00-05:00 (no backdating); retry later"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 12:32 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "MOVER 2026-12-15 ILMN +5.12% vs prior close, +4.15% vs open (last 211.1170 at 2026-12-15 12:30 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GlobeNewswire 12-15 12:00 ET: Spatial Genomics & Transcriptomics Market Forecast to Grow from $0.67 Billion (2026) to $1.23 Billion by 2031, Profiling 10x Genomics, Illumina, Bruker & 23 Other Key Players <https://finance.yahoo.com/healthcare/articles/spatial-genomics-transcriptomics-market-forecast-170000409.html> || Simply Wall St. 12-15 09:10 ET: How FDA Cancer Test Approval Will Impact Illumina (ILMN) Investors <https://finance.yahoo.com/healthcare/articles/fda-cancer-test-approval-impact-141043175.html> || GlobeNewswire 12-15 09:04 ET: Biochips Market Forecast to Grow from $20.85 Billion (2026) to $37.93 Billion by 2032, Profiling Illumina, Thermo Fisher Scientific, Agilent & 27 Other Key Players <https://finance.yahoo.com/healthcare/articles/biochips-market-forecast-grow-20-140400521.html>"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "MOVER 2026-12-15 NET +9.67% vs prior close, +3.44% vs open (last 341.6700 at 2026-12-15 12:31 ET; signal_log 2026-12-11 analyst_upgrade; signal_log 2026-12-15 guidance) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-15 12:18 ET: Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge <https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-15-171817553.html> || MT Newswires 12-15 11:25 ET: Cloudflare's $8.6 Billion AI Lab Deal Marks Inflection Point, RBC Says <https://finance.yahoo.com/technology/ai/articles/cloudflare-apos-8-6-billion-162504116.html>"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "MOVER 2026-12-15 ORCL +11.13% vs prior close, +6.35% vs open (last 109.5700 at 2026-12-15 12:31 ET; signal_log 2026-12-15 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Reuters 12-15 12:18 ET: Stocks mixed, but Oracle climbs after forecast; US 10-yr yield dips <https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html> || decrypt 12-15 12:15 ET: Bitcoin Is Now Down 64% From Its Peak: What Happens Next? <https://finance.yahoo.com/markets/crypto/articles/bitcoin-now-down-64-peak-171536144.html> || Benzinga Prediction Markets 12-15 12:05 ET: Oracle Resold Microsoft\u2019s GPU Cluster at a 12% Premium. It Took Just 6.5 Hours to Find a Buyer. <https://finance.yahoo.com/technology/ai/articles/oracle-resold-microsoft-gpu-cluster-170555584.html>"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "MOVER 2026-12-15 KMTS -19.19% vs prior close, -5.63% vs open (last 23.1200 at 2026-12-15 12:31 ET; held (daytrade); signal_log 2026-12-15 earnings; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-15 10:15 ET: Kestra Medical (KMTS) Q2 2027 Earnings Call Transcript <https://finance.yahoo.com/healthcare/articles/kestra-medical-kmts-q2-2027-151552314.html> || GuruFocus.com 12-14 19:20 ET: Kestra Medical Technologies Ltd (KMTS) (Q2 2027) Earnings Call Highlights: 20% Revenue Growth, ... <https://finance.yahoo.com/healthcare/articles/kestra-medical-technologies-ltd-kmts-002021703.html> || MarketBeat 12-14 19:13 ET: Kestra Medical Technologies Q2 Earnings Call Highlights <https://finance.yahoo.com/healthcare/articles/kestra-medical-technologies-q2-earnings-001309598.html>"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- movers run 2026-12-15 12:31 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "INVALIDATION BREACHED DX dx-VRSK-2026-12-10 VRSK: low 208.1400 <= 208.5500 (5-min bars) | losing prior close 208.55 (12-09) = upgrade/beat pop failed (alert only) | AWARENESS ONLY: no order, stop unchanged"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | BUY 0.556571 SPY @ $693.5466 (quote $693.2000 at 2026-12-15 12:30 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $386.01, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | SELL 14.874069 CMCSA @ $25.9517 (quote $25.9647 at 2026-12-15 11:45 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $386.01, fee $0.00 (0.00%) | beta 0.0 | DX STOP (5-min bar stop: 5-min bar 11:45 ET low 25.9100 crossed stop 25.9647) [one_filter; waived two_source]"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- intraday run 2026-12-15 12:30 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "MOVER 2026-12-15 ILMN +7.55% vs prior close, +6.57% vs open (last 216.0100 at 2026-12-15 11:27 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Simply Wall St. 12-15 09:10 ET: How FDA Cancer Test Approval Will Impact Illumina (ILMN) Investors <https://finance.yahoo.com/healthcare/articles/fda-cancer-test-approval-impact-141043175.html> || GlobeNewswire 12-15 09:04 ET: Biochips Market Forecast to Grow from $20.85 Billion (2026) to $37.93 Billion by 2032, Profiling Illumina, Thermo Fisher Scientific, Agilent & 27 Other Key Players <https://finance.yahoo.com/healthcare/articles/biochips-market-forecast-grow-20-140400521.html> || MT Newswires 12-15 08:13 ET: BofA Adjusts Price Target on Illumina to $190 From $200, Keeps Underperform Rating <https://finance.yahoo.com/markets/stocks/articles/bofa-adjusts-price-target-illumina-131335434.html>"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "MOVER 2026-12-15 NET +9.20% vs prior close, +3.00% vs open (last 340.1950 at 2026-12-15 11:27 ET; signal_log 2026-12-11 analyst_upgrade; signal_log 2026-12-15 guidance) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-15 10:44 ET: Cloudflare's Compute Infrastructure Deal With AI Firm Adds Strong Revenue Visibility, Oppenheimer Says <https://finance.yahoo.com/technology/ai/articles/cloudflare-apos-compute-infrastructure-deal-154402091.html> || Yahoo Finance 12-15 10:41 ET: Cloudflare stock jumps after landing an $8.6B AI deal, its biggest ever <https://finance.yahoo.com/markets/stocks/article/cloudflare-stock-jumps-after-landing-an-86b-ai-deal-its-biggest-ever-154118466.html> || MarketBeat 12-15 10:35 ET: Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027 <https://finance.yahoo.com/markets/stocks/articles/cybersecurity-defying-tech-sell-off-153500468.html>"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "MOVER 2026-12-15 ORCL +9.88% vs prior close, +5.15% vs open (last 108.3370 at 2026-12-15 11:27 ET; signal_log 2026-12-15 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 12-15 11:15 ET: Stock market today: Dow, S&P 500, Nasdaq comeback fizzles as bitcoin drops, Oracle stock rises <https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html> || Yahoo Finance 12-15 11:08 ET: Oracle stock jumps after beat on earnings and revenue <https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html> || MT Newswires 12-15 11:01 ET: Oracle's Cloud Infrastructure Growth Reinforces Confidence in Outlook, Morgan Stanley Says <https://finance.yahoo.com/markets/stocks/articles/oracle-apos-cloud-infrastructure-growth-160144021.html>"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "MOVER 2026-12-15 KMTS -19.45% vs prior close, -5.94% vs open (last 23.0450 at 2026-12-15 11:26 ET; held (daytrade); signal_log 2026-12-15 earnings; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-15 10:15 ET: Kestra Medical (KMTS) Q2 2027 Earnings Call Transcript <https://finance.yahoo.com/healthcare/articles/kestra-medical-kmts-q2-2027-151552314.html> || GuruFocus.com 12-14 19:20 ET: Kestra Medical Technologies Ltd (KMTS) (Q2 2027) Earnings Call Highlights: 20% Revenue Growth, ... <https://finance.yahoo.com/healthcare/articles/kestra-medical-technologies-ltd-kmts-002021703.html> || MarketBeat 12-14 19:13 ET: Kestra Medical Technologies Q2 Earnings Call Highlights <https://finance.yahoo.com/healthcare/articles/kestra-medical-technologies-q2-earnings-001309598.html>"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- movers run 2026-12-15 11:27 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | BUY 1.112096 SPY @ $696.6582 (quote $696.3100 at 2026-12-15 11:26 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $774.75, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | SELL 3.681401 ZBH @ $105.6935 (quote $105.7464 at 2026-12-15 10:55 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $389.10, fee $0.00 (0.00%) | beta 0.7 | DX STOP (5-min bar stop: 5-min bar 10:55 ET low 105.5350 crossed stop 105.7464) [one_filter; waived two_source]"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | SELL 6.574578 COO @ $58.6578 (quote $58.6871 at 2026-12-15 10:50 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $385.65, fee $0.00 (0.00%) | beta 0.2 | DX STOP (5-min bar stop: 5-min bar 10:50 ET low 58.6250 crossed stop 58.6871) [one_filter; waived two_source]"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- intraday run 2026-12-15 11:26 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | BUY 8.463169 KMTS @ $23.6318 (quote $23.6200 at 2026-12-15 10:31 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.2 | DX v0.5.11 bounce (waived: bounce_reversal) [small_watch v0.5.17] | DX3 bounce small_watch: FQ2 rev 33.8M +50% beat, FY27 rev guide raised 141->143M, GM 58.2%; selloff on opex guide +10M to 230M, wider GAAP loss, demanding H2 ramp (not thesis-breaking; Wells PT 29 OW, BTIG Buy 32). ~-18% vs pc 28.77; held 09:30-09:45 low 22.80 but no VWAP reclaim (~23.71) by 10:30 = trigger_not_confirmed -> half size | sources: Investing.com (09:04 ET): https://www.investing.com/news/stock-market-news/why-is-kestra-medical-technologies-stock-tumbling-today-93CH-5087635 | Kestra IR Q2 FY27 release 12-14 16:01 ET: https://investors.kestramedical.com/news-releases/news-release-details/kestra-medical-technologies-reports-second-quarter-fiscal-2027"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | SELL 0.287798 SPY @ $694.9324 (quote $695.2800 at 2026-12-15 10:31 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.0 | fund KMTS from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 10:31 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "DX REJECTED KMTS (bounce, small_watch): quote 2026-12-15 10:31:00-05:00 is before found_at 2026-12-15 10:38:00-05:00 (no backdating); retry later"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 10:31 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "MOVER 2026-12-15 NET +7.72% vs prior close, +1.60% vs open (last 335.5900 at 2026-12-15 10:29 ET; signal_log 2026-12-11 analyst_upgrade; signal_log 2026-12-15 guidance) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investor's Business Daily 12-15 10:12 ET: Cloudflare Makes Strategic Pivot In $8.6 Billion AI Compute Deal. Here's What Investors Should Know. <https://finance.yahoo.com/m/689952d9-3096-3205-afff-279107ecb68e/cloudflare-makes-strategic.html> || TIKR 12-15 09:51 ET: Cloudflare Soars 6% on $8.6 Billion AI Compute Deal That CFO Calls \u201cSignificantly Accretive\u201d <https://finance.yahoo.com/technology/ai/articles/cloudflare-soars-6-8-6-145124545.html> || MT Newswires 12-15 09:39 ET: UBS Adjusts Price Target on Cloudflare to $345 From $300, Maintains Neutral Rating <https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-cloudflare-143919814.html>"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "MOVER 2026-12-15 ORCL +9.11% vs prior close, +4.42% vs open (last 107.5800 at 2026-12-15 10:29 ET; signal_log 2026-12-15 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 12-15 10:28 ET: Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites <https://finance.yahoo.com/technology/article/oracles-data-center-secret-70-of-new-ai-capacity-came-from-outside-its-biggest-sites-152815773.html> || Investor's Business Daily 12-15 10:17 ET: Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage) <https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html> || Motley Fool 12-15 10:15 ET: Oracle (ORCL) Q2 2027 Earnings Call Transcript <https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-q2-2027-earnings-151552801.html>"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "MOVER 2026-12-15 KMTS -18.19% vs prior close, -4.47% vs open (last 23.4050 at 2026-12-15 10:28 ET; signal_log 2026-12-15 earnings) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-15 10:15 ET: Kestra Medical (KMTS) Q2 2027 Earnings Call Transcript <https://finance.yahoo.com/healthcare/articles/kestra-medical-kmts-q2-2027-151552314.html> || GuruFocus.com 12-14 19:20 ET: Kestra Medical Technologies Ltd (KMTS) (Q2 2027) Earnings Call Highlights: 20% Revenue Growth, ... <https://finance.yahoo.com/healthcare/articles/kestra-medical-technologies-ltd-kmts-002021703.html> || MarketBeat 12-14 19:13 ET: Kestra Medical Technologies Q2 Earnings Call Highlights <https://finance.yahoo.com/healthcare/articles/kestra-medical-technologies-q2-earnings-001309598.html>"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- movers run 2026-12-15 10:29 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "INVALIDATION BREACHED DX dx-DINO-2026-12-15 DINO: low 81.0000 <= 81.6500 (5-min bars) | prior close 81.65 | AWARENESS ONLY: no order, stop unchanged"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "INVALIDATION BREACHED DX dx-CMCSA-2026-12-15 CMCSA: low 26.1050 <= 26.1100 (5-min bars) | v0.5.15 default: tighter of prior close 26.1100, 50d MA 23.8568 \u2192 prior close 26.1100 (alert only, never sells, stop unchanged) | AWARENESS ONLY: no order, stop unchanged"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | BUY 0.554231 SPY @ $696.0579 (quote $695.7100 at 2026-12-15 10:28 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $385.78, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | SELL 13.954628 ELAN @ $27.6451 (quote $27.6589 at 2026-12-15 09:40 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $385.78, fee $0.00 (0.00%) | beta 0.8 | DX STOP (5-min bar stop: 5-min bar 09:40 ET low 27.6300 crossed stop 27.6589) [one_filter; waived two_source]"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve signals | BUY 0.019510 SPY @ $696.0579 (quote $695.7100 at 2026-12-15 10:28 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $13.58, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve signals | SELL 0.278790 U @ $48.7106 (quote $48.7350 at 2026-12-15 09:30 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $13.58, fee $0.00 (0.00%) | beta 0.7 | TRAILING STOP (5-min bar stop: 5-min bar 09:30 ET low 46.6300 crossed stop 48.7350)"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- intraday run 2026-12-15 10:28 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | BUY 39.064113 CNH @ $11.9160 (quote $11.9100 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $465.49, fee $0.00 (0.00%) | beta 1.1 | 5-DAY v0.5.17 analyst_upgrade | BofA Neutral->Buy PT 14 (ag-cycle turn, valuation gap vs DE); Truist PT 16->18 Buy same day (Investing.com 07:04 ET). pc 11.59 < 50d 11.79 (-1.7%); ATR 4.5%; PM 11.86 +2.33% (CNBC 07:36, 65k sh) | sources: BofA Securities (Investing.com 07:04 ET) | found 2026-12-15 07:52 | v0.5.9 auto re-queue: 8:30-9:15 quote 11.9200 vs prior close 11.5900 = 2.85% (8:30-9:15 last 08:37 ET); early skip was 3.04% at 07:15 ET; at-open gap check still applies"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | SELL 0.664221 SPY @ $700.7994 (quote $701.1500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $465.49, fee $0.00 (0.00%) | beta 1.0 | fund CNH from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | BUY 4.921222 DINO @ $81.2806 (quote $81.2400 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.4 | DX v0.5.11 one_filter (waived: ma50) | JPM upgrade + independent RBC/Scotia initiations same morning (3 orgs); pc 81.65 < 50d 104.48 (-21.9%) = waived; PM 82.04 +0.48% (CNBC 07:28, 4k sh thin); ATR 3.9%; minor SVP sale 12-11; JPM PT cut 111->100 with the upgrade | sources: JPMorgan (Neutral->OW PT 100 from 111; TheFly): https://www.tipranks.com/news/the-fly/hf-sinclair-upgraded-to-overweight-from-neutral-at-jpmorgan-thefly-news | RBC Capital (initiates Outperform PT 130; Investing.com 02:06 ET): https://www.investing.com/news/analyst-ratings/rbc-capital-initiates-hf-sinclair-stock-at-outperform-with-130-target-93CH-5086560 | Scotiabank (initiates Sector Outperform PT 114; Investing.com recap 05:55 ET): https://www.investing.com/news/stock-market-news/why-is-hf-sinclair-stock-rallying-today-93CH-5086961"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | SELL 0.570777 SPY @ $700.7994 (quote $701.1500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund DINO from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | BUY 9.218356 AMRZ @ $43.3917 (quote $43.3700 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.8 | DX v0.5.11 one_filter (waived: two_source) | UBS Neutral->Buy PT 55 from 46 (single org); pc 42.51 > 50d 40.60 (+4.7%); PM 43.38 +2.05% (CNBC 07:45, 37k sh); ATR 3.3% | sources: UBS (TheFly relay; Benzinga 07:15 ET headline = same note): https://www.tipranks.com/news/the-fly/amrize-upgraded-to-buy-from-neutral-at-ubs-thefly-news"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | SELL 0.570777 SPY @ $700.7994 (quote $701.1500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund AMRZ from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | BUY 6.046337 DINO @ $81.2806 (quote $81.2400 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta 0.4 | 5-DAY v0.5.17 analyst_upgrade | JPMorgan Neutral->Overweight PT 100; same morning RBC initiates Outperform PT 130, Scotiabank initiates Sector Outperform PT 114 (Investing.com 05:55 ET). Minor: SVP sold ~9,987 sh 12-11. pc 81.65 < 50d 104.48 (-21.9%); 5d -8.9%; ATR 3.9%; PM 82.04 +0.48% (CNBC 07:28, 4k sh) | sources: JPMorgan (Investing.com 05:55 ET) | found 2026-12-15 07:52"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | SELL 0.701271 SPY @ $700.7994 (quote $701.1500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta 1.0 | fund DINO from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | BUY 11.325903 AMRZ @ $43.3917 (quote $43.3700 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta 0.8 | 5-DAY v0.5.17 analyst_upgrade | UBS (Radlinger) Neutral->Buy PT 55 from 46; valuation + Building Envelope inflection 2027 (TheFly; Benzinga 07:15 ET). Context: 5 downgrades since Q3 guide cut (prior, not new). pc 42.51 > 50d 40.60 (+4.7%); ATR 3.3%; PM 43.38 +2.05% (CNBC 07:45, 37k sh) | sources: UBS (TheFly; Benzinga 07:15 ET) | found 2026-12-15 07:54"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | SELL 0.701271 SPY @ $700.7994 (quote $701.1500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta 1.0 | fund AMRZ from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | BUY 14.874069 CMCSA @ $26.8924 (quote $26.8790 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.0 | DX v0.5.11 one_filter (waived: two_source) | JPM Neutral->OW PT 34 (NBCU separation); one org (TheFly/Investing.com/MarketBeat all relay the JPM note); pc 26.11 > 50d 23.86 (+9.4%); PM 26.67 +2.14% (CNBC 05:50, 65k sh) | sources: JPMorgan (TheFly relay; Investing.com relays same note): https://www.tipranks.com/news/the-fly/comcast-upgraded-to-overweight-from-neutral-at-jpmorgan-thefly-news"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | SELL 0.570777 SPY @ $700.7994 (quote $701.1500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund CMCSA from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | BUY 3.681401 ZBH @ $108.6543 (quote $108.6000 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.7 | DX v0.5.11 one_filter (waived: two_source) | BMO MP->Outperform PT 119; pc 106.33 > 50d 100.94 (+5.3%); PM 107.84 +1.42% (CNBC 05:38 thin); single org | sources: BMO Capital (Investing.com analyst-ratings listing ~05:45 ET): https://www.investing.com/news/analyst-ratings"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve daytrade | SELL 0.570777 SPY @ $700.7994 (quote $701.1500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund ZBH from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "SKIPPED 2026-12-15-open-fiveday-buy-ORCL: gap-up >3%, premarket 102.5500 vs prior close 98.6000 = 4.01% (8:30-9:15 last 09:10 ET)"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | BUY 13.591710 RDN @ $36.1581 (quote $36.1400 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta -0.0 | 5-DAY v0.5.17 analyst_upgrade | UBS Neutral->Buy PT 45 on resumed mortgage-insurer coverage (Investing.com 04:00 ET). pc 35.63 < 50d 35.73 (-0.3%); no PM print | sources: UBS: https://ca.investing.com/news/stock-market-news/radian-group-stock-rating-upgraded-to-buy-by-ubs-on-valuation-upside-93CH-5013661 | found 2026-12-15 05:52 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | SELL 0.701271 SPY @ $700.7994 (quote $701.1500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta 1.0 | fund RDN from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | BUY 13.402575 NMIH @ $36.6683 (quote $36.6500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta -0.1 | 5-DAY v0.5.17 analyst_upgrade | UBS Neutral->Buy PT 46 on resumed mortgage-insurer coverage (Investing.com 04:00 ET). pc 36.08 < 50d 39.76 (-9.3%); no PM print | sources: UBS: https://ca.investing.com/news/stock-market-news/ubs-raises-nmi-holdings-stock-price-target-to-46-upgrades-to-buy-93CH-5013660 | found 2026-12-15 05:52 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | SELL 0.701271 SPY @ $700.7994 (quote $701.1500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta 1.0 | fund NMIH from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | BUY 8.724767 TS @ $56.3281 (quote $56.3000 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta 0.3 | 5-DAY v0.5.17 analyst_upgrade | Piper Sandler Neutral->Overweight PT 73 from 67 on OCTG pricing (Investing.com 04:18 ET). pc 55.68 < 50d 58.14 (-4.2%); PM 56.33 +1.17% (05:40, 3.8k sh) | sources: Piper Sandler: https://ca.investing.com/news/stock-market-news/piper-sandler-upgrades-tenaris-stock-rating-to-overweight-on-octg-pricing-93CH-5013688 | found 2026-12-15 05:52 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | SELL 0.701271 SPY @ $700.7994 (quote $701.1500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta 1.0 | fund TS from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | BUY 23.379552 FA @ $21.0205 (quote $21.0100 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta 0.0 | 5-DAY v0.5.17 analyst_upgrade | Jefferies Hold->Buy PT 28 from 26 (Investing.com 04:52 ET). pc 20.31 < 50d 21.02 (-3.4%); PM 20.81 +2.46% (04:56, 1k sh thin) | sources: Jefferies: https://www.investing.com/news/analyst-ratings/first-advantage-stock-rating-upgraded-by-jefferies-on-labor-demand-outlook-93CH-5086837 | found 2026-12-15 05:52 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | SELL 0.701271 SPY @ $700.7994 (quote $701.1500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta 1.0 | fund FA from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | BUY 18.274653 CMCSA @ $26.8924 (quote $26.8790 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta 0.0 | 5-DAY v0.5.17 analyst_upgrade | JPMorgan Neutral->Overweight PT 34 from 29 on mid-2027 NBCU separation (TheFly; Investing.com ~02:02 ET). pc 26.11 > 50d 23.86 (+9.4%); PM 26.67 +2.14% (CNBC 05:50, 65k sh) | sources: JPMorgan: https://www.tipranks.com/news/the-fly/comcast-upgraded-to-overweight-from-neutral-at-jpmorgan-thefly-news | found 2026-12-15 05:52 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER TRADE 2026-12-15 | sleeve fiveday | SELL 0.701271 SPY @ $700.7994 (quote $701.1500 at 2026-12-15 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $491.45, fee $0.00 (0.00%) | beta 1.0 | fund CMCSA from idle SPY"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- am run 2026-12-15 10:28 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER ORDER 2026-12-15 (fills at today's open) | sleeve fiveday | BUY CNH $491.45 | reason: 5-DAY v0.5.17 analyst_upgrade | BofA Neutral->Buy PT 14 (ag-cycle turn, valuation gap vs DE); Truist PT 16->18 Buy same day (Investing.com 07:04 ET). pc 11.59 < 50d 11.79 (-1.7%); ATR 4.5%; PM 11.86 +2.33% (CNBC 07:36, 65k sh) | sources: BofA Securities (Investing.com 07:04 ET) | found 2026-12-15 07:52 | v0.5.9 auto re-queue: 8:30-9:15 quote 11.9200 vs prior close 11.5900 = 2.85% (8:30-9:15 last 08:37 ET); early skip was 3.04% at 07:15 ET; at-open gap check still applies"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "GAP RECHECK 2026-12-15 CNH (fiveday): RE-QUEUED for today's open, 8:30-9:15 quote 11.9200 vs prior close 11.5900 = 2.85% (8:30-9:15 last 08:37 ET); early skip was 3.04% at 07:15 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- recheck-gaps run 2026-12-15 08:51 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "GAP RECHECK 2026-12-15 CNH (fiveday): no 8:30-9:15 ET quote yet (any premarket last 08:17 ET); still skipped (re-run inside the window)"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- recheck-gaps run 2026-12-15 08:32 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER ORDER 2026-12-15 (fills at today's open) | sleeve daytrade | BUY DINO $400.00 | reason: DX v0.5.11 one_filter (waived: ma50) | JPM upgrade + independent RBC/Scotia initiations same morning (3 orgs); pc 81.65 < 50d 104.48 (-21.9%) = waived; PM 82.04 +0.48% (CNBC 07:28, 4k sh thin); ATR 3.9%; minor SVP sale 12-11; JPM PT cut 111->100 with the upgrade | sources: JPMorgan (Neutral->OW PT 100 from 111; TheFly): https://www.tipranks.com/news/the-fly/hf-sinclair-upgraded-to-overweight-from-neutral-at-jpmorgan-thefly-news | RBC Capital (initiates Outperform PT 130; Investing.com 02:06 ET): https://www.investing.com/news/analyst-ratings/rbc-capital-initiates-hf-sinclair-stock-at-outperform-with-130-target-93CH-5086560 | Scotiabank (initiates Sector Outperform PT 114; Investing.com recap 05:55 ET): https://www.investing.com/news/stock-market-news/why-is-hf-sinclair-stock-rallying-today-93CH-5086961"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 07:49 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "DX REJECTED DINO (one_filter): fails ['two_source', 'ma50']; DX allows exactly one waived filter (ma50)"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 07:49 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "DX REJECTED DINO (one_filter): fails ['two_source', 'ma50']; DX allows exactly one waived filter (ma50)"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 07:48 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER ORDER 2026-12-15 (fills at today's open) | sleeve daytrade | BUY AMRZ $400.00 | reason: DX v0.5.11 one_filter (waived: two_source) | UBS Neutral->Buy PT 55 from 46 (single org); pc 42.51 > 50d 40.60 (+4.7%); PM 43.38 +2.05% (CNBC 07:45, 37k sh); ATR 3.3% | sources: UBS (TheFly relay; Benzinga 07:15 ET headline = same note): https://www.tipranks.com/news/the-fly/amrize-upgraded-to-buy-from-neutral-at-ubs-thefly-news"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 07:48 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER ORDER 2026-12-15 (fills at today's open) | sleeve fiveday | BUY DINO $491.45 | reason: 5-DAY v0.5.17 analyst_upgrade | JPMorgan Neutral->Overweight PT 100; same morning RBC initiates Outperform PT 130, Scotiabank initiates Sector Outperform PT 114 (Investing.com 05:55 ET). Minor: SVP sold ~9,987 sh 12-11. pc 81.65 < 50d 104.48 (-21.9%); 5d -8.9%; ATR 3.9%; PM 82.04 +0.48% (CNBC 07:28, 4k sh) | sources: JPMorgan (Investing.com 05:55 ET) | found 2026-12-15 07:52"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- fiveday enter run 2026-12-15 07:48 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "5-DAY SKIPPED CNH @ open: gap-up >3%, premarket 11.9418 vs prior close 11.5900 = 3.04% (any premarket last 07:15 ET); GAP RECHECK PENDING 2026-12-15-fiveday-buy-CNH"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- fiveday enter run 2026-12-15 07:48 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER ORDER 2026-12-15 (fills at today's open) | sleeve fiveday | BUY AMRZ $491.45 | reason: 5-DAY v0.5.17 analyst_upgrade | UBS (Radlinger) Neutral->Buy PT 55 from 46; valuation + Building Envelope inflection 2027 (TheFly; Benzinga 07:15 ET). Context: 5 downgrades since Q3 guide cut (prior, not new). pc 42.51 > 50d 40.60 (+4.7%); ATR 3.3%; PM 43.38 +2.05% (CNBC 07:45, 37k sh) | sources: UBS (TheFly; Benzinga 07:15 ET) | found 2026-12-15 07:54"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- fiveday enter run 2026-12-15 07:48 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "CANCELLED 2026-12-15-open-daytrade-buy-ORCL-dx: daytrade buy ORCL $400.00 | 6 AM run 05:58 ET: DX1 negative news is never waivable; same Q2 print carries RPO decline 664B->638B QoQ (Investing.com/Reuters; X posts), Q2 FCF -24.4B and Piper/Baird PT cuts; 6/6 Sonnet specialists + synthesis REJECT ([redacted]claude-specialists-2026-12-15-6am). 5-day ORCL earnings_beat order kept (bar = clearly negative). | Vibe-Trading paper decision under the owner's 2026-12-01 delegation ('You make the decisions for all of this')"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- cancel run 2026-12-15 05:57 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER ORDER 2026-12-15 (fills at today's open) | sleeve daytrade | BUY ORCL $400.00 | reason: DX v0.5.11 one_filter (waived: ma50) | Q2 FY27 beat (EPS 2.04 vs 1.89; rev 22.09B vs 21.32B), Q3 guide midpoint above; pc 98.60 below 50d 120.47 (-18%) = waived; PM 99.99 +1.41% (CNBC 05:52, 1.68M sh). Countercase: RPO down QoQ 664B->638B, FCF -24.4B, Piper/Baird PT cuts | sources: Oracle IR release: https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/ | Reuters/Investing.com: https://www.investing.com/news/stock-market-news/oracle-stock-climbs-as-q2-earnings-and-revenue-top-estimates-5085911 | IBD: https://www.investors.com/news/technology/oracle-stock-orcl-earnings-december-2026/"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 05:54 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER ORDER 2026-12-15 (fills at today's open) | sleeve daytrade | BUY CMCSA $400.00 | reason: DX v0.5.11 one_filter (waived: two_source) | JPM Neutral->OW PT 34 (NBCU separation); one org (TheFly/Investing.com/MarketBeat all relay the JPM note); pc 26.11 > 50d 23.86 (+9.4%); PM 26.67 +2.14% (CNBC 05:50, 65k sh) | sources: JPMorgan (TheFly relay; Investing.com relays same note): https://www.tipranks.com/news/the-fly/comcast-upgraded-to-overweight-from-neutral-at-jpmorgan-thefly-news"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 05:54 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "DX REJECTED ORCL (one_filter): waived_filter must be one of ('two_source', 'ma50', 'gap_up_3pct', 'intraday_ext_5pct')"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 05:54 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "DX REJECTED CMCSA (one_filter): passes every Signals filter: route it to the Signals sleeve, not DX"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 05:54 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER ORDER 2026-12-15 (fills at today's open) | sleeve daytrade | BUY ZBH $400.00 | reason: DX v0.5.11 one_filter (waived: two_source) | BMO MP->Outperform PT 119; pc 106.33 > 50d 100.94 (+5.3%); PM 107.84 +1.42% (CNBC 05:38 thin); single org | sources: BMO Capital (Investing.com analyst-ratings listing ~05:45 ET): https://www.investing.com/news/analyst-ratings"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "--- dx stock run 2026-12-15 05:54 ET"
-  },
-  {
-   "date": "2026-12-15",
-   "text": "PAPER ORDER 2026-12-15 (fills at today's open) | sleeve fiveday | BUY ORCL $491.45 | reason: 5-DAY v0.5.17 earnings_beat | Q2 adj EPS 2.04 vs 1.89, rev 22.09B vs 21.32B (Reuters/Investing.com 12-14 16:23 ET); Q3 EPS guide 2.03-2.11 vs 2.03; FY held. Countercase: RPO 638B down from 664B QoQ, Q2 FCF -24.4B, PT cuts Piper 225->175 and Baird 215->150 (X recap 05:30 ET). pc 98.60 < 50d 120.47 (-18%); PM 99.99 +1.41% (CNBC 05:52, 1.68M sh) | sources: Oracle Q2 FY27 release: https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/ | found 2026-12-15 05:50 ET"
   }
  ],
  "latest_reflection": {
