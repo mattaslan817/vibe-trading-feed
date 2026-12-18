@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-18T10:40:29-05:00",
+ "generated_at": "2026-12-18T11:37:27-05:00",
  "as_of_date": "2026-12-17",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -18,7 +18,7 @@
   "pre_deposit_close": null,
   "cash": 0.0,
   "open_positions": 67,
-  "realized_pnl": -659.92,
+  "realized_pnl": -642.32,
   "valuation_note": "Valued at the last close or quote already recorded in the ledgers; not live prices."
  },
  "benchmark": {
@@ -2071,8 +2071,8 @@
    "cap": "waived (owner-directed assessment size; not a promotion)",
    "parked": false,
    "pre_deposit_close": null,
-   "open_positions": 8,
-   "realized_pnl": -205.96,
+   "open_positions": 7,
+   "realized_pnl": -188.36,
    "base_weight": 0.0,
    "experimental": true,
    "note": "idle cash held in SPY; TWR; contributions $10,000.00 (nav.csv); DX experiment v0.5.11"
@@ -2469,11 +2469,11 @@
    "is_idle_cash_in_spy": true,
    "entry_date": "2026-11-11",
    "entry_time_et": "2026-11-11 16:00 ET (official close; post-close contribution sweep)",
-   "shares": 9.837417,
-   "entry_price": 700.7056,
+   "shares": 9.693984,
+   "entry_price": 702.1528,
    "last_price": 719.14,
-   "cost_basis": 6893.13,
-   "market_value": 7074.48,
+   "cost_basis": 6806.66,
+   "market_value": 6971.33,
    "unrealized_pnl": 207.93,
    "pnl_pct": 2.58,
    "stop_price": null,
@@ -2835,31 +2835,6 @@
    "reason": "J4 run-up: reports 2027-01-12 (not-supplied); buy today's close, sell 2027-01-11 close (last pre-report close); 5% of sleeve",
    "beta60": 1.25,
    "corr60": 0.65
-  },
-  {
-   "ticker": "WAT",
-   "sleeve": "daytrade",
-   "lot_id": "dx-WAT-2026-12-14",
-   "status": "open",
-   "is_idle_cash_in_spy": false,
-   "entry_date": "2026-12-14",
-   "entry_time_et": "2026-12-14 09:30 ET (official open)",
-   "shares": 0.854383,
-   "entry_price": 468.174,
-   "last_price": 484.42,
-   "cost_basis": 400.0,
-   "market_value": 413.88,
-   "unrealized_pnl": 13.67,
-   "pnl_pct": 3.418,
-   "stop_price": 454.2788,
-   "target_price": 489.0167,
-   "exit_by_date": "2026-12-21",
-   "report_date": null,
-   "signal_type": "day-trade experiment v0.5.11",
-   "signal_link": "https://www.investing.com/news/analyst-ratings/waters-corp-stock-rating-upgraded-by-jpmorgan-on-bd-ls-integration-progress-93CH-5084602",
-   "reason": "DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter: JPMorgan Neutral->Overweight PT 570 from 470 on BD Life Sciences integration execution (single source; Investing.com 03:28 ET, Goldesel/NL relays). pc 460.78 > 50d 456.88 (+0.85%); ATR 3.0%; 5d -5.3%; no PM print by 05:50 (post-mkt 460.00) | sources: JPMorgan: https://www.investing.com/news/analyst-ratings/waters-corp-stock-rating-upgraded-by-jpmorgan-on-bd-ls-integration-progress-93CH-5084602",
-   "beta60": 0.89,
-   "corr60": 0.61
   },
   {
    "ticker": "WAT",
@@ -3963,6 +3938,23 @@
   }
  ],
  "closed_trades": [
+  {
+   "ticker": "WAT",
+   "sleeve": "daytrade",
+   "lot_id": "dx-WAT-2026-12-14",
+   "entry_date": "2026-12-14",
+   "entry_price": 468.174,
+   "exit_date": "2026-12-18",
+   "exit_price": 488.7722,
+   "shares": 0.854383,
+   "pnl": 17.6,
+   "return_pct": 4.4,
+   "fees": 0.0,
+   "days_held": 4.0,
+   "exit_reason": "DX TARGET (5-min bar target: 5-min bar 10:35 ET high 489.0200 crossed target 489.0167) [one_filter; waived two_source]",
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.investing.com/news/analyst-ratings/waters-corp-stock-rating-upgraded-by-jpmorgan-on-bd-ls-integration-progress-93CH-5084602"
+  },
   {
    "ticker": "DINO",
    "sleeve": "daytrade",
@@ -6900,6 +6892,70 @@
  "recent_fills": [
   {
    "date": "2026-12-18",
+   "time_et": "2026-12-18 11:37:03-05:00",
+   "sleeve": "daytrade",
+   "ticker": "CVNA261231C00080000",
+   "side": "option_buy",
+   "shares": 2.0,
+   "quote_price": 2.6,
+   "fill_price": 2.6,
+   "notional": 520.0,
+   "fee": 1.3,
+   "price_source": "Yahoo Finance option_chain via yfinance (delayed snapshot; no greeks) (fetch time; Cboe unavailable)",
+   "reason": "DX v0.5.11 sympathy up (bought call) on KMX earnings -> CVNA (peer) | DX2_sympathy bought call via KMX +8.5% (Q3 FY27 blowout beat + Dec 18 analyst PT hikes); CVNA +3.55% (ratio 0.42 < 0.50), above open/VWAP/50d MA; Sonnet synthesis SUPPORT (independent factor, defined risk ~55)",
+   "beta60": null,
+   "corr60": null
+  },
+  {
+   "date": "2026-12-18",
+   "time_et": "2026-12-18 11:37 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.7179,
+   "quote_price": 726.51,
+   "fill_price": 726.1467,
+   "notional": 521.3,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "fund CVNA261231C00080000 from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-18",
+   "time_et": "2026-12-18 11:31 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "buy",
+   "shares": 0.574467,
+   "quote_price": 726.57,
+   "fill_price": 726.9333,
+   "notional": 417.6,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "idle sleeve cash held in SPY (v0.5)",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-18",
+   "time_et": "2026-12-18 10:35 ET (5-min bar)",
+   "sleeve": "daytrade",
+   "ticker": "WAT",
+   "side": "sell",
+   "shares": 0.854383,
+   "quote_price": 489.0167,
+   "fill_price": 488.7722,
+   "notional": 417.6,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
+   "reason": "DX TARGET (5-min bar target: 5-min bar 10:35 ET high 489.0200 crossed target 489.0167) [one_filter; waived two_source]",
+   "beta60": 0.84,
+   "corr60": 0.6
+  },
+  {
+   "date": "2026-12-18",
    "time_et": "2026-12-18 10:39 ET",
    "sleeve": "daytrade",
    "ticker": "VIK",
@@ -8433,70 +8489,6 @@
    "reason": "DX v0.5.11 bounce (waived: bounce_reversal) [small_watch v0.5.17] | DX3 bounce small_watch: FQ2 rev 33.8M +50% beat, FY27 rev guide raised 141->143M, GM 58.2%; selloff on opex guide +10M to 230M, wider GAAP loss, demanding H2 ramp (not thesis-breaking; Wells PT 29 OW, BTIG Buy 32). ~-18% vs pc 28.77; held 09:30-09:45 low 22.80 but no VWAP reclaim (~23.71) by 10:30 = trigger_not_confirmed -> half size | sources: Investing.com (09:04 ET): https://www.investing.com/news/stock-market-news/why-is-kestra-medical-technologies-stock-tumbling-today-93CH-5087635 | Kestra IR Q2 FY27 release 12-14 16:01 ET: https://investors.kestramedical.com/news-releases/news-release-details/kestra-medical-technologies-reports-second-quarter-fiscal-2027",
    "beta60": 1.18,
    "corr60": 0.39
-  },
-  {
-   "date": "2026-12-15",
-   "time_et": "2026-12-15 10:31 ET",
-   "sleeve": "daytrade",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.287798,
-   "quote_price": 695.28,
-   "fill_price": 694.9324,
-   "notional": 200.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "fund KMTS from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-15",
-   "time_et": "2026-12-15 10:28 ET",
-   "sleeve": "daytrade",
-   "ticker": "SPY",
-   "side": "buy",
-   "shares": 0.554231,
-   "quote_price": 695.71,
-   "fill_price": 696.0579,
-   "notional": 385.78,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "idle sleeve cash held in SPY (v0.5)",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-15",
-   "time_et": "2026-12-15 09:40 ET (5-min bar)",
-   "sleeve": "daytrade",
-   "ticker": "ELAN",
-   "side": "sell",
-   "shares": 13.954628,
-   "quote_price": 27.6589,
-   "fill_price": 27.6451,
-   "notional": 385.78,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
-   "reason": "DX STOP (5-min bar stop: 5-min bar 09:40 ET low 27.6300 crossed stop 27.6589) [one_filter; waived two_source]",
-   "beta60": 0.75,
-   "corr60": 0.45
-  },
-  {
-   "date": "2026-12-15",
-   "time_et": "2026-12-15 10:28 ET",
-   "sleeve": "signals",
-   "ticker": "SPY",
-   "side": "buy",
-   "shares": 0.01951,
-   "quote_price": 695.71,
-   "fill_price": 696.0579,
-   "notional": 13.58,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "idle sleeve cash held in SPY (v0.5)",
-   "beta60": 1.0,
-   "corr60": 1.0
   }
  ],
  "last_fill_date": "2026-12-18",
@@ -8683,6 +8675,14 @@
   }
  ],
  "skips": [
+  {
+   "date": "2026-12-18",
+   "logged_et": "2026-12-18 11:36 ET",
+   "sleeve": "daytrade",
+   "ticker": "CVNA",
+   "rule": "dx_rejected",
+   "detail": "option: needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
+  },
   {
    "date": "2026-12-18",
    "logged_et": "2026-12-18 10:39 ET",
@@ -9472,14 +9472,6 @@
    "logged_et": "2026-12-10 05:56 ET",
    "sleeve": "fiveday",
    "ticker": "WSFS",
-   "rule": "fiveday_rejected",
-   "detail": "no cash: 5% of $9,977.68 = $498.88; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-10",
-   "logged_et": "2026-12-10 05:56 ET",
-   "sleeve": "fiveday",
-   "ticker": "AA",
    "rule": "fiveday_rejected",
    "detail": "no cash: 5% of $9,977.68 = $498.88; clipped to available cash $0.00 (no leverage)"
   }
@@ -15273,6 +15265,90 @@
  "alerts": [
   {
    "date": "2026-12-18",
+   "text": "PAPER OPTION BUY 2026-12-18 | sleeve daytrade | 2 x CVNA261231C00080000 @ $2.6000 (ask at 2026-12-18 11:37:03-05:00, Yahoo Finance option_chain via yfinance (delayed snapshot; no greeks) (fetch time; Cboe unavailable)) | premium $520.00, fee $1.30 | DX v0.5.11 sympathy up (bought call) on KMX earnings -> CVNA (peer) | DX2_sympathy bought call via KMX +8.5% (Q3 FY27 blowout beat + Dec 18 analyst PT hikes); CVNA +3.55% (ratio 0.42 < 0.50), above open/VWAP/50d MA; Sonnet synthesis SUPPORT (independent factor, defined risk ~55)"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "PAPER TRADE 2026-12-18 | sleeve daytrade | SELL 0.717900 SPY @ $726.1467 (quote $726.5100 at 2026-12-18 11:37 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $521.30, fee $0.00 (0.00%) | beta 1.0 | fund CVNA261231C00080000 from idle SPY"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "--- dx option run 2026-12-18 11:37 ET"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "DX REJECTED option CVNA (up): needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "--- dx option run 2026-12-18 11:36 ET"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "MOVER 2026-12-18 WGO +0.04% vs prior close, +8.08% vs open (last 23.0000 at 2026-12-18 11:31 ET; signal_log 2026-12-18 earnings_miss_guide_cut) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "MOVER 2026-12-18 CRWV +4.61% vs prior close, +7.05% vs open (last 53.9900 at 2026-12-18 11:31 ET; signal_log 2026-12-15 sympathy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 12-18 10:22 ET: Nvidia reportedly upping chip compliance controls amid smuggling scandal <https://finance.yahoo.com/technology/article/nvidia-reportedly-upping-chip-compliance-controls-amid-smuggling-scandal-152203156.html> || Investor's Business Daily 12-18 09:52 ET: For Friday: Triple Witching Volume, Anthropic Moves Onto Nasdaq-100 <https://finance.yahoo.com/m/3185c580-004d-3c2a-b636-1ad99819878a/for-friday%3A-triple-witching.html> || 24/7 Wall St. 12-18 08:58 ET: Baird Slashed Nebius\u2019s Target by 45% Yet Big Money Piling In at $103 Points Me To The \u2018Buy\u2019 Button <https://finance.yahoo.com/markets/stocks/articles/baird-slashed-nebius-target-45-135819077.html>"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "MOVER 2026-12-18 FA +4.81% vs prior close, +5.18% vs open (last 20.9300 at 2026-12-18 11:31 ET; held (fiveday); signal_log 2026-12-15 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Simply Wall St. 12-15 23:26 ET: First Advantage (FA) Stock Could Be Overvalued On Current Earnings <https://finance.yahoo.com/markets/stocks/articles/first-advantage-fa-stock-could-042637733.html> || MT Newswires 12-15 15:27 ET: First Advantage Shares Rise After Jefferies Upgrade <https://finance.yahoo.com/markets/stocks/articles/first-advantage-shares-rise-jefferies-202713053.html> || MT Newswires 12-15 07:18 ET: Jefferies Upgrades First Advantage to Buy From Hold, $28 Price Target <https://finance.yahoo.com/markets/stocks/articles/jefferies-upgrades-first-advantage-buy-121802608.html>"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "MOVER 2026-12-18 CLF +5.12% vs prior close, +5.89% vs open (last 11.5000 at 2026-12-18 11:31 ET; signal_log 2026-12-16 upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-18 08:31 ET: Cleveland-Cliffs Amends, Extends Asset-Based Lending Credit Facility Until December 2031 <https://finance.yahoo.com/markets/stocks/articles/cleveland-cliffs-amends-extends-asset-133101272.html> || Business Wire 12-18 08:00 ET: Cleveland-Cliffs Announces Amendment and Extension of Asset-Based Lending Credit Facility <https://finance.yahoo.com/markets/stocks/articles/cleveland-cliffs-announces-amendment-extension-130000123.html> || Zacks 12-17 16:50 ET: Here's Why Cleveland-Cliffs (CLF) Gained But Lagged the Market Today <https://finance.yahoo.com/markets/stocks/articles/heres-why-cleveland-cliffs-clf-215002332.html>"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "MOVER 2026-12-18 WDC -5.74% vs prior close, -3.87% vs open (last 358.2000 at 2026-12-18 11:31 ET; signal_log 2026-12-18 sympathy_watch) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "MOVER 2026-12-18 ACN +6.25% vs prior close, +3.81% vs open (last 227.3500 at 2026-12-18 11:31 ET; held (daytrade); signal_log 2026-12-17 earnings_beat; signal_log 2026-12-18 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-18 11:15 ET: Accenture's AI, Cybersecurity Spending May Crowd Out Other Services Spend, Morgan Stanley Says <https://finance.yahoo.com/technology/ai/articles/accenture-apos-ai-cybersecurity-spending-161504431.html> || MT Newswires 12-18 10:52 ET: Accenture Posts Solid Fiscal Q1 Results, Reiterates Fiscal 2027 Outlook Ex-FX, RBC Says <https://finance.yahoo.com/markets/stocks/articles/accenture-posts-solid-fiscal-q1-155203628.html> || MT Newswires 12-18 10:08 ET: Mizuho Adjusts Price Target on Accenture to $254 From $257 <https://finance.yahoo.com/markets/stocks/articles/mizuho-adjusts-price-target-accenture-150859948.html>"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "MOVER 2026-12-18 PRAX -6.61% vs prior close, -5.99% vs open (last 337.6600 at 2026-12-18 11:31 ET; signal_log 2026-12-16 regulatory) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "MOVER 2026-12-18 DRI +6.98% vs prior close, +0.35% vs open (last 247.6600 at 2026-12-18 11:31 ET; signal_log 2026-12-18 earnings_mixed_guide_raise) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investor's Business Daily 12-18 11:22 ET: Darden Extends Breakout On Q2 Results, Outlook, Uber Partnership <https://finance.yahoo.com/m/b7bbb007-c41c-3c20-a9fd-de343d99e97b/darden-extends-breakout-on-q2.html> || Yahoo Finance 12-18 11:21 ET: Darden Restaurants stock soars to a record high as Olive Garden partners with Uber Eats <https://finance.yahoo.com/markets/stocks/article/darden-restaurants-stock-soars-to-a-record-high-as-olive-garden-partners-with-uber-eats-162154971.html> || Yahoo Finance 12-18 11:10 ET: Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings <https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html>"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "MOVER 2026-12-18 KMX +8.26% vs prior close, +4.17% vs open (last 60.9400 at 2026-12-18 11:31 ET; signal_log 2026-12-17 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investor's Business Daily 12-18 10:58 ET: CarMax Stock Taunts The Bulls, Soars Again On Blowout Earnings <https://finance.yahoo.com/m/16a82376-1747-383d-969b-7c031b00ce06/carmax-stock-taunts-the.html> || The Fly 12-18 09:38 ET: Wayfair upgraded, Hasbro downgraded: Wall Street's top analyst calls <https://finance.yahoo.com/markets/stocks/articles/wayfair-upgraded-hasbro-downgraded-wall-143806077.html> || Zacks 12-18 09:14 ET: Company News for Dec 18, 2026 <https://finance.yahoo.com/markets/stocks/articles/company-news-dec-18-2026-141400551.html>"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "MOVER 2026-12-18 MU -8.77% vs prior close, -1.68% vs open (last 784.3800 at 2026-12-18 11:31 ET; held (momentum); signal_log 2026-12-18 earnings_beat_selloff; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 12-18 11:10 ET: Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings <https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html> || MT Newswires 12-18 10:59 ET: Micron Technology Seen With 'Strong' 2027 Growth Due to Data Center Demand, Morgan Stanley Says <https://finance.yahoo.com/technology/articles/micron-technology-seen-apos-strong-155907661.html> || Proactive 12-18 10:57 ET: Micron slides as investors weigh AI memory boom against NAND softness and rising costs <https://finance.yahoo.com/technology/ai/articles/micron-slides-investors-weigh-ai-155700829.html>"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "MOVER 2026-12-18 SNDK -9.11% vs prior close, -1.60% vs open (last 87.7550 at 2026-12-18 11:31 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "MOVER 2026-12-18 BB +12.54% vs prior close, +15.39% vs open (last 13.1780 at 2026-12-18 11:31 ET; signal_log 2026-12-18 earnings_beat_soft_guide) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investor's Business Daily 12-18 10:46 ET: Stock Market Today: Dow Jumps 500 Points, Led By Cisco; Fortinet Scores Breakout (Live Coverage) <https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html> || MT Newswires 12-18 10:40 ET: S&P/TSX Composite Index Jumps in Mid-Morning Trade, Led by Information Technology And Energy Shares <https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-jumps-154011989.html> || Barrons.com 12-18 10:38 ET: BlackBerry Stock Is Rallying and It\u2019s All Thanks to Cars <https://finance.yahoo.com/m/36a0e4f5-0005-3ff9-88ed-2faa4b207b79/blackberry-stock-is-rallying.html>"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "--- movers run 2026-12-18 11:31 ET"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "PAPER TRADE 2026-12-18 | sleeve daytrade | BUY 0.574467 SPY @ $726.9333 (quote $726.5700 at 2026-12-18 11:31 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $417.60, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "PAPER TRADE 2026-12-18 | sleeve daytrade | SELL 0.854383 WAT @ $488.7722 (quote $489.0167 at 2026-12-18 10:35 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $417.60, fee $0.00 (0.00%) | beta 0.8 | DX TARGET (5-min bar target: 5-min bar 10:35 ET high 489.0200 crossed target 489.0167) [one_filter; waived two_source]"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "--- intraday run 2026-12-18 11:31 ET"
+  },
+  {
+   "date": "2026-12-18",
    "text": "PAPER TRADE 2026-12-18 | sleeve daytrade | BUY 4.051070 VIK @ $98.7393 (quote $98.6900 at 2026-12-18 10:39 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.1 | DX v0.5.11 sympathy (waived: sympathy_readthrough) | DX2 sympathy_up via CCL (+7.12% vs pc on Q4 FY26 & record FY26 rev 27.7B, outperformed guidance); VIK +2.28% (ratio 0.32 < 0.50), above open 97.36 and VWAP 98.48; RCL/NCLH already >50% extended; options chain illiquid so stock entry; Sonnet synthesis SUPPORT | sources: PRNewswire (pub 09:15 ET): https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html"
   },
   {
@@ -15786,90 +15862,6 @@
   {
    "date": "2026-12-17",
    "text": "WATCH no new candidates: Yahoo day_losers 12:33 ET shows no new >=5% shock (GRAL/FA held; JBS -4.9%, CAR -4.9% below threshold); chip rally broad (SMH +7.0%), no sympathy laggard setup; Signals paused"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "DX time stops VRSK (206.23) and FLEX (85.86) due today: handled by the close run (no change)"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "HOLD 5-day fiv-FA-2026-12-15 FA: 19.95 (-6.3% vs pc, ~-5.1% vs entry 21.02), new low 19.85 @11:00; stop 18.92 not hit; still no company news (Yahoo RSS 12:33)"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "HOLD DX dx-DG-2026-12-17 DG: last 140.00 (+1.9% vs fill 137.33) > VWAP 138.61; hi 140.43; stop 132.69 / target 144.28 not hit"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "HOLD DX day-GRAL-2026-12-17 GRAL: last 91.81 (+0.4% vs fill 91.47) back above 90.50 invalidation and $91 deal price; low still 89.81 @11:20 (no new low); VWAP 93.93; no new news; stop 86.89 / target 98.33 / exit-by 12-18 unchanged"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "--- hourly decisions 2026-12-17 12:34 ET"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 FDS +1.07% vs prior close, -6.65% vs open (last 305.7500 at 2026-12-17 12:31 ET; signal_log 2026-12-17 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 LEN -1.87% vs prior close, +6.13% vs open (last 68.6200 at 2026-12-17 12:31 ET; signal_log 2026-12-17 earnings/guidance) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 ACN -2.83% vs prior close, -5.49% vs open (last 214.6400 at 2026-12-17 12:31 ET; signal_log 2026-12-17 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 12-17 12:25 ET: Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing <https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html> || MT Newswires 12-17 12:20 ET: Accenture Trims Fiscal 2027 Earnings Outlook, Guides Second-Quarter Revenue Below Estimates <https://finance.yahoo.com/markets/stocks/articles/accenture-trims-fiscal-2027-earnings-172052033.html> || MT Newswires 12-17 11:44 ET: Wells Fargo Adjusts Accenture Price Target to $243 From $252 <https://finance.yahoo.com/markets/stocks/articles/wells-fargo-adjusts-accenture-price-164420966.html>"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 FLEX +5.23% vs prior close, +0.67% vs open (last 85.7750 at 2026-12-17 12:31 ET; held (daytrade); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 STM +5.43% vs prior close, +1.18% vs open (last 46.2200 at 2026-12-17 12:31 ET; signal_log 2026-12-16 product) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 DINO +5.50% vs prior close, +4.15% vs open (last 86.1850 at 2026-12-17 12:31 ET; held (fiveday); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 AVGO +5.94% vs prior close, +3.29% vs open (last 382.0900 at 2026-12-17 12:31 ET; signal_log 2026-12-17 sympathy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-17 12:20 ET: Broadcom vs. Dell Technologies: WhichTech Giant Is Seeing More Revenue Growth from AI? <https://finance.yahoo.com/technology/ai/articles/broadcom-vs-dell-technologies-whichtech-172002758.html> || Investing.com 12-17 11:57 ET: Broadcom cuts 122 jobs at Palo Alto headquarters, state filing shows <https://finance.yahoo.com/markets/stocks/articles/broadcom-cuts-122-jobs-palo-165719228.html> || Yahoo Finance 12-17 11:49 ET: Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings <https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html>"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 SNDK +6.05% vs prior close, +1.51% vs open (last 97.5800 at 2026-12-17 12:31 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 ORCL +6.08% vs prior close, +2.06% vs open (last 119.2580 at 2026-12-17 12:31 ET; signal_log 2026-12-15 earnings_beat) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 FA -6.30% vs prior close, -3.04% vs open (last 19.9450 at 2026-12-17 12:31 ET; held (fiveday); signal_log 2026-12-15 analyst_upgrade; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 HPE +6.61% vs prior close, +2.54% vs open (last 47.2900 at 2026-12-17 12:31 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 GRAL -7.71% vs prior close, -10.24% vs open (last 91.6700 at 2026-12-17 12:31 ET; held (daytrade); signal_log 2026-12-17 offering_shock; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 DELL +8.24% vs prior close, +3.41% vs open (last 349.2800 at 2026-12-17 12:31 ET; held (momentum); signal_log 2026-12-11 news_negative; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-17 12:20 ET: Broadcom vs. Dell Technologies: WhichTech Giant Is Seeing More Revenue Growth from AI? <https://finance.yahoo.com/technology/ai/articles/broadcom-vs-dell-technologies-whichtech-172002758.html> || GuruFocus.com 12-17 11:30 ET: Nvidia, AMD and Dell Lead Broad Market Rally as Nasdaq Climbs 3% <https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-dell-lead-broad-163058354.html> || TIKR 12-17 10:31 ET: Super Micro Soars 7%, Dell Up 7% as Anthropic Eyes $17 Billion for Nvidia Chips <https://finance.yahoo.com/markets/stocks/articles/super-micro-soars-7-dell-153125167.html>"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 CE +8.64% vs prior close, +4.81% vs open (last 44.3150 at 2026-12-17 12:31 ET; signal_log 2026-12-14 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-17 11:11 ET: Celanese's Deleveraging Prospects Supported by Pricing, Cost Savings, RBC Says <https://finance.yahoo.com/markets/stocks/articles/celanese-apos-deleveraging-prospects-supported-161136707.html> || MT Newswires 12-17 09:40 ET: UBS Adjusts Celanese Price Target to $79 From $76, Maintains Buy Rating <https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-celanese-price-target-144037624.html> || MT Newswires 12-17 06:25 ET: RBC Upgrades Celanese to Outperform From Sector Perform, Raises Price Target to $55 From $52 <https://finance.yahoo.com/markets/stocks/articles/rbc-upgrades-celanese-outperform-sector-112525596.html>"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 STX +8.83% vs prior close, +2.01% vs open (last 617.6850 at 2026-12-17 12:31 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "MOVER 2026-12-17 CRWV +8.86% vs prior close, +2.75% vs open (last 51.3400 at 2026-12-17 12:31 ET; signal_log 2026-12-15 sympathy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 12-17 10:35 ET: CoreWeave Soars 9%, Nebius Up 10% on Anthropic\u2019s $17 Billion Nvidia Chip Hunt <https://finance.yahoo.com/markets/stocks/articles/coreweave-soars-9-nebius-10-153541401.html> || TIKR 12-17 10:25 ET: IREN Soars 10% as Neoclouds Rally and First Managed Cluster Goes Live: \u201cA Substantial Proof Point\u201d <https://finance.yahoo.com/markets/stocks/articles/iren-soars-10-neoclouds-rally-152510171.html> || Trefis 12-17 10:18 ET: CoreWeave Joined QQQ At $118 In June. The Fund Must Sell It Around $47 On Friday <https://finance.yahoo.com/markets/stocks/articles/coreweave-joined-qqq-118-june-131543385.html>"
   }
  ],
  "latest_reflection": {
