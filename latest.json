@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-22T14:41:28-05:00",
+ "generated_at": "2026-12-22T15:29:45-05:00",
  "as_of_date": "2026-12-21",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -9035,6 +9035,16 @@
    "dollars": 502.94,
    "shares": null,
    "reason": "5-DAY v0.5.17 analyst_upgrade | StoneX upgraded Bank of Hawaii Hold->Buy PT 8 (+19.3% upside); two sources (MarketBeat, Benzinga); intraday +1.98% vs prior close, no recent negative news (KBW downgrade was Oct 29) | sources: StoneX Hold->Buy PT 8 (MarketBeat 2026-12-22; Benzinga 2026-12-22) | found 2026-12-22 14:36:00-05:00"
+  },
+  {
+   "trade_date": "2026-12-23",
+   "fill_at": "open",
+   "sleeve": "fiveday",
+   "ticker": "FHB",
+   "side": "buy",
+   "dollars": 502.94,
+   "shares": null,
+   "reason": "5-DAY v0.5.17 analyst_upgrade | StoneX upgraded First Hawaiian (FHB) Hold->Buy with 6 PT (~23% upside); .58B regional bank, 2.34M vol, no negative news | sources: StoneX Hold->Buy PT 6 (MarketBeat 2026-12-22; Benzinga 2026-12-22) | found 2026-12-22 15:28 ET"
   }
  ],
  "skips": [
@@ -9840,6 +9850,27 @@
   }
  ],
  "signals": [
+  {
+   "date": "2026-12-22",
+   "ticker": "FHB",
+   "signal_type": "analyst_upgrade",
+   "source": "StoneX Hold->Buy PT $26 (MarketBeat 12-22; Benzinga 12-22)",
+   "sources": [
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/analyst-first-hawaiian-nasdaq-fhb-stock-bumped-up-to-buy-by-stonex-2026-12-22/"
+    }
+   ],
+   "description": "15:28 ET: StoneX upgraded First Hawaiian (FHB) Hold->Buy PT $26 (+23.3% upside); $2.58B regional bank, 2.34M vol; 5-day QUEUED 2026-12-23-open-fiveday-buy-FHB $502.94.",
+   "sentiment": "positive",
+   "prior_close": 21.09,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-22 15:28:00-05:00"
+  },
   {
    "date": "2026-12-22",
    "ticker": "BOH",
@@ -10858,27 +10889,6 @@
    "ret_20d": null,
    "beta60": 0.73,
    "corr60": 0.51,
-   "beta_asof": "2026-12-14",
-   "found_at": "2026-12-16 05:57 ET"
-  },
-  {
-   "date": "2026-12-16",
-   "ticker": "NDSN",
-   "signal_type": "earnings",
-   "source": "Nordson PR (Business Wire 12-15 16:30 ET); AP/Zacks 16:52 ET; Investing.com 17:42 ET; Benzinga 05:00 ET (3+ orgs)",
-   "sources": [
-    {
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-beats-q4-estimates-stock-224208827.html"
-    }
-   ],
-   "description": "6AM: Q4 adj EPS 3.52 vs 3.46, rev 848M vs 828.6M; FY27 rev guide mid 3.305B vs 3.218B cons; Q1 EPS guide 2.65-2.85 vs 2.61; backlog +36%. pc < 50d (-1.9%); PM +2.48% (Benzinga 05:00) -> DX1 (waived ma50) + 5-day",
-   "sentiment": "positive",
-   "prior_close": 319.09,
-   "ret_1d": 0.02,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 1.11,
-   "corr60": 0.82,
    "beta_asof": "2026-12-14",
    "found_at": "2026-12-16 05:57 ET"
   }
@@ -15628,6 +15638,46 @@
  "alerts": [
   {
    "date": "2026-12-22",
+   "text": "PAPER ORDER 2026-12-23 (fills at today's open) | sleeve fiveday | BUY FHB $502.94 | reason: 5-DAY v0.5.17 analyst_upgrade | StoneX upgraded First Hawaiian (FHB) Hold->Buy with 6 PT (~23% upside); .58B regional bank, 2.34M vol, no negative news | sources: StoneX Hold->Buy PT 6 (MarketBeat 2026-12-22; Benzinga 2026-12-22) | found 2026-12-22 15:28 ET"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "--- fiveday enter run 2026-12-22 15:28 ET"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "MOVER 2026-12-22 WDC -5.14% vs prior close, -1.09% vs open (last 347.6000 at 2026-12-22 15:25 ET; signal_log 2026-12-18 sympathy_watch) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Trefis 12-22 12:53 ET: Micron Stock Has One Thing Left To Prove <https://finance.yahoo.com/markets/stocks/articles/micron-stock-one-thing-left-175317576.html> || Yahoo Finance 12-22 12:51 ET: Nvidia stock sinks as S&P cuts chip giant's credit rating <https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html> || 24/7 Wall St. 12-22 12:33 ET: Ray Dalio\u2019s Old Fund Added 24% More Western Digital. The Stock Has Doubled This Year and the Bull Case Says $625 <https://finance.yahoo.com/markets/stocks/articles/ray-dalio-old-fund-added-173300072.html>"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "MOVER 2026-12-22 GRAL -5.79% vs prior close, -4.59% vs open (last 86.3450 at 2026-12-22 15:25 ET; signal_log 2026-12-17 offering_shock) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: PR Newswire 12-17 16:02 ET: GRAIL to Present at the J.P. Morgan 2027 Healthcare Conference <https://finance.yahoo.com/healthcare/articles/grail-present-j-p-morgan-210200325.html> || MT Newswires 12-17 12:00 ET: Grail's Galleri Approval Offset by Lowered Guidance, RBC Says <https://finance.yahoo.com/healthcare/articles/grail-apos-galleri-approval-offset-170039011.html> || MT Newswires 12-17 09:15 ET: Sector Update: Healthcare Stocks Higher Pre-Bell Thursday <https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-higher-pre-141552414.html>"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "MOVER 2026-12-22 KMPR +6.18% vs prior close, +1.58% vs open (last 29.3260 at 2026-12-22 15:25 ET; held (fiveday); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-22 14:39 ET: Kemper Shares Rise After Raymond James Upgrade <https://finance.yahoo.com/markets/stocks/articles/kemper-shares-rise-raymond-james-193949527.html> || The Fly 12-22 09:37 ET: Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls <https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-affirm-upgraded-wall-134559486.html> || Investing.com 12-22 08:13 ET: Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook <https://finance.yahoo.com/markets/stocks/articles/raymond-james-lifts-hartford-kemper-131317795.html>"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "MOVER 2026-12-22 SNDK -6.82% vs prior close, +0.39% vs open (last 85.5900 at 2026-12-22 15:25 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GuruFocus.com 12-22 14:28 ET: Sandisk's $88.9 Billion Backlog Is 91% of Its Entire Market Value <https://finance.yahoo.com/markets/stocks/articles/sandisks-88-9-billion-backlog-192803053.html> || 24/7 Wall St. 12-22 13:02 ET: The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn\u2019t an AI Stock <https://finance.yahoo.com/markets/stocks/articles/best-stock-p-500-733-180255925.html> || TIKR 12-22 12:55 ET: Sandisk Sinks 7% on Chip Export Bill: Mast Calls It \u201cThe Most Comprehensive Package\u201d <https://finance.yahoo.com/markets/stocks/articles/sandisk-sinks-7-chip-export-175533844.html>"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "MOVER 2026-12-22 AMD -6.97% vs prior close, -1.99% vs open (last 469.7400 at 2026-12-22 15:25 ET; held (daytrade); held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 12-22 14:37 ET: 2026 laid bare the race between the US and China for AI dominance <https://finance.yahoo.com/markets/article/2026-laid-bare-the-race-between-the-us-and-china-for-ai-dominance-193731617.html> || Trefis 12-22 14:17 ET: Is Nvidia Stock A Buy Right Now? <https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-buy-now-191708921.html> || Business Wire 12-22 14:12 ET: Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero <https://finance.yahoo.com/technology/ai/articles/infinity-unveils-ignition-first-universal-191200964.html>"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "MOVER 2026-12-22 MRVL -8.61% vs prior close, -2.84% vs open (last 159.8400 at 2026-12-22 15:25 ET; held (daytrade); signal_log 2026-12-22 bounce_watch; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Trefis 12-22 14:50 ET: Your SPY Holds About $540 Per $10,000 In Nvidia <https://finance.yahoo.com/markets/stocks/articles/spy-holds-540-per-10-195005295.html> || GuruFocus.com 12-22 14:43 ET: Marvell Forecasts $3.9 Billion in Quarterly Revenue as Stock Falls 8.5% <https://finance.yahoo.com/markets/stocks/articles/marvell-forecasts-3-9-billion-194326582.html> || TIKR 12-22 14:41 ET: Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump <https://finance.yahoo.com/markets/stocks/articles/lumentum-sinks-8-marvell-congress-194103906.html>"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "MOVER 2026-12-22 LITE -8.88% vs prior close, -2.54% vs open (last 627.6200 at 2026-12-22 15:25 ET; held (momentum); signal_log 2026-12-22 bounce_watch; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 12-22 14:41 ET: Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump <https://finance.yahoo.com/markets/stocks/articles/lumentum-sinks-8-marvell-congress-194103906.html> || GuruFocus.com 12-22 14:32 ET: Lumentum Stock Trades 13% Below What Marvell's Offer Is Worth <https://finance.yahoo.com/markets/stocks/articles/lumentum-stock-trades-13-below-193247634.html> || 24/7 Wall St. 12-22 13:53 ET: CFO Stefan Murry Sold About $147,000 of Applied Optoelectronics Stock This Month. Today It\u2019s Sinking 10% as China Chip Curbs Hit Optical Stocks <https://finance.yahoo.com/markets/stocks/articles/cfo-stefan-murry-sold-147-185327114.html>"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "--- movers run 2026-12-22 15:25 ET"
+  },
+  {
+   "date": "2026-12-22",
    "text": "DX REJECTED BOH (one_filter): fails ['two_source', 'ma50']; DX allows exactly one waived filter (ma50)"
   },
   {
@@ -16185,46 +16235,6 @@
   {
    "date": "2026-12-21",
    "text": "--- movers run 2026-12-21 12:34 ET"
-  },
-  {
-   "date": "2026-12-21",
-   "text": "MOVER 2026-12-21 CRWV -2.05% vs prior close, -5.11% vs open (last 54.3700 at 2026-12-21 11:26 ET; signal_log 2026-12-15 sympathy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: GuruFocus.com 12-21 10:38 ET: Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses <https://finance.yahoo.com/technology/ai/articles/dan-niles-dumps-nvidia-stock-153806580.html> || 24/7 Wall St. 12-21 09:37 ET: SpaceX Stock Fell 22% in Its First Month in the Nasdaq-100. Now It\u2019s Anthropic\u2019s Turn <https://finance.yahoo.com/markets/stocks/articles/spacex-stock-fell-22-first-143702388.html>"
-  },
-  {
-   "date": "2026-12-21",
-   "text": "MOVER 2026-12-21 PS +6.85% vs prior close, +0.65% vs open (last 37.1000 at 2026-12-21 11:26 ET; signal_log 2026-12-21 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-21 09:52 ET: Bill Ackman Is Headed for His Worst Year in a Decade <https://finance.yahoo.com/markets/stocks/articles/bill-ackman-headed-worst-decade-145256374.html> || The Fly 12-21 09:33 ET: Nike downgraded, Dollar General upgraded: Wall Street's top analyst calls <https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html> || MT Newswires 12-21 07:01 ET: Citigroup Upgrades Pershing Square to Buy From Sell, Price Target is $45 <https://finance.yahoo.com/markets/stocks/articles/citigroup-upgrades-pershing-square-buy-120134367.html>"
-  },
-  {
-   "date": "2026-12-21",
-   "text": "MOVER 2026-12-21 PRAX +9.22% vs prior close, +8.59% vs open (last 343.1500 at 2026-12-21 11:26 ET; signal_log 2026-12-16 regulatory) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-21 10:57 ET: Praxis Precision Medicines Provides Additional Details on FDA Feedback for Relutrigine Application <https://finance.yahoo.com/healthcare/articles/praxis-precision-medicines-provides-additional-155724891.html> || Stocktwits 12-21 06:56 ET: FDA Decision Watch: Mineralys Eyes First Drug Approval, Gilead\u2019s Cancer Therapy Faces Key Test, Viatris Awaits Pain Treatment Verdict <https://finance.yahoo.com/healthcare/articles/fda-decision-watch-mineralys-eyes-115600395.html> || TipRanks 12-18 17:21 ET: 3 Trending Stocks Analysts Are Watching Today, December 18 <https://finance.yahoo.com/markets/stocks/articles/3-trending-stocks-analysts-watching-222115264.html>"
-  },
-  {
-   "date": "2026-12-21",
-   "text": "--- movers run 2026-12-21 11:26 ET"
-  },
-  {
-   "date": "2026-12-21",
-   "text": "EXTENDED sig-PDD-2026-11-20 (PDD) at $88.09 (2026-12-21 10:37 ET): price > 50-day avg 83.0188; trail stop 82.3680 (10% below high close 91.5200, never below the -8% stop 80.0947); no time exit. reason: day-20: price 88.14 above 50-day avg 83.15 (Yahoo daily closes, 10:37 ET); no thesis-breaking news found (Yahoo news feed down; web search showed none)"
-  },
-  {
-   "date": "2026-12-21",
-   "text": "--- extend run 2026-12-21 10:37 ET"
-  },
-  {
-   "date": "2026-12-21",
-   "text": "MOVER 2026-12-21 CRWV -3.03% vs prior close, -6.05% vs open (last 53.8300 at 2026-12-21 10:37 ET; signal_log 2026-12-15 sympathy) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-21 09:37 ET: SpaceX Stock Fell 22% in Its First Month in the Nasdaq-100. Now It\u2019s Anthropic\u2019s Turn <https://finance.yahoo.com/markets/stocks/articles/spacex-stock-fell-22-first-143702388.html> || 24/7 Wall St. 12-21 09:24 ET: \u2018Big Short\u2019 Investor Steve Eisman Says CoreWeave Could Go Bankrupt and Sketched a $100 Million Bet Against Its Debt. CRWV Still Soared 36% Last Week <https://finance.yahoo.com/markets/stocks/articles/big-short-investor-steve-eisman-142414375.html>"
-  },
-  {
-   "date": "2026-12-21",
-   "text": "MOVER 2026-12-21 PS +6.51% vs prior close, +0.33% vs open (last 36.9800 at 2026-12-21 10:37 ET; signal_log 2026-12-21 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-21 09:52 ET: Bill Ackman Is Headed for His Worst Year in a Decade <https://finance.yahoo.com/markets/stocks/articles/bill-ackman-headed-worst-decade-145256374.html> || The Fly 12-21 09:33 ET: Nike downgraded, Dollar General upgraded: Wall Street's top analyst calls <https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html> || MT Newswires 12-21 07:01 ET: Citigroup Upgrades Pershing Square to Buy From Sell, Price Target is $45 <https://finance.yahoo.com/markets/stocks/articles/citigroup-upgrades-pershing-square-buy-120134367.html>"
-  },
-  {
-   "date": "2026-12-21",
-   "text": "MOVER 2026-12-21 PRAX +10.14% vs prior close, +9.51% vs open (last 346.0600 at 2026-12-21 10:36 ET; signal_log 2026-12-16 regulatory) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Stocktwits 12-21 06:56 ET: FDA Decision Watch: Mineralys Eyes First Drug Approval, Gilead\u2019s Cancer Therapy Faces Key Test, Viatris Awaits Pain Treatment Verdict <https://finance.yahoo.com/healthcare/articles/fda-decision-watch-mineralys-eyes-115600395.html> || TipRanks 12-18 17:21 ET: 3 Trending Stocks Analysts Are Watching Today, December 18 <https://finance.yahoo.com/markets/stocks/articles/3-trending-stocks-analysts-watching-222115264.html> || MT Newswires 12-18 15:55 ET: Sector Update: Healthcare Stocks Rise Late Afternoon <https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-rise-afternoon-205544382.html>"
-  },
-  {
-   "date": "2026-12-21",
-   "text": "--- movers run 2026-12-21 10:37 ET"
   }
  ],
  "latest_reflection": {
