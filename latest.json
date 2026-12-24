@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-24T10:36:13-05:00",
+ "generated_at": "2026-12-24T11:37:18-05:00",
  "as_of_date": "2026-12-23",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -2291,7 +2291,7 @@
    "cap": "waived (owner-directed assessment size; not a promotion)",
    "parked": false,
    "pre_deposit_close": null,
-   "open_positions": 6,
+   "open_positions": 7,
    "realized_pnl": -180.85,
    "base_weight": 0.0,
    "experimental": true,
@@ -2689,11 +2689,11 @@
    "is_idle_cash_in_spy": true,
    "entry_date": "2026-11-11",
    "entry_time_et": "2026-11-11 16:00 ET (official close; post-close contribution sweep)",
-   "shares": 11.558365,
+   "shares": 11.287982,
    "entry_price": 711.2592,
    "last_price": 734.44,
-   "cost_basis": 8220.99,
-   "market_value": 8488.93,
+   "cost_basis": 8028.68,
+   "market_value": 8290.35,
    "unrealized_pnl": 276.08,
    "pnl_pct": 3.207,
    "stop_price": null,
@@ -3855,6 +3855,31 @@
    "reason": "DX v0.5.11 one_filter (waived: two_source) | DX1_one_filter (waiving two_source: single-broker Erste Group Hold->Buy upgrade on 2026-12-23 citing $100B rev target / FY27 EPS $3.71 alongside Starship double-catch). Passes ma50 (pc $154.91 vs 50d $141.52, +9.5%) and <=3% gap (CNBC PM $156.65, +1.12% at 05:49 ET). Queued per v0.5.17/v0.5.24 qualifying-setup rule; Claude 6-role debate cautioned on 5-day overlap & 3.5h holiday session. | sources: Erste Group Hold->Buy (Markets Daily 2026-12-23; syndicated TradingView/TipRanks): https://www.themarketsdaily.com/2026/12/23/erste-group-bank-upgrades-spacex-nasdaqspcx-to-buy.html",
    "beta60": 1.48,
    "corr60": 0.54
+  },
+  {
+   "ticker": "BTI",
+   "sleeve": "daytrade",
+   "lot_id": "day-BTI-2026-12-24",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-24",
+   "entry_time_et": "2026-12-24 11:35 ET",
+   "shares": 3.401107,
+   "entry_price": 58.8044,
+   "last_price": 58.775,
+   "cost_basis": 200.0,
+   "market_value": 199.9,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 57.6283,
+   "target_price": 60.5685,
+   "exit_by_date": "2026-12-28",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+   "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | DX2_sympathy small_watch (trigger_not_confirmed): 6am watch name; leader IMB.L +4.87% vs PC on GBP 30.2B cash takeover (London close); BTI +0.96% vs PC 58.22, above VWAP 58.64 and at HOD 58.795 since 11:30, reaction ratio ~0.20 < 0.50; still ~1.2% below 50d 59.49 watch target and low RVOL ~0.34; no negative BTI news | sources: Imperial Brands board minded to recommend GBP 40/sh (GBP 30.2B) cash offer from Altria & Japan Tobacco (Guardian 2026-12-24): https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+   "beta60": 0.07,
+   "corr60": 0.06
   }
  ],
  "closed_trades": [
@@ -7465,6 +7490,38 @@
  "recent_fills": [
   {
    "date": "2026-12-24",
+   "time_et": "2026-12-24 11:35 ET",
+   "sleeve": "daytrade",
+   "ticker": "BTI",
+   "side": "buy",
+   "shares": 3.401107,
+   "quote_price": 58.775,
+   "fill_price": 58.8044,
+   "notional": 200.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | DX2_sympathy small_watch (trigger_not_confirmed): 6am watch name; leader IMB.L +4.87% vs PC on GBP 30.2B cash takeover (London close); BTI +0.96% vs PC 58.22, above VWAP 58.64 and at HOD 58.795 since 11:30, reaction ratio ~0.20 < 0.50; still ~1.2% below 50d 59.49 watch target and low RVOL ~0.34; no negative BTI news | sources: Imperial Brands board minded to recommend GBP 40/sh (GBP 30.2B) cash offer from Altria & Japan Tobacco (Guardian 2026-12-24): https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+   "beta60": 0.07,
+   "corr60": 0.06
+  },
+  {
+   "date": "2026-12-24",
+   "time_et": "2026-12-24 11:35 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.270383,
+   "quote_price": 740.06,
+   "fill_price": 739.69,
+   "notional": 200.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "fund BTI from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-24",
    "time_et": "2026-12-24 09:30 ET (official open)",
    "sleeve": "daytrade",
    "ticker": "SPCX",
@@ -9030,38 +9087,6 @@
    "reason": "5-DAY time exit (close of session 5) [analyst_upgrade]",
    "beta60": -0.04,
    "corr60": -0.03
-  },
-  {
-   "date": "2026-12-21",
-   "time_et": "2026-12-21 16:00 ET (daily close)",
-   "sleeve": "fiveday",
-   "ticker": "NMIH",
-   "side": "sell",
-   "shares": 13.402575,
-   "quote_price": 37.33,
-   "fill_price": 37.3113,
-   "notional": 500.07,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-21 16:38 ET",
-   "reason": "5-DAY time exit (close of session 5) [analyst_upgrade]",
-   "beta60": -0.06,
-   "corr60": -0.04
-  },
-  {
-   "date": "2026-12-21",
-   "time_et": "2026-12-21 16:00 ET (daily close)",
-   "sleeve": "fiveday",
-   "ticker": "TS",
-   "side": "sell",
-   "shares": 8.724767,
-   "quote_price": 60.64,
-   "fill_price": 60.6097,
-   "notional": 528.81,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-21 16:38 ET",
-   "reason": "5-DAY time exit (close of session 5) [analyst_upgrade]",
-   "beta60": 0.34,
-   "corr60": 0.22
   }
  ],
  "last_fill_date": "2026-12-24",
@@ -10050,6 +10075,27 @@
   }
  ],
  "signals": [
+  {
+   "date": "2026-12-24",
+   "ticker": "BTI",
+   "signal_type": "sympathy_readthrough",
+   "source": "The Guardian (Imperial Brands minded to recommend GBP 30.2B Altria/JT cash offer)",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
+    }
+   ],
+   "description": "11:30AM: DX2_sympathy small_watch entered (trigger_not_confirmed): lot day-BTI-2026-12-24 3.401107 sh @ 58.8044 ($200); leader IMB.L +4.87% vs PC; BTI +0.96% vs PC 58.22, +0.24% vs VWAP 58.64, at HOD, ratio 0.20; below 50d 59.49, RVOL ~0.34; invalidation 58.22",
+   "sentiment": "positive",
+   "prior_close": 58.22,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-24 11:35 ET"
+  },
   {
    "date": "2026-12-23",
    "ticker": "CNK",
@@ -11068,27 +11114,6 @@
    "ret_20d": null,
    "beta60": 1.51,
    "corr60": 0.44,
-   "beta_asof": "2026-12-14",
-   "found_at": "2026-12-16 06:01 ET"
-  },
-  {
-   "date": "2026-12-16",
-   "ticker": "STM",
-   "signal_type": "product",
-   "source": "Benzinga premarket 05:00 ET (single org)",
-   "sources": [
-    {
-     "url": "https://www.benzinga.com/markets/equities/26/12/64194215/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-backs-jensen-huang-amid-china-chip-probe-hei-ndsn-prax-in-focus"
-    }
-   ],
-   "description": "6AM: multi-billion AWS AI laser supply deal + warrants to AWS up to 13.6M sh @40.7966; PM 42.02 +5.2%; -11% vs 50d -> DX2 leader for COHR watch",
-   "sentiment": "positive",
-   "prior_close": 39.96,
-   "ret_1d": 0.097,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 2.54,
-   "corr60": 0.76,
    "beta_asof": "2026-12-14",
    "found_at": "2026-12-16 06:01 ET"
   }
@@ -15838,6 +15863,26 @@
  "alerts": [
   {
    "date": "2026-12-24",
+   "text": "PAPER TRADE 2026-12-24 | sleeve daytrade | BUY 3.401107 BTI @ $58.8044 (quote $58.7750 at 2026-12-24 11:35 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 0.1 | DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | DX2_sympathy small_watch (trigger_not_confirmed): 6am watch name; leader IMB.L +4.87% vs PC on GBP 30.2B cash takeover (London close); BTI +0.96% vs PC 58.22, above VWAP 58.64 and at HOD 58.795 since 11:30, reaction ratio ~0.20 < 0.50; still ~1.2% below 50d 59.49 watch target and low RVOL ~0.34; no negative BTI news | sources: Imperial Brands board minded to recommend GBP 40/sh (GBP 30.2B) cash offer from Altria & Japan Tobacco (Guardian 2026-12-24): https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "PAPER TRADE 2026-12-24 | sleeve daytrade | SELL 0.270383 SPY @ $739.6900 (quote $740.0600 at 2026-12-24 11:35 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.0 | fund BTI from idle SPY"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "--- dx stock run 2026-12-24 11:35 ET"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "MOVER 2026-12-24 MSTR +7.68% vs prior close, +3.59% vs open (last 66.1250 at 2026-12-24 11:32 ET; signal_log 2026-12-23 sympathy_watch) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-24 10:57 ET: Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness\u2014Either Way, I\u2019m In <https://finance.yahoo.com/markets/crypto/articles/buying-strategy-while-bitcoin-bleeds-155708426.html> || Investing.com 12-24 09:14 ET: Bitcoin rally lifts Coinbase, Strategy and Robinhood shares <https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-lifts-coinbase-strategy-141405246.html> || Investing.com 12-24 07:29 ET: MicroStrategy technical levels: key support and resistance amid Bitcoin pressure <https://finance.yahoo.com/markets/stocks/articles/microstrategy-technical-levels-key-support-122952103.html>"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "--- movers run 2026-12-24 11:32 ET"
+  },
+  {
+   "date": "2026-12-24",
    "text": "DX REJECTED option MSTR (up): follower already moved +6.50% vs leader +5.14% (ratio 1.26 >= 0.5): fully reacted, no chase"
   },
   {
@@ -16415,26 +16460,6 @@
   {
    "date": "2026-12-23",
    "text": "PAPER TRADE 2026-12-23 | sleeve fiveday | SELL 0.690714 SPY @ $728.1458 (quote $728.5100 at 2026-12-23 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $502.94, fee $0.00 (0.00%) | beta 1.0 | fund PAYX from idle SPY"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- am run 2026-12-23 10:31 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER ORDER 2026-12-23 (fills at today's open) | sleeve daytrade | BUY AVGO $400.00 | reason: DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter (waived two_source: 1 independent org, Erste Group Hold->Buy pub 06:20 ET, also covered by TipRanks/TheFly). Above 50d SMA ($388.94/$399.79 vs $334.94), PM $385.71 (-0.83%), no company-specific negative news (Tue -2.7% was sector-wide China chip bill). | sources: Erste Group (via Investing.com): https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-on-ai-revenue-surge-93CH-5102140"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- dx stock run 2026-12-23 07:59 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "DX REJECTED AVGO (one_filter): passes every Signals filter: route it to the Signals sleeve, not DX"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- dx stock run 2026-12-23 07:58 ET"
   }
  ],
  "latest_reflection": {
