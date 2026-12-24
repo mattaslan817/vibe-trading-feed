@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-23T16:53:16-05:00",
+ "generated_at": "2026-12-24T10:36:13-05:00",
  "as_of_date": "2026-12-23",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -2291,7 +2291,7 @@
    "cap": "waived (owner-directed assessment size; not a promotion)",
    "parked": false,
    "pre_deposit_close": null,
-   "open_positions": 5,
+   "open_positions": 6,
    "realized_pnl": -180.85,
    "base_weight": 0.0,
    "experimental": true,
@@ -2313,7 +2313,7 @@
    "cap": "waived (owner-directed assessment size; not a promotion)",
    "parked": false,
    "pre_deposit_close": null,
-   "open_positions": 11,
+   "open_positions": 12,
    "realized_pnl": -25.67,
    "base_weight": 0.0,
    "experimental": true,
@@ -2689,11 +2689,11 @@
    "is_idle_cash_in_spy": true,
    "entry_date": "2026-11-11",
    "entry_time_et": "2026-11-11 16:00 ET (official close; post-close contribution sweep)",
-   "shares": 12.101658,
+   "shares": 11.558365,
    "entry_price": 711.2592,
    "last_price": 734.44,
-   "cost_basis": 8607.42,
-   "market_value": 8887.94,
+   "cost_basis": 8220.99,
+   "market_value": 8488.93,
    "unrealized_pnl": 276.08,
    "pnl_pct": 3.207,
    "stop_price": null,
@@ -3439,11 +3439,11 @@
    "is_idle_cash_in_spy": true,
    "entry_date": "2026-12-18",
    "entry_time_et": "2026-12-18 16:00 ET (daily close)",
-   "shares": 6.230024,
+   "shares": 5.547581,
    "entry_price": 729.8645,
    "last_price": 734.44,
-   "cost_basis": 4547.07,
-   "market_value": 4575.58,
+   "cost_basis": 4048.98,
+   "market_value": 4074.37,
    "unrealized_pnl": 26.22,
    "pnl_pct": 0.577,
    "stop_price": null,
@@ -3805,6 +3805,56 @@
    "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | DX2_sympathy small_watch (reviewer_split: S1/S3 unknown-weak, S2 reject on thin holiday vol ~29.5% 5d avg); uncorrelated diversification, above VWAP 38.99 near HOD, lagging DIS +3.5%; low-RVOL tag | sources: Benzinga/MarketBeat: https://www.benzinga.com/trading-ideas/movers/26/12/64386969/disney-stock-moves-higher-as-avengers-doomsday-joins-1-billion-club",
    "beta60": 0.35,
    "corr60": 0.23
+  },
+  {
+   "ticker": "SPCX",
+   "sleeve": "fiveday",
+   "lot_id": "fiv-SPCX-2026-12-24",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-24",
+   "entry_time_et": "2026-12-24 09:30 ET (official open)",
+   "shares": 3.208836,
+   "entry_price": 156.5833,
+   "last_price": 156.505,
+   "cost_basis": 502.45,
+   "market_value": 502.2,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 140.925,
+   "target_price": null,
+   "exit_by_date": "2026-12-31",
+   "report_date": null,
+   "signal_type": "5-day signal v0.5.17",
+   "signal_link": "https://www.themarketsdaily.com/2026/12/23/erste-group-bank-upgrades-spacex-nasdaqspcx-to-buy.html",
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Erste Group upgraded SpaceX (SPCX) Hold->Buy on 2026-12-23 (FY27 EPS est 3.71) alongside first-ever Starship double-catch milestone; confirmed across Markets Daily, Investing.com, Barrons; no negative news, not a merger target | sources: Erste Group (Markets Daily / Investing.com / Barrons): https://www.themarketsdaily.com/2026/12/23/erste-group-bank-upgrades-spacex-nasdaqspcx-to-buy.html | found 2026-12-23 10:34 ET",
+   "beta60": 1.48,
+   "corr60": 0.54
+  },
+  {
+   "ticker": "SPCX",
+   "sleeve": "daytrade",
+   "lot_id": "dx-SPCX-2026-12-24",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-24",
+   "entry_time_et": "2026-12-24 09:30 ET (official open)",
+   "shares": 2.554552,
+   "entry_price": 156.5833,
+   "last_price": 156.505,
+   "cost_basis": 400.0,
+   "market_value": 399.8,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 149.4181,
+   "target_price": 167.331,
+   "exit_by_date": "2027-01-04",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.themarketsdaily.com/2026/12/23/erste-group-bank-upgrades-spacex-nasdaqspcx-to-buy.html",
+   "reason": "DX v0.5.11 one_filter (waived: two_source) | DX1_one_filter (waiving two_source: single-broker Erste Group Hold->Buy upgrade on 2026-12-23 citing $100B rev target / FY27 EPS $3.71 alongside Starship double-catch). Passes ma50 (pc $154.91 vs 50d $141.52, +9.5%) and <=3% gap (CNBC PM $156.65, +1.12% at 05:49 ET). Queued per v0.5.17/v0.5.24 qualifying-setup rule; Claude 6-role debate cautioned on 5-day overlap & 3.5h holiday session. | sources: Erste Group Hold->Buy (Markets Daily 2026-12-23; syndicated TradingView/TipRanks): https://www.themarketsdaily.com/2026/12/23/erste-group-bank-upgrades-spacex-nasdaqspcx-to-buy.html",
+   "beta60": 1.48,
+   "corr60": 0.54
   }
  ],
  "closed_trades": [
@@ -7414,6 +7464,70 @@
  ],
  "recent_fills": [
   {
+   "date": "2026-12-24",
+   "time_et": "2026-12-24 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "SPCX",
+   "side": "buy",
+   "shares": 2.554552,
+   "quote_price": 156.505,
+   "fill_price": 156.5833,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "DX v0.5.11 one_filter (waived: two_source) | DX1_one_filter (waiving two_source: single-broker Erste Group Hold->Buy upgrade on 2026-12-23 citing $100B rev target / FY27 EPS $3.71 alongside Starship double-catch). Passes ma50 (pc $154.91 vs 50d $141.52, +9.5%) and <=3% gap (CNBC PM $156.65, +1.12% at 05:49 ET). Queued per v0.5.17/v0.5.24 qualifying-setup rule; Claude 6-role debate cautioned on 5-day overlap & 3.5h holiday session. | sources: Erste Group Hold->Buy (Markets Daily 2026-12-23; syndicated TradingView/TipRanks): https://www.themarketsdaily.com/2026/12/23/erste-group-bank-upgrades-spacex-nasdaqspcx-to-buy.html",
+   "beta60": 1.48,
+   "corr60": 0.54
+  },
+  {
+   "date": "2026-12-24",
+   "time_et": "2026-12-24 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.543293,
+   "quote_price": 736.62,
+   "fill_price": 736.2517,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund SPCX from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-24",
+   "time_et": "2026-12-24 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "SPCX",
+   "side": "buy",
+   "shares": 3.208836,
+   "quote_price": 156.505,
+   "fill_price": 156.5833,
+   "notional": 502.45,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "5-DAY v0.5.17 analyst_upgrade | Erste Group upgraded SpaceX (SPCX) Hold->Buy on 2026-12-23 (FY27 EPS est 3.71) alongside first-ever Starship double-catch milestone; confirmed across Markets Daily, Investing.com, Barrons; no negative news, not a merger target | sources: Erste Group (Markets Daily / Investing.com / Barrons): https://www.themarketsdaily.com/2026/12/23/erste-group-bank-upgrades-spacex-nasdaqspcx-to-buy.html | found 2026-12-23 10:34 ET",
+   "beta60": 1.48,
+   "corr60": 0.54
+  },
+  {
+   "date": "2026-12-24",
+   "time_et": "2026-12-24 09:30 ET (official open)",
+   "sleeve": "fiveday",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.682443,
+   "quote_price": 736.62,
+   "fill_price": 736.2517,
+   "notional": 502.45,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund SPCX from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
    "date": "2026-12-23",
    "time_et": "2026-12-23 16:00 ET (daily close)",
    "sleeve": "daytrade",
@@ -8948,73 +9062,9 @@
    "reason": "5-DAY time exit (close of session 5) [analyst_upgrade]",
    "beta60": 0.34,
    "corr60": 0.22
-  },
-  {
-   "date": "2026-12-21",
-   "time_et": "2026-12-21 16:00 ET (daily close)",
-   "sleeve": "fiveday",
-   "ticker": "FA",
-   "side": "sell",
-   "shares": 23.379552,
-   "quote_price": 20.9,
-   "fill_price": 20.8895,
-   "notional": 488.39,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-21 16:38 ET",
-   "reason": "5-DAY time exit (close of session 5) [analyst_upgrade]",
-   "beta60": 0.04,
-   "corr60": 0.02
-  },
-  {
-   "date": "2026-12-21",
-   "time_et": "2026-12-21 16:00 ET (daily close)",
-   "sleeve": "fiveday",
-   "ticker": "CMCSA",
-   "side": "sell",
-   "shares": 18.274653,
-   "quote_price": 26.23,
-   "fill_price": 26.2169,
-   "notional": 479.1,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-21 16:38 ET",
-   "reason": "5-DAY time exit (close of session 5) [analyst_upgrade]",
-   "beta60": 0.01,
-   "corr60": 0.01
-  },
-  {
-   "date": "2026-12-21",
-   "time_et": "2026-12-21 16:00 ET (daily close)",
-   "sleeve": "daytrade",
-   "ticker": "SPY",
-   "side": "buy",
-   "shares": 1.799546,
-   "quote_price": 731.48,
-   "fill_price": 731.8457,
-   "notional": 1316.99,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-21 16:38 ET",
-   "reason": "idle sleeve cash held in SPY (v0.5)",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-21",
-   "time_et": "2026-12-21 16:38:06-05:00",
-   "sleeve": "daytrade",
-   "ticker": "CVNA261231C00080000",
-   "side": "option_sell",
-   "shares": 2.0,
-   "quote_price": 2.64,
-   "fill_price": 2.64,
-   "notional": 528.0,
-   "fee": 1.3,
-   "price_source": "Yahoo Finance option_chain via yfinance (delayed snapshot; no greeks) (fetch time; Cboe unavailable)",
-   "reason": "OPTION TIME STOP",
-   "beta60": null,
-   "corr60": null
   }
  ],
- "last_fill_date": "2026-12-23",
+ "last_fill_date": "2026-12-24",
  "pending_orders": [
   {
    "trade_date": "2026-12-02",
@@ -9195,19 +9245,25 @@
    "dollars": 485.46,
    "shares": null,
    "reason": "5-DAY v0.5.17 analyst_upgrade | HSBC upgrades GM to Buy, PT 105. Seen at 6 AM in Benzinga table without firm (not counted); firm now confirmed (TradingView/TheFly, InvestingChannel). pc 80.89 vs 50d 83.49 (-3.1%); PM 81.70 +1.00% (CNBC 07:02 ET) | sources: HSBC Hold->Buy PT 75->105 (TradingView/TheFly 12-16): https://www.tradingview.com/news/tradingview:1b558f2e94f93:0-hsbc-upgrades-general-motors-to-buy-from-hold-raises-price-target-to-105-from-75/ | found 2026-12-16 07:53"
-  },
-  {
-   "trade_date": "2026-12-24",
-   "fill_at": "open",
-   "sleeve": "fiveday",
-   "ticker": "SPCX",
-   "side": "buy",
-   "dollars": 502.45,
-   "shares": null,
-   "reason": "5-DAY v0.5.17 analyst_upgrade | Erste Group upgraded SpaceX (SPCX) Hold->Buy on 2026-12-23 (FY27 EPS est 3.71) alongside first-ever Starship double-catch milestone; confirmed across Markets Daily, Investing.com, Barrons; no negative news, not a merger target | sources: Erste Group (Markets Daily / Investing.com / Barrons): https://www.themarketsdaily.com/2026/12/23/erste-group-bank-upgrades-spacex-nasdaqspcx-to-buy.html | found 2026-12-23 10:34 ET"
   }
  ],
  "skips": [
+  {
+   "date": "2026-12-24",
+   "logged_et": "2026-12-24 10:35 ET",
+   "sleeve": "daytrade",
+   "ticker": "MSTR",
+   "rule": "dx_rejected",
+   "detail": "option: needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
+  },
+  {
+   "date": "2026-12-24",
+   "logged_et": "2026-12-24 05:53 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPCX",
+   "rule": "dx_rejected",
+   "detail": "passes every Signals filter: route it to the Signals sleeve, not DX"
+  },
   {
    "date": "2026-12-23",
    "logged_et": "2026-12-23 14:38 ET",
@@ -9989,22 +10045,6 @@
    "logged_et": "2026-12-11 06:00 ET",
    "sleeve": "fiveday",
    "ticker": "BKR",
-   "rule": "fiveday_rejected",
-   "detail": "no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-11",
-   "logged_et": "2026-12-11 06:00 ET",
-   "sleeve": "fiveday",
-   "ticker": "AFRM",
-   "rule": "fiveday_rejected",
-   "detail": "no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-11",
-   "logged_et": "2026-12-11 06:00 ET",
-   "sleeve": "fiveday",
-   "ticker": "DUOL",
    "rule": "fiveday_rejected",
    "detail": "no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
   }
@@ -15797,6 +15837,74 @@
  ],
  "alerts": [
   {
+   "date": "2026-12-24",
+   "text": "DX REJECTED option MSTR (up): follower already moved +6.50% vs leader +5.14% (ratio 1.26 >= 0.5): fully reacted, no chase"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "--- dx option run 2026-12-24 10:35 ET"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "DX REJECTED option SPCX (up, top_setup): no liquid C contract fits (checked 155): SPCX261224C00065000: open interest 2 < 150, expires in 0 trading day(s) (< 2; no same/next-day expiry), no delta (greeks unavailable); SPCX261224C00070000: open interest 2 < 150, expires in 0 trading day(s) (< 2; no same/next-day expiry), no delta (greeks unavailable); SPCX261224C00075000: open interest 2 < 150, expires in 0 trading day(s) (< 2; no same/next-day expiry), no delta (greeks unavailable); SPCX261224C00080000: open interest 6 < 150, expires in 0 trading day(s) (< 2; no same/next-day expiry), no delta (greeks unavailable) | logged as no-money shadow (over_budget); scored on SPCX's move"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "--- dx option run 2026-12-24 10:35 ET"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "DX REJECTED option MSTR (up): needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "--- dx option run 2026-12-24 10:35 ET"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "MOVER 2026-12-24 MSTR +6.05% vs prior close, +2.02% vs open (last 65.1250 at 2026-12-24 10:31 ET; signal_log 2026-12-23 sympathy_watch) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investing.com 12-24 09:14 ET: Bitcoin rally lifts Coinbase, Strategy and Robinhood shares <https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-lifts-coinbase-strategy-141405246.html> || Investing.com 12-24 07:29 ET: MicroStrategy technical levels: key support and resistance amid Bitcoin pressure <https://finance.yahoo.com/markets/stocks/articles/microstrategy-technical-levels-key-support-122952103.html> || Simply Wall St. 12-24 07:10 ET: Strategy (MSTR) Says Bitcoin Quantum Protections Should Stay Voluntary As Holdings Grow <https://finance.yahoo.com/markets/crypto/articles/strategy-mstr-says-bitcoin-quantum-121029503.html>"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "--- movers run 2026-12-24 10:31 ET"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "PAPER TRADE 2026-12-24 | sleeve daytrade | BUY 2.554552 SPCX @ $156.5833 (quote $156.5050 at 2026-12-24 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.5 | DX v0.5.11 one_filter (waived: two_source) | DX1_one_filter (waiving two_source: single-broker Erste Group Hold->Buy upgrade on 2026-12-23 citing $100B rev target / FY27 EPS $3.71 alongside Starship double-catch). Passes ma50 (pc $154.91 vs 50d $141.52, +9.5%) and <=3% gap (CNBC PM $156.65, +1.12% at 05:49 ET). Queued per v0.5.17/v0.5.24 qualifying-setup rule; Claude 6-role debate cautioned on 5-day overlap & 3.5h holiday session. | sources: Erste Group Hold->Buy (Markets Daily 2026-12-23; syndicated TradingView/TipRanks): https://www.themarketsdaily.com/2026/12/23/erste-group-bank-upgrades-spacex-nasdaqspcx-to-buy.html"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "PAPER TRADE 2026-12-24 | sleeve daytrade | SELL 0.543293 SPY @ $736.2517 (quote $736.6200 at 2026-12-24 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund SPCX from idle SPY"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "PAPER TRADE 2026-12-24 | sleeve fiveday | BUY 3.208836 SPCX @ $156.5833 (quote $156.5050 at 2026-12-24 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $502.45, fee $0.00 (0.00%) | beta 1.5 | 5-DAY v0.5.17 analyst_upgrade | Erste Group upgraded SpaceX (SPCX) Hold->Buy on 2026-12-23 (FY27 EPS est 3.71) alongside first-ever Starship double-catch milestone; confirmed across Markets Daily, Investing.com, Barrons; no negative news, not a merger target | sources: Erste Group (Markets Daily / Investing.com / Barrons): https://www.themarketsdaily.com/2026/12/23/erste-group-bank-upgrades-spacex-nasdaqspcx-to-buy.html | found 2026-12-23 10:34 ET"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "PAPER TRADE 2026-12-24 | sleeve fiveday | SELL 0.682443 SPY @ $736.2517 (quote $736.6200 at 2026-12-24 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $502.45, fee $0.00 (0.00%) | beta 1.0 | fund SPCX from idle SPY"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "--- am run 2026-12-24 10:31 ET"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "PAPER ORDER 2026-12-24 (fills at today's open) | sleeve daytrade | BUY SPCX $400.00 | reason: DX v0.5.11 one_filter (waived: two_source) | DX1_one_filter (waiving two_source: single-broker Erste Group Hold->Buy upgrade on 2026-12-23 citing $100B rev target / FY27 EPS $3.71 alongside Starship double-catch). Passes ma50 (pc $154.91 vs 50d $141.52, +9.5%) and <=3% gap (CNBC PM $156.65, +1.12% at 05:49 ET). Queued per v0.5.17/v0.5.24 qualifying-setup rule; Claude 6-role debate cautioned on 5-day overlap & 3.5h holiday session. | sources: Erste Group Hold->Buy (Markets Daily 2026-12-23; syndicated TradingView/TipRanks): https://www.themarketsdaily.com/2026/12/23/erste-group-bank-upgrades-spacex-nasdaqspcx-to-buy.html"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "--- dx stock run 2026-12-24 05:53 ET"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "DX REJECTED SPCX (one_filter): passes every Signals filter: route it to the Signals sleeve, not DX"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "--- dx stock run 2026-12-24 05:53 ET"
+  },
+  {
    "date": "2026-12-23",
    "text": "PAPER ORDER 2026-12-24 (fills at today's open) | sleeve fiveday | BUY SPCX $502.45 | reason: 5-DAY v0.5.17 analyst_upgrade | Erste Group upgraded SpaceX (SPCX) Hold->Buy on 2026-12-23 (FY27 EPS est 3.71) alongside first-ever Starship double-catch milestone; confirmed across Markets Daily, Investing.com, Barrons; no negative news, not a merger target | sources: Erste Group (Markets Daily / Investing.com / Barrons): https://www.themarketsdaily.com/2026/12/23/erste-group-bank-upgrades-spacex-nasdaqspcx-to-buy.html | found 2026-12-23 10:34 ET"
   },
@@ -16327,78 +16435,10 @@
   {
    "date": "2026-12-23",
    "text": "--- dx stock run 2026-12-23 07:58 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER ORDER 2026-12-23 (fills at today's open) | sleeve fiveday | BUY AVGO $502.55 | reason: 5-DAY v0.5.17 analyst_upgrade | Erste Group (Hans Engel) upgraded AVGO Hold->Buy (pub 06:20 ET) citing Q1 FY27 guide 8.7B (+100% YoY) and 6B AI semi revenue; confirmed on Investing.com & TipRanks/TheFly; PM 85.71 (-0.83% vs 12-22 close 88.94) | sources: Investing.com (Erste Group): https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-on-ai-revenue-surge-93CH-5102140 | found 2026-12-23 07:58 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- fiveday enter run 2026-12-23 07:58 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "DX REJECTED TREX (one_filter): fails ['two_source', 'ma50']; DX allows exactly one waived filter (two_source)"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- dx stock run 2026-12-23 05:55 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "DX REJECTED PAYX (one_filter): fails ['two_source', 'ma50']; DX allows exactly one waived filter (ma50)"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- dx stock run 2026-12-23 05:55 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "DX REJECTED TREX (one_filter): waived_filter must be one of ('two_source', 'ma50', 'gap_up_3pct', 'intraday_ext_5pct')"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- dx stock run 2026-12-23 05:55 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER ORDER 2026-12-23 (fills at today's open) | sleeve fiveday | BUY TREX $502.55 | reason: 5-DAY v0.5.17 analyst_upgrade | Stephens upgraded Trex (TREX) Equal Weight->Overweight, PT raised 0->8 (+32% upside) on strengthened competitive position and positive decking demand checks; 2026-12-22 close 1.55 (+6.18% Tue), above 50d SMA 1.36 (+0.4%); no negative news, not a merger target | sources: Stephens Equal Weight->Overweight PT 68 (TipRanks/TheFly 2026-12-22: https://www.tipranks.com/news/the-fly/trex-company-upgraded-to-overweight-from-equal-weight-at-stephens-thefly-news ; Investing.com: https://www.investing.com/news/analyst-ratings/stephens-upgrades-trex-stock-rating-to-overweight-on-strong-decking-demand-93CH-5101995 ; Markets Daily: https://www.themarketsdaily.com/2026/12/22/trex-nysetrex-upgraded-to-overweight-at-stephens.html) | found 2026-12-23 05:51 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- fiveday enter run 2026-12-23 05:54 ET"
-  },
-  {
-   "date": "2026-12-22",
-   "text": "PAPER ORDER 2026-12-23 (fills at today's open) | sleeve fiveday | BUY FHB $502.94 | reason: 5-DAY v0.5.17 analyst_upgrade | StoneX upgraded First Hawaiian (FHB) Hold->Buy with 6 PT (~23% upside); .58B regional bank, 2.34M vol, no negative news | sources: StoneX Hold->Buy PT 6 (MarketBeat 2026-12-22; Benzinga 2026-12-22) | found 2026-12-22 15:28 ET"
-  },
-  {
-   "date": "2026-12-22",
-   "text": "PAPER ORDER 2026-12-23 (fills at today's open) | sleeve fiveday | BUY BOH $502.94 | reason: 5-DAY v0.5.17 analyst_upgrade | StoneX upgraded Bank of Hawaii Hold->Buy PT 8 (+19.3% upside); two sources (MarketBeat, Benzinga); intraday +1.98% vs prior close, no recent negative news (KBW downgrade was Oct 29) | sources: StoneX Hold->Buy PT 8 (MarketBeat 2026-12-22; Benzinga 2026-12-22) | found 2026-12-22 14:36:00-05:00"
-  },
-  {
-   "date": "2026-12-22",
-   "text": ".62B est, raised FY27 adj EPS outlook; intraday +0.62% vs prior close, no negative news | sources: Yahoo Finance / Investing.com (2026-12-22 09:24 ET); Benzinga; MarketBeat | found 2026-12-22 14:36:00-05:00"
-  },
-  {
-   "date": "2026-12-22",
-   "text": ".venv/bin/python paper/news_times.py --help 2>&1"
-  },
-  {
-   "date": "2026-12-22",
-   "text": "echo \"=== NEWS TIMES HELP ===\""
-  },
-  {
-   "date": "2026-12-22",
-   "text": ".venv/bin/python paper/fiveday.py enter   --ticker BOH   --signal analyst_upgrade   --found-at \"2026-12-22 14:36:00-05:00\"   --source \"StoneX Hold->Buy PT $68 (MarketBeat 2026-12-22; Benzinga 2026-12-22)\"   --link \"https://www.marketbeat.com/instant-alerts/analyst-bank-of-hawaii-nyse-boh-upgraded-to-buy-at-stonex-2026-12-22/\"   --reason \"StoneX upgraded Bank of Hawaii Hold->Buy PT $68 (+19.3% upside); two sources (MarketBeat, Benzinga); intraday +1.98% vs prior close, no recent negative news (KBW downgrade was Oct 29)\""
-  },
-  {
-   "date": "2026-12-22",
-   "text": "echo \"=== BOH FIVEDAY ===\""
   }
  ],
  "latest_reflection": {
   "date": "2026-12-23",
-  "markdown": "# Reflection 2026-12-23 (Wednesday)\n\nFacts come from the routine's scripts and paper/ ledgers after sleeves.py close ran at 16:44-16:45 ET. Rules version 0.5.24 is current. The draft was written by Claude Code CLI (sonnet, no tools) from a read-only fact packet. Every figure was then checked against the CSVs and corrected where needed before saving.\n\n## Headline\n- Account did not trail SPY today: day +0.847% (equity $30,829.28 -> $31,090.32, +$261.04) vs SPY-equivalent +0.788% ($30,082.51 -> $30,319.47, +$236.96), ahead by +0.059 pts. SPY closed 734.44 (open 728.51) vs 728.70 prior close.\n- Since start (time-weighted, deposits included, capital in $30,852.34): account -3.015% vs SPY -3.541% (+0.527 pts). Still negative since inception.\n- Restatement note: the 12-22 reflection quoted pre-restatement figures. On the evening of 12-22, missed dividends (including the SPY ex-date 2026-12-18, $2.337/share) were booked with the owner's approval. The restated 12-22 ledger reads -3.829% vs -4.295% (+0.466), not the figures in that reflection.\n- Where the day came from (sleeve $ change): core +$3.01, momentum +$1.87, dividend +$1.13, earnings +$1.20, Signals +$70.15, day-trade +$95.69, 5-day +$87.98. The big sleeves hold a lot of idle SPY (Signals $7,685.91, day-trade $8,887.94, 5-day $4,575.58), so most of the account simply moved with SPY. A +0.059 pt lead is tiny. The sleeves ahead of SPY mostly held high-beta chip names on a day SMH rose +3.046% open->close. No skill claim.\n- Sleeves since funding vs same-dollar SPY: core -3.484% (-3.479%), momentum -14.641% (-3.479%), dividend -3.484%, earnings -9.170%, Signals -5.208% (-3.527%), day-trade +5.269% (-3.072%), 5-day +1.389% (+1.118%). Day-trade and 5-day totals include idle SPY.\n- Momentum rose +1.481% on the day (+0.694 pts vs SPY) as chips/semis rebounded after Tuesday's export-bill selloff. It is still -14.641% since funding. This is sector exposure, not stock picking.\n\n## Today's paper trades\n5-day sleeve, BUY at the 09:30 official open, funded from idle SPY (idle SPY sold 0.690714, 0.690713 and 0.690178 @ 728.1458):\n- PAYX 4.568651 @ 110.0850, $502.94 (earnings_beat; Q2 FY27 beat, raised outlook); close mark +0.649%.\n- FHB 23.600407 @ 21.3106, $502.94 (analyst_upgrade, StoneX Hold->Buy); close -0.050%.\n- AVGO 1.305554 @ 384.9324, $502.55 (analyst_upgrade, Erste Group Hold->Buy, published 06:20 ET); close 399.65, +3.823%. beta60 1.95.\n- Gap checks passed for PAYX +1.34%, FHB +1.04% and AVGO -3.82%. BOH and TREX were skipped as gap-up >3%; see Mistakes, because those skips were wrong.\n- No 5-day exits today and no stop fired. The only 5-day exit worse than -11% is COIN -13.935% on 2026-12-04, before the -10% stop of v0.5.20.\n- Queued for the 12-24 open: SPCX $502.45 (analyst_upgrade, Erste Group Hold->Buy + Starship milestone).\n\nDay-trade sleeve:\n- BUY AVGO 1.039144 @ 384.9324 ($400.00) at the 09:30 open, DX1_one_filter (waived two_source: one independent org, Erste Group). Warning level 380.00, not breached (low 384.00). Close +3.823% (+$15.29).\n- BUY COHR 0.784429 @ 254.9624 ($200.00) at 13:34 ET, DX3_bounce small_watch, reviewer_split (S1/S2 cautious support, S3 reject on AMD/MRVL correlation and China retaliation risk). Warning 252.18 (VWAP), not breached. Close 261.73, +2.654% (+$5.31). exit_by 12-24.\n- BUY CNK 5.094942 @ 39.2546 ($200.00) at 13:33 ET, DX2_sympathy small_watch off DIS (+3.40% leader move), reviewer_split (S1/S3 unknown-weak, S2 reject on thin holiday volume ~29.5% of 5-day avg). Warning 38.66 (prior close), not breached. Close 39.25, -0.012%. exit_by 12-24.\n- SELL PG 2.348243 @ 175.3626 ($411.79) at 09:55 ET, 5-minute-bar TARGET (bar high 175.4800 crossed 175.4503): +$11.79, +2.948%.\n- SELL at the 16:00 close:\n  - ACM 4.906125 @ 81.2993, 5-day DX TIME STOP: -$1.14, -0.284%.\n  - AMD 0.425075 @ 487.3762, DX TIME STOP: +$7.17, +3.586%.\n  - MRVL 1.243391 @ 164.4977, DX TIME STOP: +$4.54, +2.267%. Its invalidation level (session low 157.47) was breached at 10:31 ET (low 157.1301). This was an alert only, and MRVL closed at 164.58.\n- DX fills priced on Yahoo regularMarketPrice (may be ~15 min delayed); the PG target used ~15-min-delayed 5-min bars.\n- Entry distance (stale prior close, see below): AVGO vs prior close -3.716%, vs open +0.050%, vs VWAP -0.562%. COHR -10.395% / +4.841% / +1.103%. CNK +1.538% / +1.696% / +0.478%. The vs-prior-close figures use the stale 12-21 close and are not reliable today. Against the 12-22 closes: AVGO about -1.03%, CNK about +1.83%, COHR about +2.4%.\n\nSignals: no new entries (paused since v0.5.21; 0 paused-shadow rows today).\n- SELL J 3.122592 @ 146.1119 ($456.25) at 10:32 ET, day-20 time exit (price 146.18 below 50d SMA 149.86): -$18.84, -3.966%. Proceeds to idle SPY. This was sold before the reflection run.\n- No new extensions. Open lots: ELAN (extended), PDD sig-PDD-2026-11-20 and sig-PDD-2026-11-23 (extended), VSTS exit_by 2026-12-31, SNY exit_by 2027-01-04. None due.\n\nRealized today, all sleeves: PG +11.79, AMD +7.17, MRVL +4.54, ACM -1.14, J -18.84 = +$3.52.\n\n## Mistakes / misses\n- Wrong gap-gate skips from stale data (data failure): BOH and TREX were skipped as \">3% gap-up\", but Yahoo daily bars for 2026-12-22 are missing (still missing at 16:50 ET). The gate used the 12-21 close as the prior close.\n  - Against the 12-22 closes recorded by the morning runs (BOH $58.46, TREX $51.55), BOH premarket 58.74 was +0.48% and TREX 50.50 was -2.04%. Neither was a >3% gap-up.\n  - BOH then opened 58.68 and closed 58.41 (-0.46% open->close). TREX opened 51.95 and closed 51.07 (-1.69%). Avoiding those small day-one losses was luck, not correctness.\n  - The 6 AM and 8 AM notes already knew the 1d bars were stale but did not flag that the gap gate depends on them. That is the miss.\n- Stale bars also spoiled other checks: DX and movers \"vs prior close\", entry-distance vs prior close, indicator flags (all 6 of today's lots marked stale), and the TREX ma50 test. movers_log prior_close values are 12-21 closes (e.g. AMD pc 504.94 while the 12-22 close was ~475.64). Yahoo fast_info previous_close for TREX reads 52.73 against the 6 AM note's $51.55 (possibly an after-hours price). Either way TREX was not up >3%.\n- DX submissions rejected on missing fields, then resubmitted: COHR and CNK at 13:34 (missing --catalyst / --leader/--relation), RKLB at 14:38 (missing fields, then leader SPCX moved +2.74% < 3%). Seventh day for this type of error.\n- AVGO was held in two sleeves: a 07:58 DX submission was rejected with \"passes every Signals filter: route it to the Signals sleeve, not DX\", then resubmitted at 07:59 and queued. The Signals pause means a name that passes every Signals filter cannot go to Signals, so this path put it into DX instead; whether that is intended is a question for the owner, not a logged rule break. The account holds AVGO in both the 5-day lot ($502.55) and the DX lot ($400.00), about $902.55 of one high-beta name (beta60 1.95). Both are up on the day. This is a concentration observation, not a loss.\n- Record text corrupted by shell expansion, fifth day (11-19, 12-08, 12-18, 12-22, 12-23), and affecting more files than before:\n  - PAYX fill reason (fills.csv), pending order and fiveday_log row contain pasted shell command text.\n  - FHB reasons lost \"$26\"/\"$2\" (\"with 6 PT\", \".58B\"; the 12-22 note gives PT $26 and mcap $2.58B).\n  - An AVGO DX rejected-row reason reads \"(88.94/99.79 vs 34.94)\".\n  - The AVGO top_setup option reason in dx_log.csv and dx_option_shadow.csv, and the CNK dx_log reason, contain pasted commands.\n  - The six watch-list cancellation reasons lost dollar signs or leading digits.\n  - alerts_2026-12-23.log has pasted command text inside the PAYX fill line.\n  - Order fields are intact and nothing was hand-edited.\n- premarket_shadow snapshot --label 0845 defaulted to trade date 2026-12-24 with 0 rows and was rerun with --date. Same issue as 12-17, 12-18 and 12-22.\n- shadow_check close logged ERROR for vt_step and calls_step, KeyError(Timestamp('2026-12-22')), in paper/shadow_errors.log. This is probably the same missing 12-22 bar (inference, not confirmed). The script continued.\n- Overeager: COHR was added as a third DX3 chip-theme entry while AMD and MRVL DX3 lots were still open on the same export-bill theme. S3 flagged the correlation, and the entry was reviewer_split at half size, which is allowed. All three closed or marked up (AMD +3.586%, MRVL +2.267%, COHR +2.654% at the close), so this is an observation, not a loss. Thin evidence, one day.\n- Movers: 484 rows, 54 flagged (AMD, ARHS, BE, COHR, DELL, GRAL, KBH, KMPR, LITE, MRVL, MSTR, RSI, SNDK, TREX), mostly held names and chip/optical names rebounding. COHR was flagged only from 14:34, after its 13:34 entry. No qualifying setup is shown to have been skipped, other than the data-caused BOH/TREX gap skips.\n- Too cautious: nothing beyond written rules, other than the data-caused skips above.\n\n## Day-trade experiment (setup-report, closed trades, net of ledger costs, not trial-adjusted)\n- DX1_one_filter n=67 mean -0.65% t -1.44 win 33% pnl -$187.94 (3 open: DG, ACN, AVGO).\n- DX2_sympathy n=16 +14.19% t 1.58 win 62% +$709.77 (1 open: CNK). The headline includes option premium trades.\n- DX3_bounce n=7 -1.41% t -1.01 win 43% -$32.46 (1 open: COHR). It was n=5 at -3.15% on 12-22. Small sample.\n- ALL n=90 +1.93% t 1.13 win 39% +$489.37 (5 open).\n- No setup meets the promotion bar (n>=100 and t>=3 after costs). No overlay trades.\n- Entry distance (90 closed), descriptive only, and the vs-prior-close split is affected by the stale-bar issue on recent rows:\n  - vs prior close, median +1.771%: above n=45 win 44% avg +2.21% pnl +$509.65; at/below n=45 win 33% avg +1.65% pnl -$20.28.\n  - vs open, median +0.050%: above n=23 win 43% avg +7.88% +$560.36; at/below n=67 win 37% avg -0.12% -$70.98.\n  - vs VWAP, median +0.154%: above n=45 win 29% avg +0.81% +$275.65; at/below n=45 win 49% avg +3.05% +$213.72.\n- Invalidation alerts vs stops: MRVL breached at 10:31 (alert only; exited by time stop at +2.267%). ACM had been breached since 12-16 (awareness only; exited by time stop at -0.284%). No DX stop fired today. Open DX lots DG, ACN, AVGO, COHR and CNK were not breached at the close. All three of today's DX entries carried named warning levels, none the engine default.\n- DX rejections (skips.csv dx_rejected): TREX x2 (bad waived_filter name; fails two_source and ma50, with the ma50 test on stale bars), PAYX (fails two_source and ma50), AVGO 07:58 (routed to Signals, resubmitted 07:59), COHR and CNK 13:34 (missing fields, resubmitted and entered), RKLB 14:38.\n- Option-idea shadow: AVGO top_setup call idea rejected (fail_kind over_budget; cheapest liquid Dec 31 $405C mid $5.05 > $150 cap). It was logged as a no-money shadow, still open, with 0 scored today. Cumulative 6 logged, 5 scored, mean -0.22%, hit 40% (underlying-move scores, not option P&L).\n- Watch list: 9 names, 0 undecided. Entered COHR and CNK (both small_watch, reviewer_split). Rejected RKLB. Cancelled MSTR, COIN, HOOD, MARA (leader IBIT reversed red), KBH and LEN (KBH rallied instead of dropping). No no-setup and no blocked.\n\n## 5-day sleeve\n- Cumulative closed (fiveday.py status), unchanged because there were no exits: analyst_upgrade n=54 win 48% avg -0.40% pnl -$104.35 (1 stop); earnings_beat n=6 win 50% avg +2.01% +$59.73; unlabeled n=3 +$18.97.\n- 11 stock lots open plus idle SPY. Open marks: CUBE +1.308%, DG -1.693%, ONB -0.238%, INVH +1.412%, RSI -3.854%, BLSH +1.764%, KMPR +3.516%, HIG -0.502%, PAYX +0.649%, FHB -0.050%, AVGO +3.823%.\n- Sleeve +1.389% vs SPY +1.118% since funding (+0.270).\n- Earnings run-up shadow: forward n=19 actual +3.39%, stop10 +3.32%, ma50 +0.54%; retro n=20 actual -7.45%, stop10 -4.67%, ma50 -2.84%.\n\n## Shadows (log only)\n- Premarket-entry shadow: 12 rows resolved, 6 exit-scored. Paired n=43/60 (32 ticker-days); simulatable 50% vs >=80% (short); improvement -0.12% vs >= +0.2% (short); t(ticker-day) -0.52 vs >= 2.0 (short). Gate not met. (12-22: paired 41/60, simulatable 47%, -0.11%.)\n- Rumor log: 18 rumors (4 new today: NSANY, NVDA, MP logged 11:28; IMBBY 14:36), 1 confirmed, 17 open. Descriptive only.\n- EMA/MACD flags: sync added 0 rows; today's 6 rows flagged stale daily bars.\n- shadow_check close: Test Z CVX +3.941% and COP +4.007% net closed at open. Test B ACN +2.268% and LLY +0.842% closed at open, and a new Test B LLY entered at open, pending exit next open. Test Z DUK, MDLZ and CL are holding.\n- Scoreboard net/trade: A_gap_and_go 14 trades -0.106%; B 48 +0.036%; Z 21 -1.626% (fails bar); squeeze_bb30 1 -10.09%; F50 11 +4.076%; F50x 103 -3.822%. Intraday lab forward today: 246 long shadow trades, avg net -0.146%, 22 data-gap notes. No shadow meets its preset bar.\n- Momentum 30% industry-cap shadow: production and shadow books identical, +3.777% equal-weight.\n\n## What worked / lesson\n- Skill vs luck: the +0.059 pt lead is within noise. The sleeves that beat SPY held high-beta chip names (AVGO, AMD, MRVL, COHR, momentum book) on a day SMH rose +3.046%. That is beta, not skill. The five DX exits (+$3.52 net with J) are one day of small lots.\n- The BOH/TREX skips were wrong and only looked harmless because both names fell on day one. That is luck, not correctness.\n- Lesson 1 (data): the gap gate trusted a prior close that was one session stale, and the morning runs knew the bars were stale without connecting it to the gate. A stale-bar check before any gap skip would have caught this. Any rule or code change needs the owner's approval; nothing changed.\n- Lesson 2 (repeated, fifth day): dollar amounts and command text in reasons keep being corrupted by shell expansion, now in more files. Passing reasons in single quotes or from a file would avoid it. Changing how runs pass arguments is a process fix and needs the owner's approval. Nothing changed; corrupted rows left as is.\n- Rechecked earlier lessons: the 12-22 \"failed review should be visible\" lesson was not triggered, because the 13:30 reviews ran (3 specialists + synthesis) and entries were reviewer_split half-size, which is allowed. The same-catalyst stacking observation recurred with COHR (no loss). DX3 closed record is n=7, -1.41%, win 43%, a small sample.\n\n## Execution\n- bar_checks today: 162 rows, 161 result none, 1 target (PG 09:55 bar); 0 fell back to quotes. No DATA GAP lines in today's alerts.\n- Data failure: Yahoo 1d bars for 2026-12-22 missing all day; paper/data/px caches end 2026-12-21. Sector day moves vs the 12-22 close could not be computed, so market context uses open->close only (SPY +0.814%, QQQ +1.389%, IWM +0.357%, SMH +3.046%, XLK +1.788%).\n- shadow_check close KeyError (see Mistakes). The premarket_shadow snapshot defaulted to the wrong date again.\n- Close: Nasdaq calendar for 2027-01-25 did not return JSON (throttled); not bypassed.\n- Calendar: Thu 12-24 is an early close and Fri 12-25 is a holiday. COHR and CNK have exit_by 12-24.\n\n## Report check (step 6)\n- check_report.py --date 2026-12-23 --quiet, after scripts/export_feed.py: exit 0, 2621 checks, 0 problems. (Before the export it exited 1 with 41 problems, all because feed/latest.json was still the 12-22 feed: stale as_of_date, account/benchmark/sleeve values, and 20 missing fills.)\n- The 12-22 SPY-benchmark mismatch (19 problems) no longer appears: the missed dividends, including the SPY ex-date 2026-12-18 ($2.337/share), were booked on the evening of 12-22 with the owner's approval, and paper/data/px/SPY_div.csv now includes 2026-12-18, 2.337. Recomputed close matches the ledger: account $31,090.32 (-3.015%), SPY $30,319.47 (-3.541%).\n- Feed: exported 16:51 ET and pushed to mattaslan817/vibe-trading-feed main, commit 1c111ae, then re-exported and pushed again after this section was filled in (latest.json only; SCHEMA.md not pushed because the local feed/README.md is an older schema text than the remote SCHEMA.md and would regress it). Each pushed file was checked to be byte-identical to the local feed/latest.json of that export and parses as valid JSON.\n\n## Page update\n- Remains to be done. This run did not update the Page (canvas 8471aa7a); the Dec 23 close reflection and sleeve scoreboard refresh are still pending."
+  "markdown": "# Reflection 2026-12-23 (Wednesday)\n\nFacts come from the routine's scripts and paper/ ledgers after sleeves.py close ran at 16:44-16:45 ET. Rules version 0.5.24 is current. The draft was written by Claude Code CLI (sonnet, no tools) from a read-only fact packet. Every figure was then checked against the CSVs and corrected where needed before saving.\n\n## Headline\n- Account did not trail SPY today: day +0.847% (equity $30,829.28 -> $31,090.32, +$261.04) vs SPY-equivalent +0.788% ($30,082.51 -> $30,319.47, +$236.96), ahead by +0.059 pts. SPY closed 734.44 (open 728.51) vs 728.70 prior close.\n- Since start (time-weighted, deposits included, capital in $30,852.34): account -3.015% vs SPY -3.541% (+0.527 pts). Still negative since inception.\n- Restatement note: the 12-22 reflection quoted pre-restatement figures. On the evening of 12-22, missed dividends (including the SPY ex-date 2026-12-18, $2.337/share) were booked with the owner's approval. The restated 12-22 ledger reads -3.829% vs -4.295% (+0.466), not the figures in that reflection.\n- Where the day came from (sleeve $ change): core +$3.01, momentum +$1.87, dividend +$1.13, earnings +$1.20, Signals +$70.15, day-trade +$95.69, 5-day +$87.98. The big sleeves hold a lot of idle SPY (Signals $7,685.91, day-trade $8,887.94, 5-day $4,575.58), so most of the account simply moved with SPY. A +0.059 pt lead is tiny. The sleeves ahead of SPY mostly held high-beta chip names on a day SMH rose +3.046% open->close. No skill claim.\n- Sleeves since funding vs same-dollar SPY: core -3.484% (-3.479%), momentum -14.641% (-3.479%), dividend -3.484%, earnings -9.170%, Signals -5.208% (-3.527%), day-trade +5.269% (-3.072%), 5-day +1.389% (+1.118%). Day-trade and 5-day totals include idle SPY.\n- Momentum rose +1.481% on the day (+0.694 pts vs SPY) as chips/semis rebounded after Tuesday's export-bill selloff. It is still -14.641% since funding. This is sector exposure, not stock picking.\n\n## Today's paper trades\n5-day sleeve, BUY at the 09:30 official open, funded from idle SPY (idle SPY sold 0.690714, 0.690713 and 0.690178 @ 728.1458):\n- PAYX 4.568651 @ 110.0850, $502.94 (earnings_beat; Q2 FY27 beat, raised outlook); close mark +0.649%.\n- FHB 23.600407 @ 21.3106, $502.94 (analyst_upgrade, StoneX Hold->Buy); close -0.050%.\n- AVGO 1.305554 @ 384.9324, $502.55 (analyst_upgrade, Erste Group Hold->Buy, published 06:20 ET); close 399.65, +3.823%. beta60 1.95.\n- Gap checks passed for PAYX +1.34%, FHB +1.04% and AVGO -3.82%. BOH and TREX were skipped as gap-up >3%; see Mistakes, because those skips were wrong.\n- No 5-day exits today and no stop fired. The only 5-day exit worse than -11% is COIN -13.935% on 2026-12-04, before the -10% stop of v0.5.20.\n- Queued for the 12-24 open: SPCX $502.45 (analyst_upgrade, Erste Group Hold->Buy + Starship milestone).\n\nDay-trade sleeve:\n- BUY AVGO 1.039144 @ 384.9324 ($400.00) at the 09:30 open, DX1_one_filter (waived two_source: one independent org, Erste Group). Warning level 380.00, not breached (low 384.00). Close +3.823% (+$15.29).\n- BUY COHR 0.784429 @ 254.9624 ($200.00) at 13:34 ET, DX3_bounce small_watch, reviewer_split (S1/S2 cautious support, S3 reject on AMD/MRVL correlation and China retaliation risk). Warning 252.18 (VWAP), not breached. Close 261.73, +2.654% (+$5.31). exit_by 12-24.\n- BUY CNK 5.094942 @ 39.2546 ($200.00) at 13:33 ET, DX2_sympathy small_watch off DIS (+3.40% leader move), reviewer_split (S1/S3 unknown-weak, S2 reject on thin holiday volume ~29.5% of 5-day avg). Warning 38.66 (prior close), not breached. Close 39.25, -0.012%. exit_by 12-24.\n- SELL PG 2.348243 @ 175.3626 ($411.79) at 09:55 ET, 5-minute-bar TARGET (bar high 175.4800 crossed 175.4503): +$11.79, +2.948%.\n- SELL at the 16:00 close:\n  - ACM 4.906125 @ 81.2993, 5-day DX TIME STOP: -$1.14, -0.284%.\n  - AMD 0.425075 @ 487.3762, DX TIME STOP: +$7.17, +3.586%.\n  - MRVL 1.243391 @ 164.4977, DX TIME STOP: +$4.54, +2.267%. Its invalidation level (session low 157.47) was breached at 10:31 ET (low 157.1301). This was an alert only, and MRVL closed at 164.58.\n- DX fills priced on Yahoo regularMarketPrice (may be ~15 min delayed); the PG target used ~15-min-delayed 5-min bars.\n- Entry distance (stale prior close, see below): AVGO vs prior close -3.716%, vs open +0.050%, vs VWAP -0.562%. COHR -10.395% / +4.841% / +1.103%. CNK +1.538% / +1.696% / +0.478%. The vs-prior-close figures use the stale 12-21 close and are not reliable today. Against the 12-22 closes: AVGO about -1.03%, CNK about +1.83%, COHR about +2.4%.\n\nSignals: no new entries (paused since v0.5.21; 0 paused-shadow rows today).\n- SELL J 3.122592 @ 146.1119 ($456.25) at 10:32 ET, day-20 time exit (price 146.18 below 50d SMA 149.86): -$18.84, -3.966%. Proceeds to idle SPY. This was sold before the reflection run.\n- No new extensions. Open lots: ELAN (extended), PDD sig-PDD-2026-11-20 and sig-PDD-2026-11-23 (extended), VSTS exit_by 2026-12-31, SNY exit_by 2027-01-04. None due.\n\nRealized today, all sleeves: PG +11.79, AMD +7.17, MRVL +4.54, ACM -1.14, J -18.84 = +$3.52.\n\n## Mistakes / misses\n- Wrong gap-gate skips from stale data (data failure): BOH and TREX were skipped as \">3% gap-up\", but Yahoo daily bars for 2026-12-22 are missing (still missing at 16:50 ET). The gate used the 12-21 close as the prior close.\n  - Against the 12-22 closes recorded by the morning runs (BOH $58.46, TREX $51.55), BOH premarket 58.74 was +0.48% and TREX 50.50 was -2.04%. Neither was a >3% gap-up.\n  - BOH then opened 58.68 and closed 58.41 (-0.46% open->close). TREX opened 51.95 and closed 51.07 (-1.69%). Avoiding those small day-one losses was luck, not correctness.\n  - The 6 AM and 8 AM notes already knew the 1d bars were stale but did not flag that the gap gate depends on them. That is the miss.\n- Stale bars also spoiled other checks: DX and movers \"vs prior close\", entry-distance vs prior close, indicator flags (all 6 of today's lots marked stale), and the TREX ma50 test. movers_log prior_close values are 12-21 closes (e.g. AMD pc 504.94 while the 12-22 close was ~475.64). Yahoo fast_info previous_close for TREX reads 52.73 against the 6 AM note's $51.55 (possibly an after-hours price). Either way TREX was not up >3%.\n- DX submissions rejected on missing fields, then resubmitted: COHR and CNK at 13:34 (missing --catalyst / --leader/--relation), RKLB at 14:38 (missing fields, then leader SPCX moved +2.74% < 3%). Seventh day for this type of error.\n- AVGO was held in two sleeves: a 07:58 DX submission was rejected with \"passes every Signals filter: route it to the Signals sleeve, not DX\", then resubmitted at 07:59 and queued. The Signals pause means a name that passes every Signals filter cannot go to Signals, so this path put it into DX instead; whether that is intended is a question for the owner, not a logged rule break. The account holds AVGO in both the 5-day lot ($502.55) and the DX lot ($400.00), about $902.55 of one high-beta name (beta60 1.95). Both are up on the day. This is a concentration observation, not a loss.\n- Record text corrupted by shell expansion, fifth day (11-19, 12-08, 12-18, 12-22, 12-23), and affecting more files than before:\n  - PAYX fill reason (fills.csv), pending order and fiveday_log row contain pasted shell command text.\n  - FHB reasons lost \"$26\"/\"$2\" (\"with 6 PT\", \".58B\"; the 12-22 note gives PT $26 and mcap $2.58B).\n  - An AVGO DX rejected-row reason reads \"(88.94/99.79 vs 34.94)\".\n  - The AVGO top_setup option reason in dx_log.csv and dx_option_shadow.csv, and the CNK dx_log reason, contain pasted commands.\n  - The six watch-list cancellation reasons lost dollar signs or leading digits.\n  - alerts_2026-12-23.log has pasted command text inside the PAYX fill line.\n  - Order fields are intact and nothing was hand-edited.\n- premarket_shadow snapshot --label 0845 defaulted to trade date 2026-12-24 with 0 rows and was rerun with --date. Same issue as 12-17, 12-18 and 12-22.\n- shadow_check close logged ERROR for vt_step and calls_step, KeyError(Timestamp('2026-12-22')), in paper/shadow_errors.log. This is probably the same missing 12-22 bar (inference, not confirmed). The script continued.\n- Overeager: COHR was added as a third DX3 chip-theme entry while AMD and MRVL DX3 lots were still open on the same export-bill theme. S3 flagged the correlation, and the entry was reviewer_split at half size, which is allowed. All three closed or marked up (AMD +3.586%, MRVL +2.267%, COHR +2.654% at the close), so this is an observation, not a loss. Thin evidence, one day.\n- Movers: 484 rows, 54 flagged (AMD, ARHS, BE, COHR, DELL, GRAL, KBH, KMPR, LITE, MRVL, MSTR, RSI, SNDK, TREX), mostly held names and chip/optical names rebounding. COHR was flagged only from 14:34, after its 13:34 entry. No qualifying setup is shown to have been skipped, other than the data-caused BOH/TREX gap skips.\n- Too cautious: nothing beyond written rules, other than the data-caused skips above.\n\n## Day-trade experiment (setup-report, closed trades, net of ledger costs, not trial-adjusted)\n- DX1_one_filter n=67 mean -0.65% t -1.44 win 33% pnl -$187.94 (3 open: DG, ACN, AVGO).\n- DX2_sympathy n=16 +14.19% t 1.58 win 62% +$709.77 (1 open: CNK). The headline includes option premium trades.\n- DX3_bounce n=7 -1.41% t -1.01 win 43% -$32.46 (1 open: COHR). It was n=5 at -3.15% on 12-22. Small sample.\n- ALL n=90 +1.93% t 1.13 win 39% +$489.37 (5 open).\n- No setup meets the promotion bar (n>=100 and t>=3 after costs). No overlay trades.\n- Entry distance (90 closed), descriptive only, and the vs-prior-close split is affected by the stale-bar issue on recent rows:\n  - vs prior close, median +1.771%: above n=45 win 44% avg +2.21% pnl +$509.65; at/below n=45 win 33% avg +1.65% pnl -$20.28.\n  - vs open, median +0.050%: above n=23 win 43% avg +7.88% +$560.36; at/below n=67 win 37% avg -0.12% -$70.98.\n  - vs VWAP, median +0.154%: above n=45 win 29% avg +0.81% +$275.65; at/below n=45 win 49% avg +3.05% +$213.72.\n- Invalidation alerts vs stops: MRVL breached at 10:31 (alert only; exited by time stop at +2.267%). ACM had been breached since 12-16 (awareness only; exited by time stop at -0.284%). No DX stop fired today. Open DX lots DG, ACN, AVGO, COHR and CNK were not breached at the close. All three of today's DX entries carried named warning levels, none the engine default.\n- DX rejections (skips.csv dx_rejected): TREX x2 (bad waived_filter name; fails two_source and ma50, with the ma50 test on stale bars), PAYX (fails two_source and ma50), AVGO 07:58 (routed to Signals, resubmitted 07:59), COHR and CNK 13:34 (missing fields, resubmitted and entered), RKLB 14:38.\n- Option-idea shadow: AVGO top_setup call idea rejected (fail_kind over_budget; cheapest liquid Dec 31 $405C mid $5.05 > $150 cap). It was logged as a no-money shadow, still open, with 0 scored today. Cumulative 6 logged, 5 scored, mean -0.22%, hit 40% (underlying-move scores, not option P&L).\n- Watch list: 9 names, 0 undecided. Entered COHR and CNK (both small_watch, reviewer_split). Rejected RKLB. Cancelled MSTR, COIN, HOOD, MARA (leader IBIT reversed red), KBH and LEN (KBH rallied instead of dropping). No no-setup and no blocked.\n\n## 5-day sleeve\n- Cumulative closed (fiveday.py status), unchanged because there were no exits: analyst_upgrade n=54 win 48% avg -0.40% pnl -$104.35 (1 stop); earnings_beat n=6 win 50% avg +2.01% +$59.73; unlabeled n=3 +$18.97.\n- 11 stock lots open plus idle SPY. Open marks: CUBE +1.308%, DG -1.693%, ONB -0.238%, INVH +1.412%, RSI -3.854%, BLSH +1.764%, KMPR +3.516%, HIG -0.502%, PAYX +0.649%, FHB -0.050%, AVGO +3.823%.\n- Sleeve +1.389% vs SPY +1.118% since funding (+0.270).\n- Earnings run-up shadow: forward n=19 actual +3.39%, stop10 +3.32%, ma50 +0.54%; retro n=20 actual -7.45%, stop10 -4.67%, ma50 -2.84%.\n\n## Shadows (log only)\n- Premarket-entry shadow: 12 rows resolved, 6 exit-scored. Paired n=43/60 (32 ticker-days); simulatable 50% vs >=80% (short); improvement -0.12% vs >= +0.2% (short); t(ticker-day) -0.52 vs >= 2.0 (short). Gate not met. (12-22: paired 41/60, simulatable 47%, -0.11%.)\n- Rumor log: 18 rumors (4 new today: NSANY, NVDA, MP logged 11:28; IMBBY 14:36), 1 confirmed, 17 open. Descriptive only.\n- EMA/MACD flags: sync added 0 rows; today's 6 rows flagged stale daily bars.\n- shadow_check close: Test Z CVX +3.941% and COP +4.007% net closed at open. Test B ACN +2.268% and LLY +0.842% closed at open, and a new Test B LLY entered at open, pending exit next open. Test Z DUK, MDLZ and CL are holding.\n- Scoreboard net/trade: A_gap_and_go 14 trades -0.106%; B 48 +0.036%; Z 21 -1.626% (fails bar); squeeze_bb30 1 -10.09%; F50 11 +4.076%; F50x 103 -3.822%. Intraday lab forward today: 246 long shadow trades, avg net -0.146%, 22 data-gap notes. No shadow meets its preset bar.\n- Momentum 30% industry-cap shadow: production and shadow books identical, +3.777% equal-weight.\n\n## What worked / lesson\n- Skill vs luck: the +0.059 pt lead is within noise. The sleeves that beat SPY held high-beta chip names (AVGO, AMD, MRVL, COHR, momentum book) on a day SMH rose +3.046%. That is beta, not skill. The five DX exits (+$3.52 net with J) are one day of small lots.\n- The BOH/TREX skips were wrong and only looked harmless because both names fell on day one. That is luck, not correctness.\n- Lesson 1 (data): the gap gate trusted a prior close that was one session stale, and the morning runs knew the bars were stale without connecting it to the gate. A stale-bar check before any gap skip would have caught this. Any rule or code change needs the owner's approval; nothing changed.\n- Lesson 2 (repeated, fifth day): dollar amounts and command text in reasons keep being corrupted by shell expansion, now in more files. Passing reasons in single quotes or from a file would avoid it. Changing how runs pass arguments is a process fix and needs the owner's approval. Nothing changed; corrupted rows left as is.\n- Rechecked earlier lessons: the 12-22 \"failed review should be visible\" lesson was not triggered, because the 13:30 reviews ran (3 specialists + synthesis) and entries were reviewer_split half-size, which is allowed. The same-catalyst stacking observation recurred with COHR (no loss). DX3 closed record is n=7, -1.41%, win 43%, a small sample.\n\n## Execution\n- bar_checks today: 162 rows, 161 result none, 1 target (PG 09:55 bar); 0 fell back to quotes. No DATA GAP lines in today's alerts.\n- Data failure: Yahoo 1d bars for 2026-12-22 missing all day; paper/data/px caches end 2026-12-21. Sector day moves vs the 12-22 close could not be computed, so market context uses open->close only (SPY +0.814%, QQQ +1.389%, IWM +0.357%, SMH +3.046%, XLK +1.788%).\n- shadow_check close KeyError (see Mistakes). The premarket_shadow snapshot defaulted to the wrong date again.\n- Close: Nasdaq calendar for 2027-01-25 did not return JSON (throttled); not bypassed.\n- Calendar: Thu 12-24 is an early close and Fri 12-25 is a holiday. COHR and CNK have exit_by 12-24.\n\n## Report check (step 6)\n- check_report.py --date 2026-12-23 --quiet, after scripts/export_feed.py: exit 0, 2621 checks, 0 problems. (Before the export it exited 1 with 41 problems, all because feed/latest.json was still the 12-22 feed: stale as_of_date, account/benchmark/sleeve values, and 20 missing fills.)\n- The 12-22 SPY-benchmark mismatch (19 problems) no longer appears: the missed dividends, including the SPY ex-date 2026-12-18 ($2.337/share), were booked on the evening of 12-22 with the owner's approval, and paper/data/px/SPY_div.csv now includes 2026-12-18, 2.337. Recomputed close matches the ledger: account $31,090.32 (-3.015%), SPY $30,319.47 (-3.541%).\n- Feed: exported 16:51 ET and pushed to mattaslan817/vibe-trading-feed main, commit 1c111ae, then re-exported and pushed again after this section was filled in (latest.json only; SCHEMA.md not pushed because the local feed/README.md is an older schema text than the remote SCHEMA.md and would regress it). Each pushed file was checked to be byte-identical to the local feed/latest.json of that export and parses as valid JSON.\n\n## Page update\n- Done after this file was first written: the Page (canvas 8471aa7a) got the Dec 23 close reflection at the top of Daily reflections, and the sleeve scoreboard label, table and a Dec 23 close summary were refreshed to the Dec 23 close. A diff against the prior page shows only those lines changed."
  }
 }
