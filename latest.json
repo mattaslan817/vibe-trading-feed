@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T12:27:13-05:00",
+ "generated_at": "2026-12-28T13:27:46-05:00",
  "as_of_date": "2026-12-24",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -15825,6 +15825,18 @@
  "alerts": [
   {
    "date": "2026-12-28",
+   "text": "MOVER 2026-12-28 MRNA -8.40% vs prior close, -5.14% vs open (last 229.7950 at 2026-12-28 13:27 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-28 09:59 ET: Moderna, Recordati Post Positive Results for Rare Metabolic Disorder <https://finance.yahoo.com/healthcare/articles/moderna-recordati-post-positive-results-145900192.html> || Yahoo Finance 12-28 09:27 ET: How Moderna stock soared 750% to become the S&P 500's top performer <https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html> || Stocktwits 12-28 09:12 ET: Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says <https://finance.yahoo.com/healthcare/articles/moderna-merck-cancer-vaccine-shows-141223036.html>"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "MOVER 2026-12-28 USAR +12.14% vs prior close, +1.64% vs open (last 6.8350 at 2026-12-28 13:27 ET; signal_log 2026-12-28 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-28 12:23 ET: USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-China ETF Gains 12% <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-surges-30-172348753.html> || Yahoo Finance 12-28 12:08 ET: Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning. <https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html> || 24/7 Wall St. 12-28 11:23 ET: USA Rare Earth Stock Jumps 20% in a Week and Is Still 80% Below Its June High <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-jumps-162339352.html>"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "--- movers run 2026-12-28 13:27 ET"
+  },
+  {
+   "date": "2026-12-28",
    "text": "MOVER 2026-12-28 MRNA -7.99% vs prior close, -4.72% vs open (last 230.8250 at 2026-12-28 12:27 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-28 09:59 ET: Moderna, Recordati Post Positive Results for Rare Metabolic Disorder <https://finance.yahoo.com/healthcare/articles/moderna-recordati-post-positive-results-145900192.html> || Yahoo Finance 12-28 09:27 ET: How Moderna stock soared 750% to become the S&P 500's top performer <https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html> || Stocktwits 12-28 09:12 ET: Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says <https://finance.yahoo.com/healthcare/articles/moderna-merck-cancer-vaccine-shows-141223036.html>"
   },
   {
@@ -16410,18 +16422,6 @@
   {
    "date": "2026-12-23",
    "text": "MOVER 2026-12-23 LITE -8.91% vs prior close, +1.35% vs open (last 627.4250 at 2026-12-23 10:31 ET; held (momentum); signal_log 2026-12-22 bounce_watch; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-23 10:02 ET: Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading <https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-150201187.html> || MT Newswires 12-23 09:12 ET: Sector Update: Tech Stocks Fall Premarket Wednesday <https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-fall-premarket-141213689.html> || Stocktwits 12-23 09:10 ET: China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt \u2014 Flags COHR As Most Exposed To Optical Supply Curbs <https://finance.yahoo.com/markets/stocks/articles/china-risk-hangs-over-mrvl-141026676.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- movers run 2026-12-23 10:31 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "INVALIDATION BREACHED DX day-MRVL-2026-12-22 MRVL: low 157.1301 <= 157.4700 (5-min bars) | lose session low 157.47 = bounce failed (alert only) | AWARENESS ONLY: no order, stop unchanged"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER TRADE 2026-12-23 | sleeve daytrade | BUY 0.564145 SPY @ $729.9448 (quote $729.5800 at 2026-12-23 10:31 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $411.79, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
   }
  ],
  "latest_reflection": {
