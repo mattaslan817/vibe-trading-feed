@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T11:34:19-05:00",
+ "generated_at": "2026-12-28T12:27:13-05:00",
  "as_of_date": "2026-12-24",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -15825,6 +15825,18 @@
  "alerts": [
   {
    "date": "2026-12-28",
+   "text": "MOVER 2026-12-28 MRNA -7.99% vs prior close, -4.72% vs open (last 230.8250 at 2026-12-28 12:27 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-28 09:59 ET: Moderna, Recordati Post Positive Results for Rare Metabolic Disorder <https://finance.yahoo.com/healthcare/articles/moderna-recordati-post-positive-results-145900192.html> || Yahoo Finance 12-28 09:27 ET: How Moderna stock soared 750% to become the S&P 500's top performer <https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html> || Stocktwits 12-28 09:12 ET: Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says <https://finance.yahoo.com/healthcare/articles/moderna-merck-cancer-vaccine-shows-141223036.html>"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "MOVER 2026-12-28 USAR +13.70% vs prior close, +3.05% vs open (last 6.9300 at 2026-12-28 12:27 ET; signal_log 2026-12-28 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 12-28 12:08 ET: Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning. <https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html> || 24/7 Wall St. 12-28 11:23 ET: USA Rare Earth Stock Jumps 20% in a Week and Is Still 80% Below Its June High <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-jumps-162339352.html> || Motley Fool 12-28 11:20 ET: USA Rare Earth Stock Could Make Investors Richer in 2027. Here\u2019s the One Thing That Has to Go Right. <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-could-162003757.html>"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "--- movers run 2026-12-28 12:27 ET"
+  },
+  {
+   "date": "2026-12-28",
    "text": "MOVER 2026-12-28 MRNA -8.48% vs prior close, -5.23% vs open (last 229.5850 at 2026-12-28 11:33 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-28 09:59 ET: Moderna, Recordati Post Positive Results for Rare Metabolic Disorder <https://finance.yahoo.com/healthcare/articles/moderna-recordati-post-positive-results-145900192.html> || Yahoo Finance 12-28 09:27 ET: How Moderna stock soared 750% to become the S&P 500's top performer <https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html> || Stocktwits 12-28 09:12 ET: Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says <https://finance.yahoo.com/healthcare/articles/moderna-merck-cancer-vaccine-shows-141223036.html>"
   },
   {
@@ -16410,18 +16422,6 @@
   {
    "date": "2026-12-23",
    "text": "PAPER TRADE 2026-12-23 | sleeve daytrade | BUY 0.564145 SPY @ $729.9448 (quote $729.5800 at 2026-12-23 10:31 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $411.79, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER TRADE 2026-12-23 | sleeve daytrade | SELL 2.348243 PG @ $175.3626 (quote $175.4503 at 2026-12-23 09:55 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $411.79, fee $0.00 (0.00%) | beta -0.0 | DX TARGET (5-min bar target: 5-min bar 09:55 ET high 175.4800 crossed target 175.4503) [one_filter; waived two_source]"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "DAY-20 J (signals): time exit reached at $146.31 (2026-12-23 10:30 ET). If the price is above its 50-day average and there is no thesis-breaking news, run `sleeves.py extend --sleeve signals --lot sig-J-2026-11-24 --reason ...` (v0.5.19); otherwise `sleeves.py sell --lot sig-J-2026-11-24 --reason 'time exit'`."
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- intraday run 2026-12-23 10:31 ET"
   }
  ],
  "latest_reflection": {
