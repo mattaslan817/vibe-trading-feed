@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T10:38:38-05:00",
+ "generated_at": "2026-12-28T11:34:19-05:00",
  "as_of_date": "2026-12-24",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -9212,6 +9212,14 @@
  "skips": [
   {
    "date": "2026-12-28",
+   "logged_et": "2026-12-28 10:39 ET",
+   "sleeve": "daytrade",
+   "ticker": "CHA",
+   "rule": "dx_rejected",
+   "detail": "option: no validated option chain from Cboe or Yahoo (Yahoo returned no rows in the next 21 calendar days (expiries seen: 0)) (nothing filled, nothing invented) | logged as no-money shadow (no_chain); scored on CHA's move"
+  },
+  {
+   "date": "2026-12-28",
    "logged_et": "2026-12-28 10:37 ET",
    "sleeve": "daytrade",
    "ticker": "MP",
@@ -9999,14 +10007,6 @@
    "logged_et": "2026-12-11 06:00 ET",
    "sleeve": "fiveday",
    "ticker": "COST",
-   "rule": "fiveday_rejected",
-   "detail": "no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-11",
-   "logged_et": "2026-12-11 06:00 ET",
-   "sleeve": "fiveday",
-   "ticker": "NET",
    "rule": "fiveday_rejected",
    "detail": "no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
   }
@@ -15825,6 +15825,26 @@
  "alerts": [
   {
    "date": "2026-12-28",
+   "text": "MOVER 2026-12-28 MRNA -8.48% vs prior close, -5.23% vs open (last 229.5850 at 2026-12-28 11:33 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-28 09:59 ET: Moderna, Recordati Post Positive Results for Rare Metabolic Disorder <https://finance.yahoo.com/healthcare/articles/moderna-recordati-post-positive-results-145900192.html> || Yahoo Finance 12-28 09:27 ET: How Moderna stock soared 750% to become the S&P 500's top performer <https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html> || Stocktwits 12-28 09:12 ET: Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says <https://finance.yahoo.com/healthcare/articles/moderna-merck-cancer-vaccine-shows-141223036.html>"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "MOVER 2026-12-28 USAR +8.94% vs prior close, -1.26% vs open (last 6.6400 at 2026-12-28 11:33 ET; signal_log 2026-12-28 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-28 11:20 ET: USA Rare Earth Stock Could Make Investors Richer in 2027. Here\u2019s the One Thing That Has to Go Right. <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-could-162003757.html> || Motley Fool 12-28 11:20 ET: Why USA Rare Earth Stock Is Rising Today While the S&P 500 Falls <https://finance.yahoo.com/markets/stocks/articles/why-usa-rare-earth-stock-162003255.html> || TIKR 12-28 10:40 ET: Cerebras Sinks 9% as OpenAI\u2019s Reported $13.5 Billion Cash Burn and Chip Export Bill Hit AI Stocks <https://finance.yahoo.com/markets/stocks/articles/cerebras-sinks-9-openai-reported-154041051.html>"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "--- movers run 2026-12-28 11:34 ET"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "DX REJECTED option CHA (up, top_setup): no validated option chain from Cboe or Yahoo (Yahoo returned no rows in the next 21 calendar days (expiries seen: 0)) (nothing filled, nothing invented) | logged as no-money shadow (no_chain); scored on CHA's move"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "--- dx option run 2026-12-28 10:39 ET"
+  },
+  {
+   "date": "2026-12-28",
    "text": "PAPER TRADE 2026-12-28 | sleeve daytrade | BUY 4.742587 MP @ $42.1711 (quote $42.1500 at 2026-12-28 10:37 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.5 | DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | DX2 sympathy re-measured 10:40 ET: leader USAR +8.7% vs pc 6.095 on Trump letting China chip export bill become law (rare-earth stocks jump); MP 42.07 > pc 41.56 and > session VWAP 41.505 (5m bars), MP +1.2% < 50% of leader move; 24/7 Wall St 09:13 ET MP +4%/USAR +8% same news | sources: Investing.com: https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-jump-trump-150850933.html"
   },
   {
@@ -16402,26 +16422,6 @@
   {
    "date": "2026-12-23",
    "text": "--- intraday run 2026-12-23 10:31 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER TRADE 2026-12-23 | sleeve daytrade | BUY 1.039144 AVGO @ $384.9324 (quote $384.7400 at 2026-12-23 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 2.0 | DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter (waived two_source: 1 independent org, Erste Group Hold->Buy pub 06:20 ET, also covered by TipRanks/TheFly). Above 50d SMA ($388.94/$399.79 vs $334.94), PM $385.71 (-0.83%), no company-specific negative news (Tue -2.7% was sector-wide China chip bill). | sources: Erste Group (via Investing.com): https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-on-ai-revenue-surge-93CH-5102140"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER TRADE 2026-12-23 | sleeve daytrade | SELL 0.549341 SPY @ $728.1458 (quote $728.5100 at 2026-12-23 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund AVGO from idle SPY"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER TRADE 2026-12-23 | sleeve fiveday | BUY 1.305554 AVGO @ $384.9324 (quote $384.7400 at 2026-12-23 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $502.55, fee $0.00 (0.00%) | beta 2.0 | 5-DAY v0.5.17 analyst_upgrade | Erste Group (Hans Engel) upgraded AVGO Hold->Buy (pub 06:20 ET) citing Q1 FY27 guide 8.7B (+100% YoY) and 6B AI semi revenue; confirmed on Investing.com & TipRanks/TheFly; PM 85.71 (-0.83% vs 12-22 close 88.94) | sources: Investing.com (Erste Group): https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-on-ai-revenue-surge-93CH-5102140 | found 2026-12-23 07:58 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER TRADE 2026-12-23 | sleeve fiveday | SELL 0.690178 SPY @ $728.1458 (quote $728.5100 at 2026-12-23 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $502.55, fee $0.00 (0.00%) | beta 1.0 | fund AVGO from idle SPY"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "SKIPPED 2026-12-23-open-fiveday-buy-TREX: gap-up >3%, premarket 50.5000 vs prior close 48.5500 = 4.02% (8:30-9:15 last 09:10 ET)"
   }
  ],
  "latest_reflection": {
