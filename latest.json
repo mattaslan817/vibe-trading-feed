@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T13:27:46-05:00",
+ "generated_at": "2026-12-28T14:32:36-05:00",
  "as_of_date": "2026-12-24",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -15825,6 +15825,18 @@
  "alerts": [
   {
    "date": "2026-12-28",
+   "text": "MOVER 2026-12-28 MRNA -7.96% vs prior close, -4.69% vs open (last 230.8900 at 2026-12-28 14:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-28 09:59 ET: Moderna, Recordati Post Positive Results for Rare Metabolic Disorder <https://finance.yahoo.com/healthcare/articles/moderna-recordati-post-positive-results-145900192.html> || Yahoo Finance 12-28 09:27 ET: How Moderna stock soared 750% to become the S&P 500's top performer <https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html> || Stocktwits 12-28 09:12 ET: Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says <https://finance.yahoo.com/healthcare/articles/moderna-merck-cancer-vaccine-shows-141223036.html>"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "MOVER 2026-12-28 USAR +15.65% vs prior close, +4.82% vs open (last 7.0490 at 2026-12-28 14:32 ET; signal_log 2026-12-28 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 12-28 14:15 ET: Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning. <https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html> || 24/7 Wall St. 12-28 12:23 ET: USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-China ETF Gains 12% <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-surges-30-172348753.html> || 24/7 Wall St. 12-28 11:23 ET: USA Rare Earth Stock Jumps 20% in a Week and Is Still 80% Below Its June High <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-jumps-162339352.html>"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "--- movers run 2026-12-28 14:32 ET"
+  },
+  {
+   "date": "2026-12-28",
    "text": "MOVER 2026-12-28 MRNA -8.40% vs prior close, -5.14% vs open (last 229.7950 at 2026-12-28 13:27 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-28 09:59 ET: Moderna, Recordati Post Positive Results for Rare Metabolic Disorder <https://finance.yahoo.com/healthcare/articles/moderna-recordati-post-positive-results-145900192.html> || Yahoo Finance 12-28 09:27 ET: How Moderna stock soared 750% to become the S&P 500's top performer <https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html> || Stocktwits 12-28 09:12 ET: Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says <https://finance.yahoo.com/healthcare/articles/moderna-merck-cancer-vaccine-shows-141223036.html>"
   },
   {
@@ -16410,18 +16422,6 @@
   {
    "date": "2026-12-23",
    "text": "MOVER 2026-12-23 GRAL -6.95% vs prior close, -0.42% vs open (last 85.2800 at 2026-12-23 10:31 ET; signal_log 2026-12-17 offering_shock) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-22 16:25 ET: GRAIL Closes Upsized $402.6 Million Stock Offering <https://finance.yahoo.com/healthcare/articles/grail-closes-upsized-402-6-212507325.html> || PR Newswire 12-22 16:02 ET: GRAIL Announces Closing of $402.6 Million Underwritten Public Offering of Common Stock and Pre-Funded Warrants, Including Full Exercise of Underwriters' Option to Purchase Additional Shares <https://finance.yahoo.com/healthcare/articles/grail-announces-closing-402-6-210200830.html> || PR Newswire 12-17 16:02 ET: GRAIL to Present at the J.P. Morgan 2027 Healthcare Conference <https://finance.yahoo.com/healthcare/articles/grail-present-j-p-morgan-210200325.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 SNDK -7.34% vs prior close, +0.32% vs open (last 85.1100 at 2026-12-23 10:31 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 MRVL -8.66% vs prior close, +1.10% vs open (last 159.7500 at 2026-12-23 10:31 ET; held (daytrade); signal_log 2026-12-22 bounce_watch; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-23 10:02 ET: Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading <https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-150201187.html> || MT Newswires 12-23 09:12 ET: Sector Update: Tech Stocks Fall Premarket Wednesday <https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-fall-premarket-141213689.html> || Stocktwits 12-23 09:10 ET: China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt \u2014 Flags COHR As Most Exposed To Optical Supply Curbs <https://finance.yahoo.com/markets/stocks/articles/china-risk-hangs-over-mrvl-141026676.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 LITE -8.91% vs prior close, +1.35% vs open (last 627.4250 at 2026-12-23 10:31 ET; held (momentum); signal_log 2026-12-22 bounce_watch; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-23 10:02 ET: Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading <https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-150201187.html> || MT Newswires 12-23 09:12 ET: Sector Update: Tech Stocks Fall Premarket Wednesday <https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-fall-premarket-141213689.html> || Stocktwits 12-23 09:10 ET: China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt \u2014 Flags COHR As Most Exposed To Optical Supply Curbs <https://finance.yahoo.com/markets/stocks/articles/china-risk-hangs-over-mrvl-141026676.html>"
   }
  ],
  "latest_reflection": {
