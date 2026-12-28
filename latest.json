@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T14:32:36-05:00",
+ "generated_at": "2026-12-28T15:31:44-05:00",
  "as_of_date": "2026-12-24",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -15825,6 +15825,18 @@
  "alerts": [
   {
    "date": "2026-12-28",
+   "text": "MOVER 2026-12-28 MRNA -7.01% vs prior close, -3.70% vs open (last 233.2750 at 2026-12-28 15:31 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-28 09:59 ET: Moderna, Recordati Post Positive Results for Rare Metabolic Disorder <https://finance.yahoo.com/healthcare/articles/moderna-recordati-post-positive-results-145900192.html> || Yahoo Finance 12-28 09:27 ET: How Moderna stock soared 750% to become the S&P 500's top performer <https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html> || Stocktwits 12-28 09:12 ET: Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says <https://finance.yahoo.com/healthcare/articles/moderna-merck-cancer-vaccine-shows-141223036.html>"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "MOVER 2026-12-28 USAR +15.50% vs prior close, +4.68% vs open (last 7.0400 at 2026-12-28 15:31 ET; signal_log 2026-12-28 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Yahoo Finance 12-28 14:15 ET: Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning. <https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html> || 24/7 Wall St. 12-28 12:23 ET: USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-China ETF Gains 12% <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-surges-30-172348753.html> || 24/7 Wall St. 12-28 11:23 ET: USA Rare Earth Stock Jumps 20% in a Week and Is Still 80% Below Its June High <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-jumps-162339352.html>"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "--- movers run 2026-12-28 15:31 ET"
+  },
+  {
+   "date": "2026-12-28",
    "text": "MOVER 2026-12-28 MRNA -7.96% vs prior close, -4.69% vs open (last 230.8900 at 2026-12-28 14:32 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-28 09:59 ET: Moderna, Recordati Post Positive Results for Rare Metabolic Disorder <https://finance.yahoo.com/healthcare/articles/moderna-recordati-post-positive-results-145900192.html> || Yahoo Finance 12-28 09:27 ET: How Moderna stock soared 750% to become the S&P 500's top performer <https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html> || Stocktwits 12-28 09:12 ET: Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says <https://finance.yahoo.com/healthcare/articles/moderna-merck-cancer-vaccine-shows-141223036.html>"
   },
   {
@@ -16410,18 +16422,6 @@
   {
    "date": "2026-12-23",
    "text": "MOVER 2026-12-23 ARHS -5.64% vs prior close, -1.77% vs open (last 10.5400 at 2026-12-23 10:31 ET; signal_log 2026-12-17 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investing.com 12-22 03:13 ET: Jefferies identifies key opportunities and risks for hardlines retailers in 2027 <https://finance.yahoo.com/markets/stocks/articles/jefferies-identifies-key-opportunities-risks-081302369.html> || GlobeNewswire 12-18 09:00 ET: Arhaus Opens Its First Oregon Showroom in Portland <https://finance.yahoo.com/real-estate/articles/arhaus-opens-first-oregon-showroom-140000109.html> || MT Newswires 12-17 15:38 ET: Arhaus Shares Rise After Tesley Advisory Upgrade <https://finance.yahoo.com/markets/stocks/articles/arhaus-shares-rise-tesley-advisory-203813357.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 AMD -5.99% vs prior close, +1.00% vs open (last 474.7070 at 2026-12-23 10:31 ET; held (daytrade); held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-23 10:02 ET: Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading <https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-150201187.html> || 24/7 Wall St. 12-23 09:52 ET: Analyst Says OpenAI Hit Chip Stocks Harder Than Congress Did. Here\u2019s Why AMD Could Benefit <https://finance.yahoo.com/technology/ai/articles/analyst-says-openai-hit-chip-145258259.html> || 24/7 Wall St. 12-23 09:17 ET: \u2018For Our Shareholders, It\u2019s Gonna Turn Out Fantastic,\u2019 Says Jensen Huang. NVDA Has Jumped 13% in a Week but Is Still Down 27% This Year <https://finance.yahoo.com/markets/stocks/articles/shareholders-gonna-turn-fantastic-says-141759122.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 KMPR +6.03% vs prior close, -1.43% vs open (last 29.2850 at 2026-12-23 10:31 ET; held (fiveday); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-22 14:39 ET: Kemper Shares Rise After Raymond James Upgrade <https://finance.yahoo.com/markets/stocks/articles/kemper-shares-rise-raymond-james-193949527.html> || The Fly 12-22 09:37 ET: Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls <https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-affirm-upgraded-wall-134559486.html> || Investing.com 12-22 08:13 ET: Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook <https://finance.yahoo.com/markets/stocks/articles/raymond-james-lifts-hartford-kemper-131317795.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 GRAL -6.95% vs prior close, -0.42% vs open (last 85.2800 at 2026-12-23 10:31 ET; signal_log 2026-12-17 offering_shock) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-22 16:25 ET: GRAIL Closes Upsized $402.6 Million Stock Offering <https://finance.yahoo.com/healthcare/articles/grail-closes-upsized-402-6-212507325.html> || PR Newswire 12-22 16:02 ET: GRAIL Announces Closing of $402.6 Million Underwritten Public Offering of Common Stock and Pre-Funded Warrants, Including Full Exercise of Underwriters' Option to Purchase Additional Shares <https://finance.yahoo.com/healthcare/articles/grail-announces-closing-402-6-210200830.html> || PR Newswire 12-17 16:02 ET: GRAIL to Present at the J.P. Morgan 2027 Healthcare Conference <https://finance.yahoo.com/healthcare/articles/grail-present-j-p-morgan-210200325.html>"
   }
  ],
  "latest_reflection": {
