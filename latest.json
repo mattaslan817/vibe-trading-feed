@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-29T10:42:09-05:00",
+ "generated_at": "2026-12-29T13:37:55-05:00",
  "as_of_date": "2026-12-28",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -18,7 +18,7 @@
   "pre_deposit_close": null,
   "cash": 0.0,
   "open_positions": 53,
-  "realized_pnl": -333.93,
+  "realized_pnl": -344.03,
   "valuation_note": "Valued at the last close or quote already recorded in the ledgers; not live prices."
  },
  "benchmark": {
@@ -2401,8 +2401,8 @@
    "cap": "waived (owner-directed assessment size; not a promotion)",
    "parked": false,
    "pre_deposit_close": null,
-   "open_positions": 5,
-   "realized_pnl": -153.46,
+   "open_positions": 4,
+   "realized_pnl": -163.56,
    "base_weight": 0.0,
    "experimental": true,
    "note": "idle cash held in SPY; TWR; contributions $10,000.00 (nav.csv); DX experiment v0.5.11"
@@ -2799,11 +2799,11 @@
    "is_idle_cash_in_spy": true,
    "entry_date": "2026-11-11",
    "entry_time_et": "2026-11-11 16:00 ET (official close; post-close contribution sweep)",
-   "shares": 12.402985,
-   "entry_price": 715.4708,
+   "shares": 12.661062,
+   "entry_price": 715.8862,
    "last_price": 738.58,
-   "cost_basis": 8873.97,
-   "market_value": 9160.6,
+   "cost_basis": 9063.88,
+   "market_value": 9351.21,
    "unrealized_pnl": 294.38,
    "pnl_pct": 3.178,
    "stop_price": null,
@@ -3865,31 +3865,6 @@
    "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | DX2_sympathy up: quantum competitor QBTS read-through from leader IONQ on S&P MidCap 400 inclusion (effective 2027-01-04). At Yahoo 10:39 ET IONQ +13.35%; QBTS +6.08%, QNT +2.64%, INFQ +4.15%. Reused 2026-12-29 6 AM Sonnet review: conditional sympathy support, half size because catalyst is IONQ-specific; reviewers split on ranking. | sources: S&P Dow Jones Indices (PR Newswire): https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
    "beta60": 3.06,
    "corr60": 0.65
-  },
-  {
-   "ticker": "QNT",
-   "sleeve": "daytrade",
-   "lot_id": "day-QNT-2026-12-29",
-   "status": "open",
-   "is_idle_cash_in_spy": false,
-   "entry_date": "2026-12-29",
-   "entry_time_et": "2026-12-29 10:40 ET",
-   "shares": 3.285668,
-   "entry_price": 60.8704,
-   "last_price": 60.84,
-   "cost_basis": 200.0,
-   "market_value": 199.9,
-   "unrealized_pnl": null,
-   "pnl_pct": null,
-   "stop_price": 57.8269,
-   "target_price": 65.4357,
-   "exit_by_date": "2026-12-30",
-   "report_date": null,
-   "signal_type": "day-trade experiment v0.5.11",
-   "signal_link": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
-   "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | DX2_sympathy up: quantum competitor QNT read-through from leader IONQ on S&P MidCap 400 inclusion (effective 2027-01-04). At Yahoo 10:39 ET IONQ +13.35%; QBTS +6.08%, QNT +2.64%, INFQ +4.15%. Reused 2026-12-29 6 AM Sonnet review: conditional sympathy support, half size because catalyst is IONQ-specific; reviewers split on ranking. | sources: S&P Dow Jones Indices (PR Newswire): https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
-   "beta60": 2.43,
-   "corr60": 0.43
   }
  ],
  "closed_trades": [
@@ -3909,6 +3884,23 @@
    "exit_reason": "TRAILING STOP (5-min bar stop: 5-min bar 10:20 ET low 25.7300 crossed stop 25.7490)",
    "signal_type": "signal (v0.3-v0.4.1 rules)",
    "signal_link": "https://www.prnewswire.com/news-releases/elanco-animal-health-reports-third-quarter-2026-results-302931566.html"
+  },
+  {
+   "ticker": "QNT",
+   "sleeve": "daytrade",
+   "lot_id": "day-QNT-2026-12-29",
+   "entry_date": "2026-12-29",
+   "entry_price": 60.8704,
+   "exit_date": "2026-12-29",
+   "exit_price": 57.798,
+   "shares": 3.285668,
+   "pnl": -10.1,
+   "return_pct": -5.048,
+   "fees": 0.0,
+   "days_held": 0.0,
+   "exit_reason": "DX STOP (5-min bar stop: 5-min bar 13:00 ET low 57.5800 crossed stop 57.8269) [sympathy; waived sympathy_readthrough; small_watch]",
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html"
   },
   {
    "ticker": "ACN",
@@ -7509,6 +7501,38 @@
  "recent_fills": [
   {
    "date": "2026-12-29",
+   "time_et": "2026-12-29 13:28 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "buy",
+   "shares": 0.258077,
+   "quote_price": 735.48,
+   "fill_price": 735.8477,
+   "notional": 189.91,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "idle sleeve cash held in SPY (v0.5)",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-29",
+   "time_et": "2026-12-29 13:00 ET (5-min bar)",
+   "sleeve": "daytrade",
+   "ticker": "QNT",
+   "side": "sell",
+   "shares": 3.285668,
+   "quote_price": 57.8269,
+   "fill_price": 57.798,
+   "notional": 189.9,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
+   "reason": "DX STOP (5-min bar stop: 5-min bar 13:00 ET low 57.5800 crossed stop 57.8269) [sympathy; waived sympathy_readthrough; small_watch]",
+   "beta60": 2.43,
+   "corr60": 0.43
+  },
+  {
+   "date": "2026-12-29",
    "time_et": "2026-12-29 10:40 ET",
    "sleeve": "daytrade",
    "ticker": "QNT",
@@ -9074,38 +9098,6 @@
    "reason": "5-DAY time exit (close of session 5) [analyst_upgrade]",
    "beta60": -0.13,
    "corr60": -0.14
-  },
-  {
-   "date": "2026-12-22",
-   "time_et": "2026-12-22 16:00 ET (daily close)",
-   "sleeve": "fiveday",
-   "ticker": "ADBE",
-   "side": "sell",
-   "shares": 2.475599,
-   "quote_price": 205.89,
-   "fill_price": 205.7871,
-   "notional": 509.45,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-22 16:45 ET",
-   "reason": "5-DAY time exit (close of session 5) [analyst_upgrade]",
-   "beta60": 0.29,
-   "corr60": 0.18
-  },
-  {
-   "date": "2026-12-22",
-   "time_et": "2026-12-22 16:00 ET (daily close)",
-   "sleeve": "fiveday",
-   "ticker": "PG",
-   "side": "sell",
-   "shares": 2.849945,
-   "quote_price": 173.94,
-   "fill_price": 173.853,
-   "notional": 495.47,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-22 16:45 ET",
-   "reason": "5-DAY time exit (close of session 5) [analyst_upgrade]",
-   "beta60": -0.02,
-   "corr60": -0.03
   }
  ],
  "last_fill_date": "2026-12-29",
@@ -9292,6 +9284,14 @@
   }
  ],
  "skips": [
+  {
+   "date": "2026-12-29",
+   "logged_et": "2026-12-29 13:35 ET",
+   "sleeve": "daytrade",
+   "ticker": "NGL",
+   "rule": "dx1_two_source_paused_v0.5.25",
+   "detail": "dx1_two_source_paused_v0.5.25: new single-source one-filter (DX1, waived two_source) stock entries are paused for the trial 2026-12-28..2027-01-22 (rule_gates.DX1_TWO_SOURCE_TRIAL_PAUSE); logged as a no-money shadow; do not resubmit it another way; open DX lots keep their normal exits"
+  },
   {
    "date": "2026-12-28",
    "logged_et": "2026-12-28 10:39 ET",
@@ -10083,17 +10083,303 @@
    "ticker": "SFIX",
    "rule": "fiveday_rejected",
    "detail": "no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-11",
-   "logged_et": "2026-12-11 06:00 ET",
-   "sleeve": "fiveday",
-   "ticker": "COST",
-   "rule": "fiveday_rejected",
-   "detail": "no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
   }
  ],
  "signals": [
+  {
+   "date": "2026-12-29",
+   "ticker": "UAA",
+   "signal_type": "insider_buying",
+   "source": "CNBC (modified 2026-12-29 12:59 ET); Investing.com",
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+    }
+   ],
+   "description": "13:27 hourly: Fairfax disclosed purchases of about $23.3M of Under Armour shares on Dec 23-24. Single underlying disclosure; UAA below 50-day and VWAP. Signals candidate only. Yahoo 2026-12-29 13:35:25-0500: last 4.385, pc 4.24 (+3.42%), open 4.38 (+0.11%), VWAP 4.4371 (-1.18%), range 4.34-4.52, vol 7458003, rvol vs prior same window 2.24, spread UNKNOWN.",
+   "sentiment": "positive",
+   "prior_close": 4.24,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29T13:35:45-05:00"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "COIN",
+   "signal_type": "negative_news",
+   "source": "BeInCrypto (published 2026-12-29 12:30 ET)",
+   "sources": [
+    {
+     "url": "https://beincrypto.com/judge-blocks-coinbase-kalshi-stock-perpetuals/"
+    }
+   ],
+   "description": "13:27 hourly: US judge blocked Coinbase, Kalshi and Bitnomial stock perpetuals. COIN decline below bounce and downside-leader thresholds; no direct BLSH news. Yahoo 2026-12-29 13:30:15-0500: last 95.244, pc 98.08 (-2.89%), open 97.25 (-2.06%), VWAP 96.7283 (-1.53%), range 95.18-98.98, vol 3523386, rvol vs prior same window 0.88, spread UNKNOWN.",
+   "sentiment": "negative",
+   "prior_close": 98.08,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29T13:30:20-05:00"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "STNG",
+   "signal_type": "sector_catalyst",
+   "source": "Reuters via Khaleej Times; FT",
+   "sources": [
+    {
+     "url": "https://www.khaleejtimes.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern"
+    }
+   ],
+   "description": "13:27 hourly: Tanker stocks rose on Hormuz shipping attacks and high freight rates. STNG lagged NMM and INSW but sector-wide macro catalyst did not meet DX2 leader requirement. Yahoo 2026-12-29 13:30:19-0500: last 84.45, pc 82.53 (+2.33%), open 83.02 (+1.72%), VWAP 83.8982 (+0.66%), range 83.0-84.59, vol 179989, rvol vs prior same window 1.75, spread UNKNOWN.",
+   "sentiment": "neutral",
+   "prior_close": 82.53,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29T13:30:20-05:00"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "SES",
+   "signal_type": "contract",
+   "source": "SES via Yahoo Finance (published 2026-12-29 08:15 ET)",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/technology/articles/ses-signs-letter-intent-supply-131500086.html"
+    }
+   ],
+   "description": "13:27 hourly: Non-binding letter of intent for up to 250,000 drone battery cells; 20,000 confirmed. Faded below VWAP; no entry. Yahoo 2026-12-29 13:29:12-0500: last 7.295, pc 7.12 (+2.46%), open 6.76 (+7.91%), VWAP 7.8805 (-7.43%), range 6.76-8.48, vol 759355, rvol vs prior same window 0.15, spread UNKNOWN.",
+   "sentiment": "neutral",
+   "prior_close": 7.12,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29T13:29:04-05:00"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "SXTP",
+   "signal_type": "analyst_upgrade",
+   "source": "HC Wainwright via Benzinga (published 2026-12-29 12:30 ET)",
+   "sources": [
+    {
+     "url": "https://www.benzinga.com/analyst-stock-ratings/upgrades"
+    }
+   ],
+   "description": "13:27 hourly: HC Wainwright upgraded SXTP Neutral to Buy, target $3. Blocked after review of Dec 28 announcement of dilutive warrant-linked offering at $0.75. Yahoo 2026-12-29 13:27:14-0500: last 0.5799, pc 0.5936 (-2.31%), open 0.6 (-3.35%), VWAP 0.589 (-1.54%), range 0.55-0.6226, vol 530252, rvol vs prior same window 2.71, spread UNKNOWN.",
+   "sentiment": "positive",
+   "prior_close": 0.5936,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29T13:29:04-05:00"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "SPCX",
+   "signal_type": "regulatory",
+   "source": "Yahoo Finance (published 2026-12-29 11:38 ET)",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-ceos-ai-163840035.html"
+    }
+   ],
+   "description": "12:28 hourly: House Energy and Commerce Committee scheduled Feb. 9, 2027 hearing with AI company CEOs including SpaceX. Not thesis-breaking for held SPCX. Yahoo 2026-12-29 12:29:32-0500: last 158.202, pc 154.47 (+2.42%), open 154.4 (+2.46%), VWAP 156.6999 (+0.96%), range 152.91-159.05, vol 43611870, rvol vs prior same window 1.29, spread UNKNOWN.",
+   "sentiment": "neutral",
+   "prior_close": 154.47,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29 12:29:34-05:00"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "MU",
+   "signal_type": "sector_catalyst",
+   "source": "24/7 Wall St. (published 2026-12-29 12:13 ET)",
+   "sources": [
+    {
+     "url": "https://247wallst.com/investing/2026/12/29/apple-wants-cxmt-chips-and-the-pentagon-just-took-it-off-the-china-military-list/"
+    }
+   ],
+   "description": "12:28 hourly: Held MU down as chipmakers weakened; article says Pentagon removed CXMT from China military list on Dec 28, with little immediate effect expected. Existing MU cross-sleeve block remains. Yahoo 2026-12-29 12:29:22-0500: last 719.69, pc 746.26 (-3.56%), open 739.075 (-2.62%), VWAP 730.8344 (-1.52%), range 719.5-746.87, vol 26288015, rvol vs prior same window 1.83, spread UNKNOWN.",
+   "sentiment": "negative",
+   "prior_close": 746.26,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29 12:29:34-05:00"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "BEP",
+   "signal_type": "other_major",
+   "source": "Canadian Markets / Brookfield Renewable",
+   "sources": [
+    {
+     "url": "https://canadianmarkets.news/brookfield-renewable-subsidiaries-to-renew-normal-course-issuer-bids-nyse-tsxbep/"
+    }
+   ],
+   "description": "12:28 hourly: Brookfield Renewable subsidiaries renewed normal-course issuer bids; insufficient to explain full move. Signals candidate only. Yahoo 2026-12-29 12:30:58-0500: last 36.65, pc 34.67 (+5.71%), open 34.75 (+5.47%), VWAP 36.2782 (+1.02%), range 34.66-36.87, vol 1455777, rvol vs prior same window 1.89, spread UNKNOWN.",
+   "sentiment": "neutral",
+   "prior_close": 34.67,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29T12:30:58.042697-05:00"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "XPEV",
+   "signal_type": "contract",
+   "source": "EVWire / XPeng Dec 28 announcement",
+   "sources": [
+    {
+     "url": "https://evwire.com/p/xpeng-xenith-turing-ai-chip-senior-joynext-2027-business-model"
+    }
+   ],
+   "description": "12:28 hourly: XPeng Turing chip framework agreement; no disclosed volumes or prices. Stock faded below open. No sympathy trade. Yahoo 2026-12-29 12:31:20-0500: last 9.365, pc 9.07 (+3.25%), open 9.74 (-3.85%), VWAP 9.4923 (-1.34%), range 9.3201-9.78, vol 13581619, rvol vs prior same window 3.08, spread UNKNOWN.",
+   "sentiment": "neutral",
+   "prior_close": 9.07,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29T12:30:58.042697-05:00"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "NGL",
+   "signal_type": "other_major",
+   "source": "NGL Energy Partners / Business Wire (published 2026-12-29 06:31 ET)",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/energy/articles/ngl-energy-partners-lp-announces-113100912.html"
+    }
+   ],
+   "description": "12:28 hourly: NGL sold substantially all crude oil logistics assets for about $500M; guidance unchanged. Positive new candidate, but extended and single-source. Signals candidate only. Yahoo 2026-12-29 12:24:35-0500: last 16.94, pc 15.39 (+10.07%), open 16.0 (+5.88%), VWAP 16.5689 (+2.24%), range 15.95-16.945, vol 228416, rvol vs prior same window 8.25, spread UNKNOWN.",
+   "sentiment": "positive",
+   "prior_close": 15.39,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29T12:30:58.042697-05:00"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "UUUU",
+   "signal_type": "reversal",
+   "source": "Yahoo Finance quotes",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/quote/UUUU/"
+    }
+   ],
+   "description": "11:32 hourly: UUUU declined with fading rare-earth trade; no specific shock identified; no trade. Yahoo 2026-12-29 11:34:12-0500: last 6.765, pc 7.14 (-5.25%), open 7.09 (-4.58%), VWAP 6.907 (-2.06%), range 6.72-7.32, vol 22266355, rvol vs prior same window 1.78, spread UNKNOWN.",
+   "sentiment": "neutral",
+   "prior_close": 7.14,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29 11:34:14-0500"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "SPCX",
+   "signal_type": "product",
+   "source": "Yahoo Finance (published 2026-12-29 11:10 ET)",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/technology/article/spacex-stock-rises-after-seeking-approval-to-bring-starlink-like-network-to-the-moon-161004502.html"
+    }
+   ],
+   "description": "11:32 hourly: Held SPCX seeks FCC approval for lunar satellite network; no trade action. Yahoo 2026-12-29 11:34:12-0500: last 157.845, pc 154.47 (+2.18%), open 154.4 (+2.23%), VWAP 156.1793 (+1.07%), range 152.91-158.28, vol 33084139, rvol vs prior same window 1.14, spread UNKNOWN.",
+   "sentiment": "positive",
+   "prior_close": 154.47,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29 11:34:14-0500"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "BNTX",
+   "signal_type": "negative_news",
+   "source": "Bloomberg Law",
+   "sources": [
+    {
+     "url": "https://news.bloomberglaw.com/ip-law/gsk-sues-pfizer-biontech-over-use-of-patented-tech-in-covid-vax"
+    }
+   ],
+   "description": "11:32 hourly: Possible MRNA sympathy blocked by GSK patent suit against Pfizer and BioNTech filed Dec 28. Yahoo 2026-12-29 11:35:52-0500: last 81.755, pc 81.74 (+0.02%), open 82.0 (-0.30%), VWAP 82.2031 (-0.55%), range 81.66-82.71, vol 182614, rvol vs prior same window 0.81, spread UNKNOWN.",
+   "sentiment": "negative",
+   "prior_close": 81.74,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29 11:36:13-0500"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "MRNA",
+   "signal_type": "legal_positive",
+   "source": "MT Newswires (published 2026-12-29 11:10 ET)",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/moderna-wins-appeals-court-ruling-161020567.html"
+    }
+   ],
+   "description": "11:32 hourly: Held Momentum MRNA won appeals court ruling avoiding $1.3B payment; no added position. Signals candidate only. Yahoo 2026-12-29 11:34:13-0500: last 249.5, pc 234.82 (+6.25%), open 235.01 (+6.17%), VWAP 244.442 (+2.07%), range 234.0-249.8, vol 3532923, rvol vs prior same window 0.89, spread UNKNOWN.",
+   "sentiment": "positive",
+   "prior_close": 234.82,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": null,
+   "corr60": null,
+   "beta_asof": null,
+   "found_at": "2026-12-29 11:33:55-05:00"
+  },
   {
    "date": "2026-12-29",
    "ticker": "MP",
@@ -10849,300 +11135,6 @@
    "corr60": 0.55,
    "beta_asof": "2026-12-18",
    "found_at": "2026-12-21 08:03:00-05:00"
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "SCSC",
-   "signal_type": "analyst_upgrade",
-   "source": "Northcoast Neutral->Buy PT 58 (GuruFocus 05:25; MarketScreener 06:18 ET; StreetInsider headline)",
-   "sources": [
-    {
-     "url": "https://www.gurufocus.com/news/9265552/scsc-upgraded-to-buy-from-neutral-on-58-target"
-    }
-   ],
-   "description": "8AM refresh: 5-day entry skipped at queue, gap-up >3% (engine PM 46.5944 +4.35%); gap recheck pending for 8:30-9:15 ET; pc 44.65 -10.4% vs 50d 49.82.",
-   "sentiment": "positive",
-   "prior_close": 44.65,
-   "ret_1d": 0.018,
-   "ret_5d": 0.027,
-   "ret_20d": null,
-   "beta60": 1.47,
-   "corr60": 0.58,
-   "beta_asof": "2026-12-18",
-   "found_at": "2026-12-21 08:03:00-05:00"
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "PS",
-   "signal_type": "analyst_upgrade",
-   "source": "Citigroup Sell->Buy PT 45 (MarketScreener/MT Newswires 07:11 ET; StreetInsider 07:01 ET)",
-   "sources": [
-    {
-     "url": "https://www.marketscreener.com/news/citigroup-upgrades-pershing-square-to-buy-from-sell-price-target-is-45-ce7850d3d980f22d"
-    }
-   ],
-   "description": "8AM refresh: 5-day entry skipped at queue, gap-up >3% (PM 36.35 +4.69%, CNBC 08:02 ET); gap recheck pending for 8:30-9:15 ET; pc 34.72 -16.1% vs 50d 41.39.",
-   "sentiment": "positive",
-   "prior_close": 34.72,
-   "ret_1d": 0.082,
-   "ret_5d": 0.1,
-   "ret_20d": null,
-   "beta60": 1.79,
-   "corr60": 0.46,
-   "beta_asof": "2026-12-18",
-   "found_at": "2026-12-21 08:03:00-05:00"
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "ONB",
-   "signal_type": "analyst_upgrade",
-   "source": "Brean Capital Neutral->Buy PT 25.50 (Quantisnow 07:22 ET; Barron's upgrades table 12-21)",
-   "sources": [
-    {
-     "url": "https://quantisnow.com/insight/old-national-bancorp-upgraded-by-brean-capital-with-a-new-6836471"
-    }
-   ],
-   "description": "8AM refresh: 5-day sleeve order queued 2026-12-21 open, $502.15; pc 21.10 -12.0% vs 50d 23.98; PM 21.21 +0.52% (CNBC 07:09 ET).",
-   "sentiment": "positive",
-   "prior_close": 21.1,
-   "ret_1d": 0.004,
-   "ret_5d": 0.013,
-   "ret_20d": null,
-   "beta60": 0.51,
-   "corr60": 0.49,
-   "beta_asof": "2026-12-18",
-   "found_at": "2026-12-21 08:03:00-05:00"
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "DG",
-   "signal_type": "analyst_upgrade",
-   "source": "Stifel Hold->Buy PT 145->170 (Investing.com pub 05:18 ET; StreetInsider headline)",
-   "sources": [
-    {
-     "url": "https://www.investing.com/news/analyst-ratings/stifel-upgrades-dollar-general-stock-to-buy-raises-price-target-to-170-93CH-5097725"
-    }
-   ],
-   "description": "8AM refresh: 5-day sleeve order queued 2026-12-21 open, $502.15; pc 141.21 > 50d 134.56; PM 141.35 +0.10% (CNBC 07:11 ET); missed by abbreviated 6 AM run.",
-   "sentiment": "positive",
-   "prior_close": 141.21,
-   "ret_1d": -0.016,
-   "ret_5d": 0.023,
-   "ret_20d": null,
-   "beta60": 0.32,
-   "corr60": 0.19,
-   "beta_asof": "2026-12-18",
-   "found_at": "2026-12-21 08:03:00-05:00"
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "CUBE",
-   "signal_type": "analyst_upgrade",
-   "source": "Mizuho Neutral->Outperform PT 47 (Investing.com)",
-   "sources": [
-    {
-     "url": "https://flipboard.com/article/cubesmart-stock-rating-upgraded-by-mizuho-on-self-storage-outlook-price-target-/f-6e1b72c060%2Finvesting.com"
-    }
-   ],
-   "description": "5-day sleeve order queued 2026-12-21 open",
-   "sentiment": "positive",
-   "prior_close": 43.26,
-   "ret_1d": 0.001,
-   "ret_5d": 0.019,
-   "ret_20d": null,
-   "beta60": 0.18,
-   "corr60": 0.18,
-   "beta_asof": "2026-12-18",
-   "found_at": "2026-12-21 01:34:00-05:00"
-  },
-  {
-   "date": "2026-12-21",
-   "ticker": "SMG",
-   "signal_type": "analyst_upgrade",
-   "source": "JPMorgan Neutral->Overweight PT 67 (Investing.com)",
-   "sources": [
-    {
-     "url": "https://in.investing.com/news/stock-market-news/jpmorgan-upgrades-scotts-miraclegro-stock-rating-to-overweight-sets-67-target-93CH-5767419"
-    }
-   ],
-   "description": "5-day sleeve order queued 2026-12-21 open",
-   "sentiment": "positive",
-   "prior_close": 51.36,
-   "ret_1d": 0.024,
-   "ret_5d": 0.004,
-   "ret_20d": null,
-   "beta60": 0.67,
-   "corr60": 0.33,
-   "beta_asof": "2026-12-18",
-   "found_at": "2026-12-21 02:01:00-05:00"
-  },
-  {
-   "date": "2026-12-18",
-   "ticker": "THO",
-   "signal_type": "sympathy_watch",
-   "source": "WGO Q1 FY27 double miss & FY27 GAAP EPS guide cut (Benzinga 07:01 ET)",
-   "sources": [
-    {
-     "url": "https://www.benzinga.com/news/26/12/64284772/winnebago-industries-lowers-fy2027-gaap-eps-guidance-0-90-1-50-to-0-55-1-15-vs-1-33-est"
-    }
-   ],
-   "description": "8AM: DX2 down read-through watch (put only) 09:45+: WGO -5.52% PM; THO -0.50% PM (ratio 0.09).",
-   "sentiment": "negative",
-   "prior_close": 61.51,
-   "ret_1d": 0.02,
-   "ret_5d": 0.1,
-   "ret_20d": null,
-   "beta60": 0.55,
-   "corr60": 0.25,
-   "beta_asof": "2026-12-17",
-   "found_at": "2026-12-18 07:54:00-05:00"
-  },
-  {
-   "date": "2026-12-18",
-   "ticker": "EAT",
-   "signal_type": "sympathy_watch",
-   "source": "DRI Q2 FY27 sales/comp beat & raised EPS floor (PRNewswire 07:00 ET)",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/darden-restaurants-reports-fiscal-2027-second-quarter-results-declares-quarterly-dividend-and-updates-fiscal-2027-outlook-302971276.html"
-    }
-   ],
-   "description": "8AM: DX2 up read-through watch (stock or bought call) 09:45+: Olive Garden +5.2% comp sales, DRI +5.35% PM; EAT UNCH PM.",
-   "sentiment": "positive",
-   "prior_close": 206.44,
-   "ret_1d": 0.029,
-   "ret_5d": 0.064,
-   "ret_20d": null,
-   "beta60": 0.62,
-   "corr60": 0.27,
-   "beta_asof": "2026-12-17",
-   "found_at": "2026-12-18 07:54:00-05:00"
-  },
-  {
-   "date": "2026-12-18",
-   "ticker": "TXRH",
-   "signal_type": "sympathy_watch",
-   "source": "DRI Q2 FY27 sales/comp beat & raised EPS floor (PRNewswire 07:00 ET)",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/darden-restaurants-reports-fiscal-2027-second-quarter-results-declares-quarterly-dividend-and-updates-fiscal-2027-outlook-302971276.html"
-    }
-   ],
-   "description": "8AM: DX2 up read-through watch (stock or bought call) 09:45+: LongHorn Steakhouse +3.0% comp sales, DRI +5.35% PM; TXRH UNCH PM.",
-   "sentiment": "positive",
-   "prior_close": 178.13,
-   "ret_1d": 0.025,
-   "ret_5d": -0.001,
-   "ret_20d": null,
-   "beta60": 0.52,
-   "corr60": 0.33,
-   "beta_asof": "2026-12-17",
-   "found_at": "2026-12-18 07:54:00-05:00"
-  },
-  {
-   "date": "2026-12-18",
-   "ticker": "WGO",
-   "signal_type": "earnings_miss_guide_cut",
-   "source": "Winnebago Q1 FY27 release 07:00 ET; Benzinga 07:01 ET",
-   "sources": [
-    {
-     "url": "https://www.benzinga.com/news/26/12/64284772/winnebago-industries-lowers-fy2027-gaap-eps-guidance-0-90-1-50-to-0-55-1-15-vs-1-33-est"
-    }
-   ],
-   "description": "8AM: Q1 adj EPS $0.22 missed $0.33 est; rev $633.1M missed $643.4M est; cut FY27 GAAP EPS guidance $0.90-1.50 to $0.55-1.15 vs $1.33 est. PM 21.72 -5.52% (CNBC 07:45). Double miss + guide cut = thesis hit (no DX3 bounce); drives THO DX2 down sympathy put watch.",
-   "sentiment": "negative",
-   "prior_close": 22.99,
-   "ret_1d": -0.06,
-   "ret_5d": 0.013,
-   "ret_20d": null,
-   "beta60": 0.49,
-   "corr60": 0.18,
-   "beta_asof": "2026-12-17",
-   "found_at": "2026-12-18 07:52:00-05:00"
-  },
-  {
-   "date": "2026-12-18",
-   "ticker": "DRI",
-   "signal_type": "earnings_mixed_guide_raise",
-   "source": "Darden Restaurants Q2 FY27 PRNewswire 07:00 ET; Benzinga; MLQ.ai",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/darden-restaurants-reports-fiscal-2027-second-quarter-results-declares-quarterly-dividend-and-updates-fiscal-2027-outlook-302971276.html"
-    }
-   ],
-   "description": "8AM: Q2 sales $3.29B (+6.0% YoY) beat $3.27B est; blended comp sales +3.6% (Olive Garden +5.2%, LongHorn +3.0%); EPS $2.21 missed $2.26 est; raised FY27 EPS outlook floor. PM 243.90 +5.35% (CNBC 07:51). Not clean earnings_beat (EPS miss) and gap >3%; drives TXRH/EAT DX2 up sympathy watch.",
-   "sentiment": "mixed",
-   "prior_close": 231.51,
-   "ret_1d": 0.06,
-   "ret_5d": 0.058,
-   "ret_20d": null,
-   "beta60": 0.44,
-   "corr60": 0.36,
-   "beta_asof": "2026-12-17",
-   "found_at": "2026-12-18 07:52:00-05:00"
-  },
-  {
-   "date": "2026-12-18",
-   "ticker": "W",
-   "signal_type": "analyst_upgrade",
-   "source": "KeyBanc Sector Weight->Overweight PT 130 (TradingView/FactSet; Investing.com 12-18)",
-   "sources": [
-    {
-     "url": "https://www.tradingview.com/news/tradingview:404a15b1a6790:0-keybanc-upgrades-wayfair-to-overweight-from-sector-weight-sets-price-target-at-130/"
-    }
-   ],
-   "description": "8AM: single source; pc 94.51 vs 50d 105.47 (-10.39%); PM 97.00 +2.63% (CNBC 07:43). 5-day rejected: sleeve no cash. DX1 fails two (two_source + ma50).",
-   "sentiment": "positive",
-   "prior_close": 94.51,
-   "ret_1d": 0.03,
-   "ret_5d": 0.024,
-   "ret_20d": null,
-   "beta60": 1.43,
-   "corr60": 0.61,
-   "beta_asof": "2026-12-17",
-   "found_at": "2026-12-18 07:52:00-05:00"
-  },
-  {
-   "date": "2026-12-18",
-   "ticker": "STX",
-   "signal_type": "sympathy_watch",
-   "source": "MU post-earnings selloff (CNBC/StockAnalysis 12-17 AMC)",
-   "sources": [
-    {
-     "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
-    }
-   ],
-   "description": "6AM: DX2 down read-through watch (put only) 09:45+: STX -2.11% vs MU -5.57% PM, ratio 0.38; held momentum.",
-   "sentiment": "negative",
-   "prior_close": 630.78,
-   "ret_1d": -0.027,
-   "ret_5d": -0.047,
-   "ret_20d": null,
-   "beta60": 3.14,
-   "corr60": 0.72,
-   "beta_asof": "2026-12-17",
-   "found_at": "2026-12-18 06:20:00-05:00"
-  },
-  {
-   "date": "2026-12-18",
-   "ticker": "WDC",
-   "signal_type": "sympathy_watch",
-   "source": "MU post-earnings selloff (CNBC/StockAnalysis 12-17 AMC)",
-   "sources": [
-    {
-     "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
-    }
-   ],
-   "description": "6AM: DX2 down read-through watch (put only) 09:45+: WDC -2.24% vs MU -5.57% PM, ratio 0.40.",
-   "sentiment": "negative",
-   "prior_close": 380.03,
-   "ret_1d": -0.039,
-   "ret_5d": -0.053,
-   "ret_20d": null,
-   "beta60": 3.05,
-   "corr60": 0.71,
-   "beta_asof": "2026-12-17",
-   "found_at": "2026-12-18 06:20:00-05:00"
   }
  ],
  "shadow_tests": [
@@ -15953,6 +15945,110 @@
  "alerts": [
   {
    "date": "2026-12-29",
+   "text": "DX TRIAL PAUSE NGL (DX1 one_filter, waived two_source, session 2026-12-29): refused and logged to dx1_two_source_paused_shadow.csv (no money); dx1_two_source_paused_v0.5.25: new single-source one-filter (DX1, waived two_source) stock entries are paused for the trial 2026-12-28..2027-01-22 (rule_gates.DX1_TWO_SOURCE_TRIAL_PAUSE); logged as a no-money shadow; do not resubmit it another way; open DX lots keep their normal exits"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "--- dx stock run 2026-12-29 13:35 ET"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 BEP +5.47% vs prior close, +5.22% vs open (last 36.5650 at 2026-12-29 13:28 ET; signal_log 2026-12-29 other_major) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Simply Wall St. 12-29 08:06 ET: Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike <https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-130650759.html> || CanadianMarkets.news 12-29 07:00 ET: Brookfield Renewable Subsidiaries to Renew Normal Course Issuer Bids (NYSE/TSX:BEP) <https://finance.yahoo.com/markets/stocks/articles/brookfield-renewable-subsidiaries-renew-normal-120007178.html> || GlobeNewswire 12-29 07:00 ET: Brookfield Renewable Announces Renewal of Normal Course Issuer Bids <https://finance.yahoo.com/markets/stocks/articles/brookfield-renewable-announces-renewal-normal-120000930.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 UUUU -6.69% vs prior close, -6.04% vs open (last 6.6620 at 2026-12-29 13:28 ET; signal_log 2026-12-29 reversal) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-29 08:00 ET: Is Trending Stock Energy Fuels Inc (UUUU) a Buy Now? <https://finance.yahoo.com/markets/stocks/articles/trending-stock-energy-fuels-inc-130003104.html> || Simply Wall St. 12-28 19:11 ET: Energy Fuels (TSX:EFR) Eyes Doubling Rare Earth Magnet Capacity In Germany <https://finance.yahoo.com/energy/articles/energy-fuels-tsx-efr-eyes-001105330.html> || GuruFocus.com 12-28 13:25 ET: President Trump's Latest China Move Just Sent This Energy Stock Soaring <https://finance.yahoo.com/energy/articles/president-trumps-latest-china-move-182507172.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 MRNA +6.95% vs prior close, +6.86% vs open (last 251.1400 at 2026-12-29 13:28 ET; held (momentum); signal_log 2026-12-29 legal_positive; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-29 13:09 ET: Sector Update: Healthcare <https://finance.yahoo.com/healthcare/articles/sector-healthcare-180916149.html> || ACCESS Newswire 12-29 13:00 ET: Moderna Prevails in Federal Circuit Appeal in Arbutus/Genevant Patent Litigation <https://finance.yahoo.com/healthcare/articles/moderna-prevails-federal-circuit-appeal-180000250.html> || Moby 12-29 12:51 ET: Moderna Is Having the Best Year of Any S&P 500 Stock This Century <https://finance.yahoo.com/markets/stocks/articles/moderna-having-best-p-500-175114211.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 IONQ +8.29% vs prior close, +0.09% vs open (last 32.0200 at 2026-12-29 13:28 ET; signal_log 2026-12-29 index_inclusion) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-29 13:09 ET: Quantum Computing Stocks Are Rising After a Brutal 2026. Is the Sell-Off Finally Over? <https://finance.yahoo.com/markets/stocks/articles/quantum-computing-stocks-rising-brutal-180907977.html> || Motley Fool 12-29 11:33 ET: Why IonQ Stock Jumped Today <https://finance.yahoo.com/markets/stocks/articles/why-ionq-stock-jumped-today-163344728.html> || 24/7 Wall St. 12-29 11:23 ET: IonQ Just Got an Invitation From the S&P and Shares Jumped 12%. Is It Too Late to Start Investing in Quantum Computing? <https://finance.yahoo.com/markets/stocks/articles/ionq-just-got-invitation-p-162321460.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 NGL +8.77% vs prior close, +4.62% vs open (last 16.7400 at 2026-12-29 13:28 ET; signal_log 2026-12-29 other_major) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-29 13:17 ET: Sector Update: Energy <https://finance.yahoo.com/energy/articles/sector-energy-181708222.html> || MT Newswires 12-29 07:09 ET: NGL Energy Partners Sells Grand Mesa Pipeline <https://finance.yahoo.com/energy/articles/ngl-energy-partners-sells-grand-120919655.html> || Business Wire 12-29 06:31 ET: NGL Energy Partners LP Announces Sale of Grand Mesa Pipeline <https://finance.yahoo.com/energy/articles/ngl-energy-partners-lp-announces-113100912.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 XRX -9.89% vs prior close, -16.49% vs open (last 1.5950 at 2026-12-29 13:28 ET; signal_log 2026-12-29 negative_news; signal_log 2026-12-29 reversal) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investing.com 12-29 10:50 ET: Xerox pulls back following 140% monthly jump tied to offline archiving trade <https://finance.yahoo.com/markets/stocks/articles/xerox-pulls-back-following-140-155010680.html> || Associated Press 12-29 10:30 ET: BC-Most Active Stocks <https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017818.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 CRML +22.65% vs prior close, +16.35% vs open (last 4.3050 at 2026-12-29 13:28 ET; signal_log 2026-12-29 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-29 12:03 ET: Why Critical Metals Stock Popped on Tuesday <https://finance.yahoo.com/markets/stocks/articles/why-critical-metals-stock-popped-170347733.html> || Associated Press 12-29 10:30 ET: BC-Most Active Stocks <https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017818.html> || 24/7 Wall St. 12-29 09:51 ET: USA Rare Earth Is Up 7% Today and 43% in a Week on China Export Fears. What Will It Take to Get USAR Stock Back to $12? <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-7-today-145159575.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "--- movers run 2026-12-29 13:28 ET"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "PAPER TRADE 2026-12-29 | sleeve daytrade | BUY 0.258077 SPY @ $735.8477 (quote $735.4800 at 2026-12-29 13:28 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $189.91, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "PAPER TRADE 2026-12-29 | sleeve daytrade | SELL 3.285668 QNT @ $57.7980 (quote $57.8269 at 2026-12-29 13:00 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $189.90, fee $0.00 (0.00%) | beta 2.4 | DX STOP (5-min bar stop: 5-min bar 13:00 ET low 57.5800 crossed stop 57.8269) [sympathy; waived sympathy_readthrough; small_watch]"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "--- intraday run 2026-12-29 13:28 ET"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 UUUU -6.33% vs prior close, -5.67% vs open (last 6.6880 at 2026-12-29 12:29 ET; signal_log 2026-12-29 reversal) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 MRNA +6.75% vs prior close, +6.66% vs open (last 250.6600 at 2026-12-29 12:29 ET; held (momentum); signal_log 2026-12-29 legal_positive; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 12-29 11:54 ET: Moderna Soars 7% as Appeals Court Spares It $1.3 Billion COVID Vaccine Patent Payment <https://finance.yahoo.com/markets/stocks/articles/moderna-soars-7-appeals-court-165409950.html> || MT Newswires 12-29 11:10 ET: Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case <https://finance.yahoo.com/healthcare/articles/moderna-wins-appeals-court-ruling-161020567.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 XRX -10.45% vs prior close, -17.02% vs open (last 1.5850 at 2026-12-29 12:29 ET; signal_log 2026-12-29 negative_news; signal_log 2026-12-29 reversal) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investing.com 12-29 10:50 ET: Xerox pulls back following 140% monthly jump tied to offline archiving trade <https://finance.yahoo.com/markets/stocks/articles/xerox-pulls-back-following-140-155010680.html> || Associated Press 12-29 10:30 ET: BC-Most Active Stocks <https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017818.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 IONQ +10.57% vs prior close, +2.20% vs open (last 32.6950 at 2026-12-29 12:29 ET; signal_log 2026-12-29 index_inclusion) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-29 11:33 ET: Why IonQ Stock Jumped Today <https://finance.yahoo.com/markets/stocks/articles/why-ionq-stock-jumped-today-163344728.html> || 24/7 Wall St. 12-29 11:23 ET: IonQ Just Got an Invitation From the S&P and Shares Jumped 12%. Is It Too Late to Start Investing in Quantum Computing? <https://finance.yahoo.com/markets/stocks/articles/ionq-just-got-invitation-p-162321460.html> || Yahoo Finance 12-29 10:56 ET: IonQ to join S&P MidCap 400, lifting quantum stocks <https://finance.yahoo.com/markets/stocks/article/ionq-to-join-sp-midcap-400-lifting-quantum-stocks-155636082.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 CRML +19.94% vs prior close, +13.78% vs open (last 4.2100 at 2026-12-29 12:29 ET; signal_log 2026-12-29 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-29 12:03 ET: Why Critical Metals Stock Popped on Tuesday <https://finance.yahoo.com/markets/stocks/articles/why-critical-metals-stock-popped-170347733.html> || 24/7 Wall St. 12-29 09:51 ET: USA Rare Earth Is Up 7% Today and 43% in a Week on China Export Fears. What Will It Take to Get USAR Stock Back to $12? <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-7-today-145159575.html> || 24/7 Wall St. 12-29 08:27 ET: Critical Metals Plummeted 50% in 2026: Multiple Analysts Expect It To Double, With One Predicting It Triples in Price <https://finance.yahoo.com/markets/stocks/articles/critical-metals-plummeted-50-2026-132707194.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "--- movers run 2026-12-29 12:29 ET"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 MRNA +6.18% vs prior close, +6.09% vs open (last 249.3300 at 2026-12-29 11:33 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-29 11:10 ET: Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case <https://finance.yahoo.com/healthcare/articles/moderna-wins-appeals-court-ruling-161020567.html> || Simply Wall St. 12-29 08:07 ET: US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws <https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130726886.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 IONQ +9.30% vs prior close, +1.03% vs open (last 32.3200 at 2026-12-29 11:33 ET; signal_log 2026-12-29 index_inclusion) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 XRX -13.56% vs prior close, -19.90% vs open (last 1.5300 at 2026-12-29 11:33 ET; signal_log 2026-12-29 negative_news; signal_log 2026-12-29 reversal) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investing.com 12-29 10:50 ET: Xerox pulls back following 140% monthly jump tied to offline archiving trade <https://finance.yahoo.com/markets/stocks/articles/xerox-pulls-back-following-140-155010680.html> || Associated Press 12-29 10:30 ET: BC-Most Active Stocks <https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017818.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "MOVER 2026-12-29 CRML +19.23% vs prior close, +13.11% vs open (last 4.1850 at 2026-12-29 11:33 ET; signal_log 2026-12-29 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-29 09:51 ET: USA Rare Earth Is Up 7% Today and 43% in a Week on China Export Fears. What Will It Take to Get USAR Stock Back to $12? <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-7-today-145159575.html> || 24/7 Wall St. 12-29 08:27 ET: Critical Metals Plummeted 50% in 2026: Multiple Analysts Expect It To Double, With One Predicting It Triples in Price <https://finance.yahoo.com/markets/stocks/articles/critical-metals-plummeted-50-2026-132707194.html> || Yahoo Finance 12-28 14:15 ET: Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning. <https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html>"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "--- movers run 2026-12-29 11:33 ET"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "INVALIDATION BREACHED DX day-QNT-2026-12-29 QNT: low 59.2300 <= 59.3600 (5-min bars) | QNT loses prior close 59.36 = IONQ sympathy failed (6 AM review, alert only) | AWARENESS ONLY: no order, stop unchanged"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "--- intraday run 2026-12-29 11:33 ET"
+  },
+  {
+   "date": "2026-12-29",
    "text": "PAPER TRADE 2026-12-29 | sleeve daytrade | BUY 3.285668 QNT @ $60.8704 (quote $60.8400 at 2026-12-29 10:40 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 2.4 | DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | DX2_sympathy up: quantum competitor QNT read-through from leader IONQ on S&P MidCap 400 inclusion (effective 2027-01-04). At Yahoo 10:39 ET IONQ +13.35%; QBTS +6.08%, QNT +2.64%, INFQ +4.15%. Reused 2026-12-29 6 AM Sonnet review: conditional sympathy support, half size because catalyst is IONQ-specific; reviewers split on ranking. | sources: S&P Dow Jones Indices (PR Newswire): https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html"
   },
   {
@@ -16446,110 +16542,6 @@
   {
    "date": "2026-12-23",
    "text": "MOVER 2026-12-23 KMPR +7.86% vs prior close, +0.27% vs open (last 29.7900 at 2026-12-23 14:34 ET; held (fiveday); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-22 14:39 ET: Kemper Shares Rise After Raymond James Upgrade <https://finance.yahoo.com/markets/stocks/articles/kemper-shares-rise-raymond-james-193949527.html> || The Fly 12-22 09:37 ET: Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls <https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-affirm-upgraded-wall-134559486.html> || Investing.com 12-22 08:13 ET: Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook <https://finance.yahoo.com/markets/stocks/articles/raymond-james-lifts-hartford-kemper-131317795.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 COHR -9.80% vs prior close, +5.53% vs open (last 256.6500 at 2026-12-23 14:34 ET; held (daytrade); signal_log 2026-12-23 bounce_watch; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Trefis 12-23 12:40 ET: Is Coherent Stock Safer Or Riskier Than A Year Ago? <https://finance.yahoo.com/markets/stocks/articles/coherent-stock-safer-riskier-ago-174004932.html> || 24/7 Wall St. 12-23 11:55 ET: Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700? <https://finance.yahoo.com/markets/stocks/articles/lumentum-71-china-review-clouds-165509414.html> || 24/7 Wall St. 12-23 10:23 ET: Cadence Stock Just Had Its Worst Day Since December 2008 <https://finance.yahoo.com/markets/stocks/articles/cadence-stock-just-had-worst-152353819.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- movers run 2026-12-23 14:34 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER TRADE 2026-12-23 | sleeve daytrade | BUY 5.094942 CNK @ $39.2546 (quote $39.2350 at 2026-12-23 13:33 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 0.3 | DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | DX2_sympathy small_watch (reviewer_split: S1/S3 unknown-weak, S2 reject on thin holiday vol ~29.5% 5d avg); uncorrelated diversification, above VWAP 38.99 near HOD, lagging DIS +3.5%; low-RVOL tag | sources: Benzinga/MarketBeat: https://www.benzinga.com/trading-ideas/movers/26/12/64386969/disney-stock-moves-higher-as-avengers-doomsday-joins-1-billion-club"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER TRADE 2026-12-23 | sleeve daytrade | SELL 0.273187 SPY @ $732.0988 (quote $732.4650 at 2026-12-23 13:34 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.0 | fund CNK from idle SPY"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- dx stock run 2026-12-23 13:34 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER TRADE 2026-12-23 | sleeve daytrade | BUY 0.784429 COHR @ $254.9624 (quote $254.8350 at 2026-12-23 13:34 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 3.5 | DX v0.5.11 bounce (waived: bounce_reversal) [small_watch v0.5.17] | DX3_bounce small_watch (reviewer_split: S1/S2 cautious support, S3 reject on AMD/MRVL correlation & China retaliation risk); COHR -10.4% pc / +4.8% vs open, above VWAP 252.18 near HOD on ~90% 5d avg vol; TIKR notes bill excludes lasers/transceivers; correlated tag | sources: TIKR: https://www.tikr.com/blog/coherent-sinks-13-astera-labs-down-7-as-house-unanimously-passes-chip-export-curbs"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "PAPER TRADE 2026-12-23 | sleeve daytrade | SELL 0.273187 SPY @ $732.0988 (quote $732.4650 at 2026-12-23 13:34 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.0 | fund COHR from idle SPY"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- dx stock run 2026-12-23 13:34 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "DX REJECTED CNK (sympathy, small_watch): sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- dx stock run 2026-12-23 13:34 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "DX REJECTED COHR (bounce, small_watch): bounce needs --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major')"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- dx stock run 2026-12-23 13:34 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 BE +2.85% vs prior close, +6.16% vs open (last 216.7300 at 2026-12-23 13:29 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Zacks 12-23 09:40 ET: Renewable Energy & Storage Stocks to Buy Ahead of a Record '27 AI-Driven Surge <https://finance.yahoo.com/energy/articles/renewable-energy-storage-stocks-buy-144000045.html> || 24/7 Wall St. 12-23 08:38 ET: Solar Stocks Are Surging Again. The Last Clean Energy Mania Offers a Lesson. <https://finance.yahoo.com/energy/articles/solar-stocks-surging-again-last-133847488.html> || Stocktwits 12-23 01:17 ET: Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky <https://finance.yahoo.com/markets/stocks/articles/jim-cramer-weighs-2027-ai-061725372.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 AMD -5.18% vs prior close, +1.86% vs open (last 478.7600 at 2026-12-23 13:29 ET; held (daytrade); held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Trefis 12-23 13:10 ET: Why Did Marvell Stock Fall On Tuesday? <https://finance.yahoo.com/markets/stocks/articles/why-did-marvell-stock-fall-181004762.html> || 24/7 Wall St. 12-23 13:00 ET: Nvidia Fell 4.6% and AMD Dropped 5.8%. Should Investors Buy the AI Chip Sell-Off Heading Into 2027? <https://finance.yahoo.com/technology/ai/articles/nvidia-fell-4-6-amd-180054384.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 KBH +5.27% vs prior close, +1.73% vs open (last 39.6850 at 2026-12-23 13:29 ET; signal_log 2026-12-23 earnings_miss) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Stocktwits 12-23 12:28 ET: KB Home Stock In Focus As Analysts Cut Price Targets After Q4 Miss, Weak Q1 Outlook <https://finance.yahoo.com/markets/stocks/articles/kb-home-stock-focus-analysts-172810443.html> || Motley Fool 12-23 10:28 ET: KB Home (KBH) Q4 2026 Earnings Call Transcript <https://finance.yahoo.com/real-estate/articles/kb-home-kbh-q4-2026-152826121.html> || Proactive 12-23 10:11 ET: KB Home warns of weak start to 2027 as housing demand deteriorates <https://finance.yahoo.com/real-estate/articles/kb-home-warns-weak-start-151100674.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 TREX +5.45% vs prior close, -1.45% vs open (last 51.1950 at 2026-12-23 13:29 ET; signal_log 2026-12-23 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 GRAL -5.62% vs prior close, +1.00% vs open (last 86.5000 at 2026-12-23 13:29 ET; signal_log 2026-12-17 offering_shock) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-22 16:25 ET: GRAIL Closes Upsized $402.6 Million Stock Offering <https://finance.yahoo.com/healthcare/articles/grail-closes-upsized-402-6-212507325.html> || PR Newswire 12-22 16:02 ET: GRAIL Announces Closing of $402.6 Million Underwritten Public Offering of Common Stock and Pre-Funded Warrants, Including Full Exercise of Underwriters' Option to Purchase Additional Shares <https://finance.yahoo.com/healthcare/articles/grail-announces-closing-402-6-210200830.html> || PR Newswire 12-17 16:02 ET: GRAIL to Present at the J.P. Morgan 2027 Healthcare Conference <https://finance.yahoo.com/healthcare/articles/grail-present-j-p-morgan-210200325.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 SNDK -6.39% vs prior close, +1.34% vs open (last 85.9800 at 2026-12-23 13:29 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 ARHS -7.25% vs prior close, -3.45% vs open (last 10.3600 at 2026-12-23 13:29 ET; signal_log 2026-12-17 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Investing.com 12-22 03:13 ET: Jefferies identifies key opportunities and risks for hardlines retailers in 2027 <https://finance.yahoo.com/markets/stocks/articles/jefferies-identifies-key-opportunities-risks-081302369.html> || GlobeNewswire 12-18 09:00 ET: Arhaus Opens Its First Oregon Showroom in Portland <https://finance.yahoo.com/real-estate/articles/arhaus-opens-first-oregon-showroom-140000109.html> || MT Newswires 12-17 15:38 ET: Arhaus Shares Rise After Tesley Advisory Upgrade <https://finance.yahoo.com/markets/stocks/articles/arhaus-shares-rise-tesley-advisory-203813357.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 KMPR +7.49% vs prior close, -0.07% vs open (last 29.6900 at 2026-12-23 13:29 ET; held (fiveday); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-22 14:39 ET: Kemper Shares Rise After Raymond James Upgrade <https://finance.yahoo.com/markets/stocks/articles/kemper-shares-rise-raymond-james-193949527.html> || The Fly 12-22 09:37 ET: Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls <https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-affirm-upgraded-wall-134559486.html> || Investing.com 12-22 08:13 ET: Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook <https://finance.yahoo.com/markets/stocks/articles/raymond-james-lifts-hartford-kemper-131317795.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 MRVL -7.88% vs prior close, +1.97% vs open (last 161.1200 at 2026-12-23 13:29 ET; held (daytrade); signal_log 2026-12-22 bounce_watch; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Trefis 12-23 13:10 ET: Why Did Marvell Stock Fall On Tuesday? <https://finance.yahoo.com/markets/stocks/articles/why-did-marvell-stock-fall-181004762.html> || 24/7 Wall St. 12-23 11:55 ET: Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700? <https://finance.yahoo.com/markets/stocks/articles/lumentum-71-china-review-clouds-165509414.html> || Simply Wall St. 12-23 11:08 ET: Marvell Technology (MRVL) Receives NIST Certification For Post Quantum Security <https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-receives-nist-160811660.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 LITE -8.24% vs prior close, +2.09% vs open (last 632.0000 at 2026-12-23 13:29 ET; held (momentum); signal_log 2026-12-22 bounce_watch; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-23 11:55 ET: Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700? <https://finance.yahoo.com/markets/stocks/articles/lumentum-71-china-review-clouds-165509414.html> || 24/7 Wall St. 12-23 10:02 ET: Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading <https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-150201187.html> || MT Newswires 12-23 09:12 ET: Sector Update: Tech Stocks Fall Premarket Wednesday <https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-fall-premarket-141213689.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "--- movers run 2026-12-23 13:29 ET"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 KBH +5.01% vs prior close, +1.49% vs open (last 39.5900 at 2026-12-23 12:26 ET; signal_log 2026-12-23 earnings_miss) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Motley Fool 12-23 10:28 ET: KB Home (KBH) Q4 2026 Earnings Call Transcript <https://finance.yahoo.com/real-estate/articles/kb-home-kbh-q4-2026-152826121.html> || Proactive 12-23 10:11 ET: KB Home warns of weak start to 2027 as housing demand deteriorates <https://finance.yahoo.com/real-estate/articles/kb-home-warns-weak-start-151100674.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 AMD -6.14% vs prior close, +0.84% vs open (last 473.9400 at 2026-12-23 12:26 ET; held (daytrade); held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 12-23 11:50 ET: Jim Cramer: Micron\u2019s Contracts Make It \u201cLess Cyclical Than the Skeptics Think.\u201d So Why Does It Trade Like a Commodity? <https://finance.yahoo.com/markets/stocks/articles/jim-cramer-micron-contracts-less-165039048.html> || 24/7 Wall St. 12-23 11:03 ET: Cathie Wood\u2019s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch <https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-boosted-taiwan-160308704.html> || 24/7 Wall St. 12-23 10:33 ET: AMD Could Win Big Even if It Never Becomes the Next Nvidia <https://finance.yahoo.com/markets/stocks/articles/amd-could-win-big-even-153300050.html>"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "MOVER 2026-12-23 SNDK -6.86% vs prior close, +0.83% vs open (last 85.5450 at 2026-12-23 12:26 ET; held (momentum); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MarketBeat 12-23 12:15 ET: Meta and SpaceX Just Scored Big Wins Against One of AI's Biggest Headwinds <https://finance.yahoo.com/technology/ai/articles/meta-spacex-just-scored-big-171500864.html> || Zacks 12-23 10:43 ET: Sandisk Jumps 191% Year to Date: Time to Buy, Sell or Hold the Stock? <https://finance.yahoo.com/markets/stocks/articles/sandisk-jumps-191-date-time-154300734.html> || 24/7 Wall St. 12-23 10:27 ET: Western Digital vs. SanDisk: Inference Data Is Booming, So Why Are Both Still Trapped in the Penalty Box? <https://finance.yahoo.com/markets/stocks/articles/western-digital-vs-sandisk-inference-152718828.html>"
   }
  ],
  "latest_reflection": {
