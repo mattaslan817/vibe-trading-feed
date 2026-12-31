@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-30T16:53:04-05:00",
+ "generated_at": "2026-12-31T10:33:59-05:00",
  "as_of_date": "2026-12-30",
  "disclaimer": "Paper trading only. Not investment advice. Backtests and paper results don't promise future returns.",
  "paper_only": true,
@@ -18,7 +18,7 @@
   "pre_deposit_close": null,
   "cash": 0.0,
   "open_positions": 54,
-  "realized_pnl": -316.46,
+  "realized_pnl": -286.67,
   "valuation_note": "Valued at the last close or quote already recorded in the ledgers; not live prices."
  },
  "benchmark": {
@@ -2489,7 +2489,7 @@
    "cap": "waived (owner-directed assessment size; not a promotion)",
    "parked": false,
    "pre_deposit_close": null,
-   "open_positions": 2,
+   "open_positions": 1,
    "realized_pnl": -146.82,
    "base_weight": 0.15,
    "experimental": true,
@@ -2511,8 +2511,8 @@
    "cap": "waived (owner-directed assessment size; not a promotion)",
    "parked": false,
    "pre_deposit_close": null,
-   "open_positions": 13,
-   "realized_pnl": -134.91,
+   "open_positions": 20,
+   "realized_pnl": -105.12,
    "base_weight": 0.0,
    "experimental": true,
    "note": "idle cash held in SPY; TWR; contributions $10,000.00 (nav.csv); DX experiment v0.5.11"
@@ -2909,11 +2909,11 @@
    "is_idle_cash_in_spy": true,
    "entry_date": "2026-11-11",
    "entry_time_et": "2026-11-11 16:00 ET (official close; post-close contribution sweep)",
-   "shares": 8.353129,
-   "entry_price": 719.8334,
+   "shares": 5.642592,
+   "entry_price": 720.3242,
    "last_price": 729.61,
-   "cost_basis": 6012.86,
-   "market_value": 6094.53,
+   "cost_basis": 4064.5,
+   "market_value": 4116.89,
    "unrealized_pnl": 78.62,
    "pnl_pct": 1.307,
    "stop_price": null,
@@ -3075,31 +3075,6 @@
    "reason": "idle sleeve cash held in SPY (v0.5)",
    "beta60": 1.0,
    "corr60": 1.0
-  },
-  {
-   "ticker": "VSTS",
-   "sleeve": "signals",
-   "lot_id": "sig-VSTS-2026-12-02",
-   "status": "open",
-   "is_idle_cash_in_spy": false,
-   "entry_date": "2026-12-02",
-   "entry_time_et": "2026-12-02 09:30 ET (official open)",
-   "shares": 29.25486,
-   "entry_price": 16.5583,
-   "last_price": 16.39,
-   "cost_basis": 484.41,
-   "market_value": 479.49,
-   "unrealized_pnl": -5.16,
-   "pnl_pct": -1.066,
-   "stop_price": 15.2336,
-   "target_price": 19.8699,
-   "exit_by_date": "2026-12-31",
-   "report_date": null,
-   "signal_type": "signal (v0.3-v0.4.1 rules)",
-   "signal_link": "https://www.investing.com/news/analyst-ratings/baird-upgrades-vestis-stock-rating-to-outperform-on-turnaround-progress-93CH-5060526",
-   "reason": "Signals v0.5.1 two evidence types: FQ4 earnings beat adj EPS 0.21 vs 0.17 (TheFly 07:06 ET 12-01: https://www.tipranks.com/news/the-fly/vestis-reports-q4-adjusted-eps-21c-consensus-17c-thefly-news) + Baird Neutral->Outperform PT 21 (Investing.com 02:43 ET 12-02: https://www.investing.com/news/analyst-ratings/baird-upgrades-vestis-stock-rating-to-outperform-on-turnaround-progress-93CH-5060526; StreetInsider https://www.streetinsider.com/Analyst+Comments/Baird+Upgrades+Vestis+Corp+%28VSTS%29+to+Outperform/27423506.html); pc 15.78 > 50d 14.29; caution: rev slight miss, extended (+8% 12-01), one AI aggregator blurb contradicts consensus (unverified); Sonnet 6/6 + synthesis SUPPORT; found 2026-12-02 05:49 ET (6AM run); also held DX + 5-day",
-   "beta60": 1.06,
-   "corr60": 0.59
   },
   {
    "ticker": "SNY",
@@ -3852,31 +3827,6 @@
    "corr60": 0.48
   },
   {
-   "ticker": "BB",
-   "sleeve": "daytrade",
-   "lot_id": "dx-BB-2026-12-30",
-   "status": "open",
-   "is_idle_cash_in_spy": false,
-   "entry_date": "2026-12-30",
-   "entry_time_et": "2026-12-30 09:30 ET (official open)",
-   "shares": 29.246532,
-   "entry_price": 13.6768,
-   "last_price": 14.46,
-   "cost_basis": 400.0,
-   "market_value": 422.9,
-   "unrealized_pnl": 22.69,
-   "pnl_pct": 5.673,
-   "stop_price": 12.993,
-   "target_price": 14.7026,
-   "exit_by_date": "2027-01-07",
-   "report_date": null,
-   "signal_type": "day-trade experiment v0.5.11",
-   "signal_link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "reason": "DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity sector read-through from three separate cyber incidents: four Asian bank cyberattacks (CNBC, published 2026-12-29 20:42 ET), Wyoming state cyber emergency (EconoTimes 2026-12-29), and Google Gemini code theft (Reuters 2026-12-29). BB prior close above 50-day average; premarket gap above 3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html | EconoTimes: https://econotimes.com/Wyoming-Declares-Emergency-After-Cyberattacks-Disrupt-State-Systems-1790488 | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
-   "beta60": 1.97,
-   "corr60": 0.6
-  },
-  {
    "ticker": "NTSK",
    "sleeve": "daytrade",
    "lot_id": "dx-NTSK-2026-12-30",
@@ -4000,9 +3950,226 @@
    "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | DX2 sympathy: RBRK +9.98% vs pc at 10:35 ET on cyberattack read-through (Asian banks, Wyoming, Gemini breach); FFIV fresh 10:35 ET quote above pc 456.97, move < 50% of RBRK's; half size because no specialist review this hour | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
    "beta60": 1.1,
    "corr60": 0.36
+  },
+  {
+   "ticker": "RBRK",
+   "sleeve": "daytrade",
+   "lot_id": "dx-RBRK-2026-12-31",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-31",
+   "entry_time_et": "2026-12-31 09:30 ET (official open)",
+   "shares": 2.35509,
+   "entry_price": 169.8449,
+   "last_price": 169.76,
+   "cost_basis": 400.0,
+   "market_value": 399.8,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 161.6472,
+   "target_price": 182.1414,
+   "exit_by_date": "2027-01-08",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-targeted-hacking-092437153.html",
+   "reason": "DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity read-through: Anthropic foiled break-in attempts similar to Google's Gemini code theft (MT Newswires 2026-12-31 04:24 ET, originally Reuters 2026-12-30); Google Gemini code theft (Reuters 2026-12-29). RBRK prior close above 50-day; premarket gap above 3%; no clearly negative company news found. | sources: MT Newswires: https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-targeted-hacking-092437153.html | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+   "beta60": 1.76,
+   "corr60": 0.45
+  },
+  {
+   "ticker": "OXY",
+   "sleeve": "daytrade",
+   "lot_id": "dx-OXY-2026-12-31",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-31",
+   "entry_time_et": "2026-12-31 09:30 ET (official open)",
+   "shares": 7.417441,
+   "entry_price": 53.927,
+   "last_price": 53.9,
+   "cost_basis": 400.0,
+   "market_value": 399.8,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 52.6964,
+   "target_price": 55.7727,
+   "exit_by_date": "2027-01-08",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "reason": "DX v0.5.11 one_filter (waived: ma50) | Oil sector read-through: CNBC 2026-12-31 03:40 ET relaying New York Times report that Trump is weighing new Iran strikes; separate Houthi claimed attacks on Saudi energy sites (Al Jazeera 2026-12-30). OXY prior close below 50-day; premarket gap <=3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html | Al Jazeera: https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "beta60": 0.08,
+   "corr60": 0.06
+  },
+  {
+   "ticker": "XOM",
+   "sleeve": "daytrade",
+   "lot_id": "dx-XOM-2026-12-31",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-31",
+   "entry_time_et": "2026-12-31 09:30 ET (official open)",
+   "shares": 2.443915,
+   "entry_price": 163.6718,
+   "last_price": 163.59,
+   "cost_basis": 400.0,
+   "market_value": 399.8,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 160.3984,
+   "target_price": 168.5819,
+   "exit_by_date": "2027-01-08",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "reason": "DX v0.5.11 one_filter (waived: ma50) | Oil sector read-through: CNBC 2026-12-31 03:40 ET relaying New York Times report that Trump is weighing new Iran strikes; separate Houthi claimed attacks on Saudi energy sites (Al Jazeera 2026-12-30). XOM prior close below 50-day; premarket gap <=3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html | Al Jazeera: https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "beta60": 0.07,
+   "corr60": 0.05
+  },
+  {
+   "ticker": "CVX",
+   "sleeve": "daytrade",
+   "lot_id": "dx-CVX-2026-12-31",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-31",
+   "entry_time_et": "2026-12-31 09:30 ET (official open)",
+   "shares": 1.85906,
+   "entry_price": 215.1625,
+   "last_price": 215.055,
+   "cost_basis": 400.0,
+   "market_value": 399.8,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 210.8593,
+   "target_price": 221.6174,
+   "exit_by_date": "2027-01-08",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "reason": "DX v0.5.11 one_filter (waived: ma50) | Oil sector read-through: CNBC 2026-12-31 03:40 ET relaying New York Times report that Trump is weighing new Iran strikes; separate Houthi claimed attacks on Saudi energy sites (Al Jazeera 2026-12-30). CVX prior close below 50-day; premarket gap <=3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html | Al Jazeera: https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "beta60": 0.03,
+   "corr60": 0.03
+  },
+  {
+   "ticker": "RIO",
+   "sleeve": "daytrade",
+   "lot_id": "day-RIO-2026-12-31",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-31",
+   "entry_time_et": "2026-12-31 10:33 ET",
+   "shares": 2.55954,
+   "entry_price": 78.139,
+   "last_price": 78.1,
+   "cost_basis": 200.0,
+   "market_value": 199.9,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 76.5763,
+   "target_price": 80.4832,
+   "exit_by_date": "2027-01-04",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ | MT Newswires via Yahoo: https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html",
+   "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | 10:35 ET check: FCX +13.8% vs pc 50.03; RIO +2.4% above pc 76.35, <50% of leader move. Small_watch, no specialist review. Warning below 76.35. | sources: White House: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ | MT Newswires via Yahoo: https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html",
+   "beta60": 0.88,
+   "corr60": 0.66
+  },
+  {
+   "ticker": "BHP",
+   "sleeve": "daytrade",
+   "lot_id": "day-BHP-2026-12-31",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-31",
+   "entry_time_et": "2026-12-31 10:33 ET",
+   "shares": 2.629226,
+   "entry_price": 76.068,
+   "last_price": 76.03,
+   "cost_basis": 200.0,
+   "market_value": 199.9,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 74.3729,
+   "target_price": 78.6107,
+   "exit_by_date": "2027-01-04",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ | MT Newswires via Yahoo: https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html",
+   "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | 10:35 ET check: FCX +13.8% vs pc 50.03; BHP +2.6% above pc 74.19, <50% of leader move. Small_watch, no specialist review. Warning below 74.19. | sources: White House: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ | MT Newswires via Yahoo: https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html",
+   "beta60": 1.11,
+   "corr60": 0.7
+  },
+  {
+   "ticker": "NEM",
+   "sleeve": "daytrade",
+   "lot_id": "day-NEM-2026-12-31",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-31",
+   "entry_time_et": "2026-12-31 10:33 ET",
+   "shares": 1.863522,
+   "entry_price": 107.3236,
+   "last_price": 107.27,
+   "cost_basis": 200.0,
+   "market_value": 199.9,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 104.6159,
+   "target_price": 111.3853,
+   "exit_by_date": "2027-01-04",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ | MT Newswires via Yahoo: https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html",
+   "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | 10:35 ET check: FCX +13.8%; NEM +2.5% above pc 104.77, <50% of leader move; weak copper link. Small_watch, no specialist review. Warning below 104.77. | sources: White House: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ | MT Newswires via Yahoo: https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html",
+   "beta60": 1.19,
+   "corr60": 0.56
+  },
+  {
+   "ticker": "HOOD",
+   "sleeve": "daytrade",
+   "lot_id": "day-HOOD-2026-12-31",
+   "status": "open",
+   "is_idle_cash_in_spy": false,
+   "entry_date": "2026-12-31",
+   "entry_time_et": "2026-12-31 10:33 ET",
+   "shares": 2.833131,
+   "entry_price": 70.5933,
+   "last_price": 70.558,
+   "cost_basis": 200.0,
+   "market_value": 199.9,
+   "unrealized_pnl": null,
+   "pnl_pct": null,
+   "stop_price": 67.4161,
+   "target_price": 75.3591,
+   "exit_by_date": "2027-01-04",
+   "report_date": null,
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html",
+   "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | 10:35 ET check: MSTR +5.8% vs pc 62.42; HOOD +0.5% above pc 70.28, <50% of leader move, below VWAP. Small_watch, no specialist review. Warning below 70.28. | sources: Investing.com via Yahoo: https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html",
+   "beta60": 2.43,
+   "corr60": 0.82
   }
  ],
  "closed_trades": [
+  {
+   "ticker": "BB",
+   "sleeve": "daytrade",
+   "lot_id": "dx-BB-2026-12-30",
+   "entry_date": "2026-12-30",
+   "entry_price": 13.6768,
+   "exit_date": "2026-12-31",
+   "exit_price": 14.6952,
+   "shares": 29.246532,
+   "pnl": 29.79,
+   "return_pct": 7.446,
+   "fees": 0.0,
+   "days_held": 1.0,
+   "exit_reason": "DX TARGET (5-min bar target: 5-min bar 09:35 ET high 14.8200 crossed target 14.7026) [one_filter; waived gap_up_3pct]",
+   "signal_type": "day-trade experiment v0.5.11",
+   "signal_link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+  },
   {
    "ticker": "S",
    "sleeve": "daytrade",
@@ -8288,6 +8455,294 @@
  ],
  "recent_fills": [
   {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 10:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "HOOD",
+   "side": "buy",
+   "shares": 2.833131,
+   "quote_price": 70.558,
+   "fill_price": 70.5933,
+   "notional": 200.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | 10:35 ET check: MSTR +5.8% vs pc 62.42; HOOD +0.5% above pc 70.28, <50% of leader move, below VWAP. Small_watch, no specialist review. Warning below 70.28. | sources: Investing.com via Yahoo: https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html",
+   "beta60": 2.43,
+   "corr60": 0.82
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 10:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.27625,
+   "quote_price": 724.345,
+   "fill_price": 723.9828,
+   "notional": 200.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "fund HOOD from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 10:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "NEM",
+   "side": "buy",
+   "shares": 1.863522,
+   "quote_price": 107.27,
+   "fill_price": 107.3236,
+   "notional": 200.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | 10:35 ET check: FCX +13.8%; NEM +2.5% above pc 104.77, <50% of leader move; weak copper link. Small_watch, no specialist review. Warning below 104.77. | sources: White House: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ | MT Newswires via Yahoo: https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html",
+   "beta60": 1.19,
+   "corr60": 0.56
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 10:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.276236,
+   "quote_price": 724.381,
+   "fill_price": 724.0188,
+   "notional": 200.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "fund NEM from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 10:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "BHP",
+   "side": "buy",
+   "shares": 2.629226,
+   "quote_price": 76.03,
+   "fill_price": 76.068,
+   "notional": 200.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | 10:35 ET check: FCX +13.8% vs pc 50.03; BHP +2.6% above pc 74.19, <50% of leader move. Small_watch, no specialist review. Warning below 74.19. | sources: White House: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ | MT Newswires via Yahoo: https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html",
+   "beta60": 1.11,
+   "corr60": 0.7
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 10:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.276257,
+   "quote_price": 724.325,
+   "fill_price": 723.9628,
+   "notional": 200.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "fund BHP from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 10:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "RIO",
+   "side": "buy",
+   "shares": 2.55954,
+   "quote_price": 78.1,
+   "fill_price": 78.139,
+   "notional": 200.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | 10:35 ET check: FCX +13.8% vs pc 50.03; RIO +2.4% above pc 76.35, <50% of leader move. Small_watch, no specialist review. Warning below 76.35. | sources: White House: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ | MT Newswires via Yahoo: https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html",
+   "beta60": 0.88,
+   "corr60": 0.66
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 10:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.276259,
+   "quote_price": 724.32,
+   "fill_price": 723.9578,
+   "notional": 200.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "fund RIO from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 10:31 ET",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "buy",
+   "shares": 0.592462,
+   "quote_price": 725.06,
+   "fill_price": 725.4225,
+   "notional": 429.79,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
+   "reason": "idle sleeve cash held in SPY (v0.5)",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 09:35 ET (5-min bar)",
+   "sleeve": "daytrade",
+   "ticker": "BB",
+   "side": "sell",
+   "shares": 29.246532,
+   "quote_price": 14.7026,
+   "fill_price": 14.6952,
+   "notional": 429.79,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
+   "reason": "DX TARGET (5-min bar target: 5-min bar 09:35 ET high 14.8200 crossed target 14.7026) [one_filter; waived gap_up_3pct]",
+   "beta60": 1.97,
+   "corr60": 0.6
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "CVX",
+   "side": "buy",
+   "shares": 1.85906,
+   "quote_price": 215.055,
+   "fill_price": 215.1625,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "DX v0.5.11 one_filter (waived: ma50) | Oil sector read-through: CNBC 2026-12-31 03:40 ET relaying New York Times report that Trump is weighing new Iran strikes; separate Houthi claimed attacks on Saudi energy sites (Al Jazeera 2026-12-30). CVX prior close below 50-day; premarket gap <=3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html | Al Jazeera: https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "beta60": 0.03,
+   "corr60": 0.03
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.549499,
+   "quote_price": 728.3,
+   "fill_price": 727.9358,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund CVX from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "XOM",
+   "side": "buy",
+   "shares": 2.443915,
+   "quote_price": 163.59,
+   "fill_price": 163.6718,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "DX v0.5.11 one_filter (waived: ma50) | Oil sector read-through: CNBC 2026-12-31 03:40 ET relaying New York Times report that Trump is weighing new Iran strikes; separate Houthi claimed attacks on Saudi energy sites (Al Jazeera 2026-12-30). XOM prior close below 50-day; premarket gap <=3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html | Al Jazeera: https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "beta60": 0.07,
+   "corr60": 0.05
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.549499,
+   "quote_price": 728.3,
+   "fill_price": 727.9358,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund XOM from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "OXY",
+   "side": "buy",
+   "shares": 7.417441,
+   "quote_price": 53.9,
+   "fill_price": 53.927,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "DX v0.5.11 one_filter (waived: ma50) | Oil sector read-through: CNBC 2026-12-31 03:40 ET relaying New York Times report that Trump is weighing new Iran strikes; separate Houthi claimed attacks on Saudi energy sites (Al Jazeera 2026-12-30). OXY prior close below 50-day; premarket gap <=3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html | Al Jazeera: https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "beta60": 0.08,
+   "corr60": 0.06
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.549499,
+   "quote_price": 728.3,
+   "fill_price": 727.9358,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund OXY from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "RBRK",
+   "side": "buy",
+   "shares": 2.35509,
+   "quote_price": 169.76,
+   "fill_price": 169.8449,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity read-through: Anthropic foiled break-in attempts similar to Google's Gemini code theft (MT Newswires 2026-12-31 04:24 ET, originally Reuters 2026-12-30); Google Gemini code theft (Reuters 2026-12-29). RBRK prior close above 50-day; premarket gap above 3%; no clearly negative company news found. | sources: MT Newswires: https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-targeted-hacking-092437153.html | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+   "beta60": 1.76,
+   "corr60": 0.45
+  },
+  {
+   "date": "2026-12-31",
+   "time_et": "2026-12-31 09:30 ET (official open)",
+   "sleeve": "daytrade",
+   "ticker": "SPY",
+   "side": "sell",
+   "shares": 0.5495,
+   "quote_price": 728.3,
+   "fill_price": 727.9358,
+   "notional": 400.0,
+   "fee": 0.0,
+   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
+   "reason": "fund RBRK from idle SPY",
+   "beta60": 1.0,
+   "corr60": 1.0
+  },
+  {
    "date": "2026-12-30",
    "time_et": "2026-12-30 16:00 ET (daily close)",
    "sleeve": "fiveday",
@@ -9598,297 +10053,9 @@
    "reason": "idle sleeve cash held in SPY (v0.5)",
    "beta60": 1.0,
    "corr60": 1.0
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 16:00 ET (daily close)",
-   "sleeve": "daytrade",
-   "ticker": "MRVL",
-   "side": "sell",
-   "shares": 1.243391,
-   "quote_price": 164.58,
-   "fill_price": 164.4977,
-   "notional": 204.53,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-23 16:44 ET",
-   "reason": "DX TIME STOP (5 trading days) [bounce; waived bounce_reversal; small_watch]",
-   "beta60": 3.48,
-   "corr60": 0.78
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 16:00 ET (daily close)",
-   "sleeve": "daytrade",
-   "ticker": "AMD",
-   "side": "sell",
-   "shares": 0.425075,
-   "quote_price": 487.62,
-   "fill_price": 487.3762,
-   "notional": 207.17,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-23 16:44 ET",
-   "reason": "DX TIME STOP (5 trading days) [bounce; waived bounce_reversal; small_watch]",
-   "beta60": 3.33,
-   "corr60": 0.77
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 16:00 ET (daily close)",
-   "sleeve": "daytrade",
-   "ticker": "ACM",
-   "side": "sell",
-   "shares": 4.906125,
-   "quote_price": 81.34,
-   "fill_price": 81.2993,
-   "notional": 398.86,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar close, fetched 2026-12-23 16:44 ET",
-   "reason": "DX TIME STOP (5 trading days) [one_filter; waived two_source]",
-   "beta60": 0.38,
-   "corr60": 0.24
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 13:33 ET",
-   "sleeve": "daytrade",
-   "ticker": "CNK",
-   "side": "buy",
-   "shares": 5.094942,
-   "quote_price": 39.235,
-   "fill_price": 39.2546,
-   "notional": 200.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | DX2_sympathy small_watch (reviewer_split: S1/S3 unknown-weak, S2 reject on thin holiday vol ~29.5% 5d avg); uncorrelated diversification, above VWAP 38.99 near HOD, lagging DIS +3.5%; low-RVOL tag | sources: Benzinga/MarketBeat: https://www.benzinga.com/trading-ideas/movers/26/12/64386969/disney-stock-moves-higher-as-avengers-doomsday-joins-1-billion-club",
-   "beta60": 0.35,
-   "corr60": 0.23
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 13:34 ET",
-   "sleeve": "daytrade",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.273187,
-   "quote_price": 732.465,
-   "fill_price": 732.0988,
-   "notional": 200.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "fund CNK from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 13:34 ET",
-   "sleeve": "daytrade",
-   "ticker": "COHR",
-   "side": "buy",
-   "shares": 0.784429,
-   "quote_price": 254.835,
-   "fill_price": 254.9624,
-   "notional": 200.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "DX v0.5.11 bounce (waived: bounce_reversal) [small_watch v0.5.17] | DX3_bounce small_watch (reviewer_split: S1/S2 cautious support, S3 reject on AMD/MRVL correlation & China retaliation risk); COHR -10.4% pc / +4.8% vs open, above VWAP 252.18 near HOD on ~90% 5d avg vol; TIKR notes bill excludes lasers/transceivers; correlated tag | sources: TIKR: https://www.tikr.com/blog/coherent-sinks-13-astera-labs-down-7-as-house-unanimously-passes-chip-export-curbs",
-   "beta60": 3.5,
-   "corr60": 0.7
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 13:34 ET",
-   "sleeve": "daytrade",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.273187,
-   "quote_price": 732.465,
-   "fill_price": 732.0988,
-   "notional": 200.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "fund COHR from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 10:36 ET",
-   "sleeve": "signals",
-   "ticker": "SPY",
-   "side": "buy",
-   "shares": 0.625404,
-   "quote_price": 729.16,
-   "fill_price": 729.5246,
-   "notional": 456.25,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "idle sleeve cash held in SPY (v0.5)",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 10:32 ET",
-   "sleeve": "signals",
-   "ticker": "J",
-   "side": "sell",
-   "shares": 3.122592,
-   "quote_price": 146.185,
-   "fill_price": 146.1119,
-   "notional": 456.25,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "time exit: day-20 reached 2026-12-23, price 146.18 below 50d SMA 149.86",
-   "beta60": 0.87,
-   "corr60": 0.58
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 10:31 ET",
-   "sleeve": "daytrade",
-   "ticker": "SPY",
-   "side": "buy",
-   "shares": 0.564145,
-   "quote_price": 729.58,
-   "fill_price": 729.9448,
-   "notional": 411.79,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min)",
-   "reason": "idle sleeve cash held in SPY (v0.5)",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 09:55 ET (5-min bar)",
-   "sleeve": "daytrade",
-   "ticker": "PG",
-   "side": "sell",
-   "shares": 2.348243,
-   "quote_price": 175.4503,
-   "fill_price": 175.3626,
-   "notional": 411.79,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming)",
-   "reason": "DX TARGET (5-min bar target: 5-min bar 09:55 ET high 175.4800 crossed target 175.4503) [one_filter; waived two_source]",
-   "beta60": -0.02,
-   "corr60": -0.02
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 09:30 ET (official open)",
-   "sleeve": "daytrade",
-   "ticker": "AVGO",
-   "side": "buy",
-   "shares": 1.039144,
-   "quote_price": 384.74,
-   "fill_price": 384.9324,
-   "notional": 400.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "DX v0.5.11 one_filter (waived: two_source) | DX1 one_filter (waived two_source: 1 independent org, Erste Group Hold->Buy pub 06:20 ET, also covered by TipRanks/TheFly). Above 50d SMA ($388.94/$399.79 vs $334.94), PM $385.71 (-0.83%), no company-specific negative news (Tue -2.7% was sector-wide China chip bill). | sources: Erste Group (via Investing.com): https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-on-ai-revenue-surge-93CH-5102140",
-   "beta60": 1.95,
-   "corr60": 0.69
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 09:30 ET (official open)",
-   "sleeve": "daytrade",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.549341,
-   "quote_price": 728.51,
-   "fill_price": 728.1458,
-   "notional": 400.0,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "fund AVGO from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "AVGO",
-   "side": "buy",
-   "shares": 1.305554,
-   "quote_price": 384.74,
-   "fill_price": 384.9324,
-   "notional": 502.55,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "5-DAY v0.5.17 analyst_upgrade | Erste Group (Hans Engel) upgraded AVGO Hold->Buy (pub 06:20 ET) citing Q1 FY27 guide 8.7B (+100% YoY) and 6B AI semi revenue; confirmed on Investing.com & TipRanks/TheFly; PM 85.71 (-0.83% vs 12-22 close 88.94) | sources: Investing.com (Erste Group): https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-on-ai-revenue-surge-93CH-5102140 | found 2026-12-23 07:58 ET",
-   "beta60": 1.95,
-   "corr60": 0.69
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.690178,
-   "quote_price": 728.51,
-   "fill_price": 728.1458,
-   "notional": 502.55,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "fund AVGO from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "FHB",
-   "side": "buy",
-   "shares": 23.600407,
-   "quote_price": 21.3,
-   "fill_price": 21.3106,
-   "notional": 502.94,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "5-DAY v0.5.17 analyst_upgrade | StoneX upgraded First Hawaiian (FHB) Hold->Buy with 6 PT (~23% upside); .58B regional bank, 2.34M vol, no negative news | sources: StoneX Hold->Buy PT 6 (MarketBeat 2026-12-22; Benzinga 2026-12-22) | found 2026-12-22 15:28 ET",
-   "beta60": 0.34,
-   "corr60": 0.39
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "SPY",
-   "side": "sell",
-   "shares": 0.690713,
-   "quote_price": 728.51,
-   "fill_price": 728.1458,
-   "notional": 502.94,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "fund FHB from idle SPY",
-   "beta60": 1.0,
-   "corr60": 1.0
-  },
-  {
-   "date": "2026-12-23",
-   "time_et": "2026-12-23 09:30 ET (official open)",
-   "sleeve": "fiveday",
-   "ticker": "PAYX",
-   "side": "buy",
-   "shares": 4.568651,
-   "quote_price": 110.03,
-   "fill_price": 110.085,
-   "notional": 502.94,
-   "fee": 0.0,
-   "price_source": "Yahoo Finance chart endpoint, 1d bar open",
-   "reason": "5-DAY v0.5.17 earnings_beat | Q2 FY27 adj EPS \n.venv/bin/python paper/fiveday.py enter   --ticker PAYX   --signal earnings_beat   --found-at \"2026-12-22 14:36:00-05:00\"   --source \"Yahoo Finance / Investing.com (2026-12-22 09:24 ET); Benzinga; MarketBeat\"   --link \"https://finance.yahoo.com/markets/stocks/articles/paychex-beats-q2-estimates-raises-142409182.html\"   --reason \"Q2 FY27 adj EPS $1.30 vs $1.28 est, rev $1.63B (+4% YoY) vs $1.62B est, raised FY27 adj EPS outlook; intraday +0.62% vs prior close, no negative news\"\n\necho \"=== BOH FIVEDAY ===\"\n.venv/bin/python paper/fiveday.py enter   --ticker BOH   --signal analyst_upgrade   --found-at \"2026-12-22 14:36:00-05:00\"   --source \"StoneX Hold->Buy PT $68 (MarketBeat 2026-12-22; Benzinga 2026-12-22)\"   --link \"https://www.marketbeat.com/instant-alerts/analyst-bank-of-hawaii-nyse-boh-upgraded-to-buy-at-stonex-2026-12-22/\"   --reason \"StoneX upgraded Bank of Hawaii Hold->Buy PT $68 (+19.3% upside); two sources (MarketBeat, Benzinga); intraday +1.98% vs prior close, no recent negative news (KBW downgrade was Oct 29)\"\n\necho \"=== NEWS TIMES HELP ===\"\n.venv/bin/python paper/news_times.py --help 2>&1\n.30 vs \n.venv/bin/python paper/fiveday.py enter   --ticker PAYX   --signal earnings_beat   --found-at \"2026-12-22 14:36:00-05:00\"   --source \"Yahoo Finance / Investing.com (2026-12-22 09:24 ET); Benzinga; MarketBeat\"   --link \"https://finance.yahoo.com/markets/stocks/articles/paychex-beats-q2-estimates-raises-142409182.html\"   --reason \"Q2 FY27 adj EPS $1.30 vs $1.28 est, rev $1.63B (+4% YoY) vs $1.62B est, raised FY27 adj EPS outlook; intraday +0.62% vs prior close, no negative news\"\n\necho \"=== BOH FIVEDAY ===\"\n.venv/bin/python paper/fiveday.py enter   --ticker BOH   --signal analyst_upgrade   --found-at \"2026-12-22 14:36:00-05:00\"   --source \"StoneX Hold->Buy PT $68 (MarketBeat 2026-12-22; Benzinga 2026-12-22)\"   --link \"https://www.marketbeat.com/instant-alerts/analyst-bank-of-hawaii-nyse-boh-upgraded-to-buy-at-stonex-2026-12-22/\"   --reason \"StoneX upgraded Bank of Hawaii Hold->Buy PT $68 (+19.3% upside); two sources (MarketBeat, Benzinga); intraday +1.98% vs prior close, no recent negative news (KBW downgrade was Oct 29)\"\n\necho \"=== NEWS TIMES HELP ===\"\n.venv/bin/python paper/news_times.py --help 2>&1\n.28 est, rev \n.venv/bin/python paper/fiveday.py enter   --ticker PAYX   --signal earnings_beat   --found-at \"2026-12-22 14:36:00-05:00\"   --source \"Yahoo Finance / Investing.com (2026-12-22 09:24 ET); Benzinga; MarketBeat\"   --link \"https://finance.yahoo.com/markets/stocks/articles/paychex-beats-q2-estimates-raises-142409182.html\"   --reason \"Q2 FY27 adj EPS $1.30 vs $1.28 est, rev $1.63B (+4% YoY) vs $1.62B est, raised FY27 adj EPS outlook; intraday +0.62% vs prior close, no negative news\"\n\necho \"=== BOH FIVEDAY ===\"\n.venv/bin/python paper/fiveday.py enter   --ticker BOH   --signal analyst_upgrade   --found-at \"2026-12-22 14:36:00-05:00\"   --source \"StoneX Hold->Buy PT $68 (MarketBeat 2026-12-22; Benzinga 2026-12-22)\"   --link \"https://www.marketbeat.com/instant-alerts/analyst-bank-of-hawaii-nyse-boh-upgraded-to-buy-at-stonex-2026-12-22/\"   --reason \"StoneX upgraded Bank of Hawaii Hold->Buy PT $68 (+19.3% upside); two sources (MarketBeat, Benzinga); intraday +1.98% vs prior close, no recent negative news (KBW downgrade was Oct 29)\"\n\necho \"=== NEWS TIMES HELP ===\"\n.venv/bin/python paper/news_times.py --help 2>&1\n.63B (+4% YoY) vs \n.venv/bin/python paper/fiveday.py enter   --ticker PAYX   --signal earnings_beat   --found-at \"2026-12-22 14:36:00-05:00\"   --source \"Yahoo Finance / Investing.com (2026-12-22 09:24 ET); Benzinga; MarketBeat\"   --link \"https://finance.yahoo.com/markets/stocks/articles/paychex-beats-q2-estimates-raises-142409182.html\"   --reason \"Q2 FY27 adj EPS $1.30 vs $1.28 est, rev $1.63B (+4% YoY) vs $1.62B est, raised FY27 adj EPS outlook; intraday +0.62% vs prior close, no negative news\"\n\necho \"=== BOH FIVEDAY ===\"\n.venv/bin/python paper/fiveday.py enter   --ticker BOH   --signal analyst_upgrade   --found-at \"2026-12-22 14:36:00-05:00\"   --source \"StoneX Hold->Buy PT $68 (MarketBeat 2026-12-22; Benzinga 2026-12-22)\"   --link \"https://www.marketbeat.com/instant-alerts/analyst-bank-of-hawaii-nyse-boh-upgraded-to-buy-at-stonex-2026-12-22/\"   --reason \"StoneX upgraded Bank of Hawaii Hold->Buy PT $68 (+19.3% upside); two sources (MarketBeat, Benzinga); intraday +1.98% vs prior close, no recent negative news (KBW downgrade was Oct 29)\"\n\necho \"=== NEWS TIMES HELP ===\"\n.venv/bin/python paper/news_times.py --help 2>&1\n.62B est, raised FY27 adj EPS outlook; intraday +0.62% vs prior close, no negative news | sources: Yahoo Finance / Investing.com (2026-12-22 09:24 ET); Benzinga; MarketBeat | found 2026-12-22 14:36:00-05:00",
-   "beta60": -0.12,
-   "corr60": -0.09
   }
  ],
- "last_fill_date": "2026-12-30",
+ "last_fill_date": "2026-12-31",
  "pending_orders": [
   {
    "trade_date": "2026-12-02",
@@ -10072,6 +10239,38 @@
   }
  ],
  "skips": [
+  {
+   "date": "2026-12-31",
+   "logged_et": "2026-12-31 10:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "HOOD",
+   "rule": "dx_rejected",
+   "detail": "sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
+  },
+  {
+   "date": "2026-12-31",
+   "logged_et": "2026-12-31 10:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "NEM",
+   "rule": "dx_rejected",
+   "detail": "sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
+  },
+  {
+   "date": "2026-12-31",
+   "logged_et": "2026-12-31 10:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "BHP",
+   "rule": "dx_rejected",
+   "detail": "sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
+  },
+  {
+   "date": "2026-12-31",
+   "logged_et": "2026-12-31 10:33 ET",
+   "sleeve": "daytrade",
+   "ticker": "RIO",
+   "rule": "dx_rejected",
+   "detail": "sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
+  },
   {
    "date": "2026-12-30",
    "logged_et": "2026-12-30 10:36 ET",
@@ -10839,41 +11038,324 @@
    "ticker": "ORA",
    "rule": "fiveday_rejected",
    "detail": "no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "logged_et": "2026-12-14 05:50 ET",
-   "sleeve": "fiveday",
-   "ticker": "MTB",
-   "rule": "fiveday_rejected",
-   "detail": "no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "logged_et": "2026-12-14 05:50 ET",
-   "sleeve": "fiveday",
-   "ticker": "HXL",
-   "rule": "fiveday_rejected",
-   "detail": "no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "logged_et": "2026-12-14 05:50 ET",
-   "sleeve": "fiveday",
-   "ticker": "CE",
-   "rule": "fiveday_rejected",
-   "detail": "no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
-  },
-  {
-   "date": "2026-12-14",
-   "logged_et": "2026-12-14 05:50 ET",
-   "sleeve": "fiveday",
-   "ticker": "MDT",
-   "rule": "fiveday_rejected",
-   "detail": "no cash: 5% of $9,735.48 = $486.77; clipped to available cash $0.00 (no leverage)"
   }
  ],
  "signals": [
+  {
+   "date": "2026-12-31",
+   "ticker": "INTR",
+   "signal_type": "congress_sell",
+   "source": "Congressional disclosure 2026-12-30; context only",
+   "sources": [
+    {
+     "url": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/"
+    }
+   ],
+   "description": "6AM: Richard Blumenthal sold INTR $1K-$15K on 2026-11-17; other new disclosures were mostly private entities. Context only.",
+   "sentiment": "negative",
+   "prior_close": 3.92,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 1.1,
+   "corr60": 0.24,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 05:59:00-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "RIOT",
+   "signal_type": "sector_catalyst",
+   "source": "Investing.com via Yahoo 2026-12-31 02:02 ET; same Bitcoin quantum-security event covered by WSJ",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html"
+    }
+   ],
+   "description": "6AM: RIOT crypto read-through. PM +0.71%; weak 09:45+ DX2_sympathy watch vs MSTR.",
+   "sentiment": "positive",
+   "prior_close": 17.0,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 2.23,
+   "corr60": 0.54,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "BLSH",
+   "signal_type": "sector_catalyst",
+   "source": "Investing.com via Yahoo 2026-12-31 02:02 ET; same Bitcoin quantum-security event covered by WSJ",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html"
+    }
+   ],
+   "description": "6AM: BLSH crypto read-through. PM +1.78%; 09:45+ DX2_sympathy watch vs MSTR.",
+   "sentiment": "positive",
+   "prior_close": 23.09,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 2.12,
+   "corr60": 0.55,
+   "beta_asof": "2026-12-28",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "HOOD",
+   "signal_type": "sector_catalyst",
+   "source": "Investing.com via Yahoo 2026-12-31 02:02 ET; same Bitcoin quantum-security event covered by WSJ",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html"
+    }
+   ],
+   "description": "6AM: HOOD crypto read-through. PM +1.85%; 09:45+ DX2_sympathy watch vs MSTR.",
+   "sentiment": "positive",
+   "prior_close": 70.28,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 2.43,
+   "corr60": 0.82,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "MSTR",
+   "signal_type": "sector_catalyst",
+   "source": "Investing.com via Yahoo 2026-12-31 02:02 ET; same Bitcoin quantum-security event covered by WSJ",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html"
+    }
+   ],
+   "description": "6AM: MSTR crypto read-through. PM +6.79%; below 50-day and gap >3%; no DX1; sympathy leader.",
+   "sentiment": "positive",
+   "prior_close": 62.42,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 2.37,
+   "corr60": 0.62,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "NEM",
+   "signal_type": "sector_catalyst",
+   "source": "White House fact sheet 2026-12-30 (also covered by Investing.com and MarketWatch); one event",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+    }
+   ],
+   "description": "6AM: NEM copper read-through. PM +1.50%; weak 09:45+ DX2_sympathy watch vs FCX.",
+   "sentiment": "positive",
+   "prior_close": 104.77,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 1.18,
+   "corr60": 0.56,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "BHP",
+   "signal_type": "sector_catalyst",
+   "source": "White House fact sheet 2026-12-30 (also covered by Investing.com and MarketWatch); one event",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+    }
+   ],
+   "description": "6AM: BHP copper read-through. PM +4.56%; 09:45+ DX2_sympathy watch vs FCX.",
+   "sentiment": "positive",
+   "prior_close": 74.19,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 1.11,
+   "corr60": 0.7,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "RIO",
+   "signal_type": "sector_catalyst",
+   "source": "White House fact sheet 2026-12-30 (also covered by Investing.com and MarketWatch); one event",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+    }
+   ],
+   "description": "6AM: RIO copper read-through. PM +2.12%; 09:45+ DX2_sympathy watch vs FCX.",
+   "sentiment": "positive",
+   "prior_close": 76.35,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 0.88,
+   "corr60": 0.66,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "FCX",
+   "signal_type": "sector_catalyst",
+   "source": "White House fact sheet 2026-12-30 (also covered by Investing.com and MarketWatch); one event",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+    }
+   ],
+   "description": "6AM: FCX copper read-through. PM +11.93%; below 50-day and gap >3%; no DX1; sympathy leader.",
+   "sentiment": "positive",
+   "prior_close": 50.03,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 1.83,
+   "corr60": 0.83,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "QLYS",
+   "signal_type": "sector_catalyst",
+   "source": "MT Newswires 2026-12-31 04:24 ET (Anthropic incident, originally Reuters 2026-12-30); Reuters 2026-12-29 (Google Gemini); two separate incidents",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-targeted-hacking-092437153.html"
+    }
+   ],
+   "description": "6AM: QLYS cyber read-through. PM +2.06% thin; 09:45+ DX2_sympathy watch vs RBRK.",
+   "sentiment": "positive",
+   "prior_close": 256.69,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 1.29,
+   "corr60": 0.39,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "S",
+   "signal_type": "sector_catalyst",
+   "source": "MT Newswires 2026-12-31 04:24 ET (Anthropic incident, originally Reuters 2026-12-30); Reuters 2026-12-29 (Google Gemini); two separate incidents",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-targeted-hacking-092437153.html"
+    }
+   ],
+   "description": "6AM: S cyber read-through. PM +2.56%; would meet Signals filters; Signals entries paused.",
+   "sentiment": "positive",
+   "prior_close": 39.41,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 1.14,
+   "corr60": 0.35,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "CVX",
+   "signal_type": "sector_catalyst",
+   "source": "CNBC 2026-12-31 03:40 ET (NYT: possible Iran strikes); Al Jazeera 2026-12-30 (Houthi attacks on Saudi energy sites); two separate events",
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    }
+   ],
+   "description": "6AM: CVX oil read-through. PM +1.35%; DX1_one_filter queued for open, $400, waived ma50.",
+   "sentiment": "positive",
+   "prior_close": 213.12,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 0.02,
+   "corr60": 0.02,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "XOM",
+   "signal_type": "sector_catalyst",
+   "source": "CNBC 2026-12-31 03:40 ET (NYT: possible Iran strikes); Al Jazeera 2026-12-30 (Houthi attacks on Saudi energy sites); two separate events",
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    }
+   ],
+   "description": "6AM: XOM oil read-through. PM +1.47%; DX1_one_filter queued for open, $400, waived ma50.",
+   "sentiment": "positive",
+   "prior_close": 161.81,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 0.06,
+   "corr60": 0.05,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "OXY",
+   "signal_type": "sector_catalyst",
+   "source": "CNBC 2026-12-31 03:40 ET (NYT: possible Iran strikes); Al Jazeera 2026-12-30 (Houthi attacks on Saudi energy sites); two separate events",
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    }
+   ],
+   "description": "6AM: OXY oil read-through. PM +2.04%; DX1_one_filter queued for open, $400, waived ma50.",
+   "sentiment": "positive",
+   "prior_close": 52.84,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 0.08,
+   "corr60": 0.06,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "RBRK",
+   "signal_type": "sector_catalyst",
+   "source": "MT Newswires 2026-12-31 04:24 ET (Anthropic incident, originally Reuters 2026-12-30); Reuters 2026-12-29 (Google Gemini); two separate incidents",
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-targeted-hacking-092437153.html"
+    }
+   ],
+   "description": "6AM: RBRK cyber read-through. PM +6.31%; DX1_one_filter queued for open, $400, waived gap_up_3pct.",
+   "sentiment": "positive",
+   "prior_close": 164.62,
+   "ret_1d": null,
+   "ret_5d": null,
+   "ret_20d": null,
+   "beta60": 1.85,
+   "corr60": 0.48,
+   "beta_asof": "2026-12-29",
+   "found_at": "2026-12-31 06:00:01-05:00"
+  },
   {
    "date": "2026-12-30",
    "ticker": "",
@@ -10929,7 +11411,7 @@
    "description": "6AM: Rep. David J. Taylor disclosed MPC purchase $1K-$15K traded 2026-12-21. Context only, not trade timing.",
    "sentiment": "positive",
    "prior_close": 376.57,
-   "ret_1d": null,
+   "ret_1d": -0.001,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 0.39,
@@ -10950,7 +11432,7 @@
    "description": "6AM: Short title: 'The best worst year. I used all my cash and bought CRDO, OLED & LEN.' No transcript or description available; no purchase price given. Context only, consistent with contrarian dip-buying methodology; no trade.",
    "sentiment": "positive",
    "prior_close": 63.29,
-   "ret_1d": null,
+   "ret_1d": -0.042,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": -0.01,
@@ -10971,7 +11453,7 @@
    "description": "6AM: Short title: 'The best worst year. I used all my cash and bought CRDO, OLED & LEN.' No transcript or description available; no purchase price given. Context only, consistent with contrarian dip-buying methodology; no trade.",
    "sentiment": "positive",
    "prior_close": 74.27,
-   "ret_1d": null,
+   "ret_1d": -0.011,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.11,
@@ -10992,7 +11474,7 @@
    "description": "6AM: Short title: 'The best worst year. I used all my cash and bought CRDO, OLED & LEN.' No transcript or description available; no purchase price given. Context only, consistent with contrarian dip-buying methodology; no trade.",
    "sentiment": "positive",
    "prior_close": 89.53,
-   "ret_1d": null,
+   "ret_1d": -0.015,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 4.06,
@@ -11013,7 +11495,7 @@
    "description": "6AM: DocGo announced 1-for-10 reverse stock split effective Dec 31 for Nasdaq compliance; not held. PM -6.11% (CNBC 05:23 ET). Negative news; no bounce.",
    "sentiment": "negative",
    "prior_close": 0.18,
-   "ret_1d": null,
+   "ret_1d": -0.028,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 3.69,
@@ -11034,7 +11516,7 @@
    "description": "6AM: SK Hynix to buy $6.9B of ASML DUV scanners through 2028. pc 1375.28, below 50d 1428.23 (-3.7%). Fails ma50 and two_source; no trade.",
    "sentiment": "positive",
    "prior_close": 1375.28,
-   "ret_1d": null,
+   "ret_1d": -0.005,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.88,
@@ -11055,7 +11537,7 @@
    "description": "6AM: Google confirmed attacker stole code from two Gemini models. pc 285.55, below 50d 290.34 (-1.7%); PM 284.30 -0.44% (CNBC 05:46 ET). No bounce.",
    "sentiment": "negative",
    "prior_close": 285.55,
-   "ret_1d": null,
+   "ret_1d": -0.012,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.17,
@@ -11076,7 +11558,7 @@
    "description": "6AM: AKAM cybersecurity read-through from separate cyber incidents. pc 122.00 vs 50d 97.97 (+24.5%); PM 126.69 +3.84% (CNBC 05:48 ET). Avoid: short interest 18.1%, +18%.",
    "sentiment": "positive",
    "prior_close": 122.0,
-   "ret_1d": null,
+   "ret_1d": 0.027,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.33,
@@ -11097,7 +11579,7 @@
    "description": "6AM: QLYS cybersecurity read-through from separate cyber incidents. pc 247.11 vs 50d 213.42 (+15.8%); PM 245.27 -0.74% (CNBC 04:08 ET). Would meet Signals filters; Signals entries paused. 09:45+ DX2_sympathy watch vs RBRK.",
    "sentiment": "positive",
    "prior_close": 247.11,
-   "ret_1d": null,
+   "ret_1d": 0.039,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.29,
@@ -11118,7 +11600,7 @@
    "description": "6AM: FFIV cybersecurity read-through from separate cyber incidents. pc 456.97 vs 50d 377.96 (+20.9%); PM 469.01 +2.63% (CNBC 05:06 ET). Would meet Signals filters; Signals entries paused. 09:45+ DX2_sympathy watch vs RBRK.",
    "sentiment": "positive",
    "prior_close": 456.97,
-   "ret_1d": null,
+   "ret_1d": 0.019,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.1,
@@ -11139,7 +11621,7 @@
    "description": "6AM: GEN cybersecurity read-through from separate cyber incidents. pc 33.33 vs 50d 29.80 (+11.9%); PM 33.79 +1.39% (CNBC 05:47 ET). Would meet Signals filters; Signals entries paused. 09:45+ DX2_sympathy watch vs RBRK.",
    "sentiment": "positive",
    "prior_close": 33.33,
-   "ret_1d": null,
+   "ret_1d": 0.046,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 0.45,
@@ -11160,7 +11642,7 @@
    "description": "6AM: CHKP cybersecurity read-through from separate cyber incidents. pc 189.71 vs 50d 161.20 (+17.7%); PM 195.00 +2.79% (CNBC 05:00 ET). Would meet Signals filters; Signals entries paused. 09:45+ DX2_sympathy watch vs RBRK.",
    "sentiment": "positive",
    "prior_close": 189.71,
-   "ret_1d": null,
+   "ret_1d": 0.033,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 0.31,
@@ -11181,7 +11663,7 @@
    "description": "6AM: CSCO cybersecurity read-through from separate cyber incidents. pc 134.95 vs 50d 108.66 (+24.2%); PM 137.90 +2.19% (CNBC 05:48 ET). Would meet Signals filters; Signals entries paused. 09:45+ DX2_sympathy watch vs RBRK.",
    "sentiment": "positive",
    "prior_close": 134.95,
-   "ret_1d": null,
+   "ret_1d": 0.018,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.46,
@@ -11202,7 +11684,7 @@
    "description": "6AM: RBRK cybersecurity read-through from separate cyber incidents. pc 149.42 vs 50d 117.87 (+26.8%); PM 156.14 +4.50% (CNBC 05:44 ET). DX1_one_filter queued for open, $400, waived gap_up_3pct.",
    "sentiment": "positive",
    "prior_close": 149.42,
-   "ret_1d": null,
+   "ret_1d": 0.102,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.85,
@@ -11223,7 +11705,7 @@
    "description": "6AM: TENB cybersecurity read-through from separate cyber incidents. pc 59.51 vs 50d 48.50 (+22.7%); PM 61.50 +3.34% (CNBC 05:49 ET). DX1_one_filter queued for open, $400, waived gap_up_3pct.",
    "sentiment": "positive",
    "prior_close": 59.51,
-   "ret_1d": null,
+   "ret_1d": 0.046,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.53,
@@ -11244,7 +11726,7 @@
    "description": "6AM: NET cybersecurity read-through from separate cyber incidents. pc 397.54 vs 50d 323.28 (+23.0%); PM 410.20 +3.18% (CNBC 05:51 ET). DX1_one_filter queued for open, $400, waived gap_up_3pct.",
    "sentiment": "positive",
    "prior_close": 397.54,
-   "ret_1d": null,
+   "ret_1d": 0.049,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.83,
@@ -11265,7 +11747,7 @@
    "description": "6AM: S cybersecurity read-through from separate cyber incidents. pc 36.58 vs 50d 26.91 (+35.9%); PM 38.05 +4.02% (CNBC 05:51 ET). DX1_one_filter queued for open, $400, waived gap_up_3pct.",
    "sentiment": "positive",
    "prior_close": 36.58,
-   "ret_1d": null,
+   "ret_1d": 0.077,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.14,
@@ -11286,7 +11768,7 @@
    "description": "6AM: OKTA cybersecurity read-through from separate cyber incidents. pc 242.50 vs 50d 204.71 (+18.5%); PM 252.60 +4.16% (CNBC 05:42 ET). DX1_one_filter queued for open, $400, waived gap_up_3pct.",
    "sentiment": "positive",
    "prior_close": 242.5,
-   "ret_1d": null,
+   "ret_1d": 0.048,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.77,
@@ -11307,7 +11789,7 @@
    "description": "6AM: FTNT cybersecurity read-through from separate cyber incidents. pc 208.01 vs 50d 157.16 (+32.4%); PM 215.79 +3.74% (CNBC 05:50 ET). DX1_one_filter queued for open, $400, waived gap_up_3pct.",
    "sentiment": "positive",
    "prior_close": 208.01,
-   "ret_1d": null,
+   "ret_1d": 0.033,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.27,
@@ -11328,7 +11810,7 @@
    "description": "6AM: PANW cybersecurity read-through from separate cyber incidents. pc 507.71 vs 50d 395.67 (+28.3%); PM 525.98 +3.60% (CNBC 05:51 ET). DX1_one_filter queued for open, $400, waived gap_up_3pct.",
    "sentiment": "positive",
    "prior_close": 507.71,
-   "ret_1d": null,
+   "ret_1d": 0.03,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.3,
@@ -11349,7 +11831,7 @@
    "description": "6AM: CRWD cybersecurity read-through from separate cyber incidents. pc 263.13 vs 50d 239.99 (+9.6%); PM 272.70 +3.64% (CNBC 05:47 ET). DX1_one_filter queued for open, $400, waived gap_up_3pct.",
    "sentiment": "positive",
    "prior_close": 263.13,
-   "ret_1d": null,
+   "ret_1d": 0.034,
    "ret_5d": null,
    "ret_20d": null,
    "beta60": 1.0,
@@ -11604,321 +12086,6 @@
    "corr60": null,
    "beta_asof": null,
    "found_at": "2026-12-29 12:29:34-05:00"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "BEP",
-   "signal_type": "other_major",
-   "source": "Canadian Markets / Brookfield Renewable",
-   "sources": [
-    {
-     "url": "https://canadianmarkets.news/brookfield-renewable-subsidiaries-to-renew-normal-course-issuer-bids-nyse-tsxbep/"
-    }
-   ],
-   "description": "12:28 hourly: Brookfield Renewable subsidiaries renewed normal-course issuer bids; insufficient to explain full move. Signals candidate only. Yahoo 2026-12-29 12:30:58-0500: last 36.65, pc 34.67 (+5.71%), open 34.75 (+5.47%), VWAP 36.2782 (+1.02%), range 34.66-36.87, vol 1455777, rvol vs prior same window 1.89, spread UNKNOWN.",
-   "sentiment": "neutral",
-   "prior_close": 34.67,
-   "ret_1d": 0.069,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": null,
-   "corr60": null,
-   "beta_asof": null,
-   "found_at": "2026-12-29T12:30:58.042697-05:00"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "XPEV",
-   "signal_type": "contract",
-   "source": "EVWire / XPeng Dec 28 announcement",
-   "sources": [
-    {
-     "url": "https://evwire.com/p/xpeng-xenith-turing-ai-chip-senior-joynext-2027-business-model"
-    }
-   ],
-   "description": "12:28 hourly: XPeng Turing chip framework agreement; no disclosed volumes or prices. Stock faded below open. No sympathy trade. Yahoo 2026-12-29 12:31:20-0500: last 9.365, pc 9.07 (+3.25%), open 9.74 (-3.85%), VWAP 9.4923 (-1.34%), range 9.3201-9.78, vol 13581619, rvol vs prior same window 3.08, spread UNKNOWN.",
-   "sentiment": "neutral",
-   "prior_close": 9.07,
-   "ret_1d": 0.026,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": null,
-   "corr60": null,
-   "beta_asof": null,
-   "found_at": "2026-12-29T12:30:58.042697-05:00"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "NGL",
-   "signal_type": "other_major",
-   "source": "NGL Energy Partners / Business Wire (published 2026-12-29 06:31 ET)",
-   "sources": [
-    {
-     "url": "https://finance.yahoo.com/energy/articles/ngl-energy-partners-lp-announces-113100912.html"
-    }
-   ],
-   "description": "12:28 hourly: NGL sold substantially all crude oil logistics assets for about $500M; guidance unchanged. Positive new candidate, but extended and single-source. Signals candidate only. Yahoo 2026-12-29 12:24:35-0500: last 16.94, pc 15.39 (+10.07%), open 16.0 (+5.88%), VWAP 16.5689 (+2.24%), range 15.95-16.945, vol 228416, rvol vs prior same window 8.25, spread UNKNOWN.",
-   "sentiment": "positive",
-   "prior_close": 15.39,
-   "ret_1d": 0.123,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": null,
-   "corr60": null,
-   "beta_asof": null,
-   "found_at": "2026-12-29T12:30:58.042697-05:00"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "UUUU",
-   "signal_type": "reversal",
-   "source": "Yahoo Finance quotes",
-   "sources": [
-    {
-     "url": "https://finance.yahoo.com/quote/UUUU/"
-    }
-   ],
-   "description": "11:32 hourly: UUUU declined with fading rare-earth trade; no specific shock identified; no trade. Yahoo 2026-12-29 11:34:12-0500: last 6.765, pc 7.14 (-5.25%), open 7.09 (-4.58%), VWAP 6.907 (-2.06%), range 6.72-7.32, vol 22266355, rvol vs prior same window 1.78, spread UNKNOWN.",
-   "sentiment": "neutral",
-   "prior_close": 7.14,
-   "ret_1d": -0.063,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": null,
-   "corr60": null,
-   "beta_asof": null,
-   "found_at": "2026-12-29 11:34:14-0500"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "SPCX",
-   "signal_type": "product",
-   "source": "Yahoo Finance (published 2026-12-29 11:10 ET)",
-   "sources": [
-    {
-     "url": "https://finance.yahoo.com/technology/article/spacex-stock-rises-after-seeking-approval-to-bring-starlink-like-network-to-the-moon-161004502.html"
-    }
-   ],
-   "description": "11:32 hourly: Held SPCX seeks FCC approval for lunar satellite network; no trade action. Yahoo 2026-12-29 11:34:12-0500: last 157.845, pc 154.47 (+2.18%), open 154.4 (+2.23%), VWAP 156.1793 (+1.07%), range 152.91-158.28, vol 33084139, rvol vs prior same window 1.14, spread UNKNOWN.",
-   "sentiment": "positive",
-   "prior_close": 154.47,
-   "ret_1d": 0.0,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": null,
-   "corr60": null,
-   "beta_asof": null,
-   "found_at": "2026-12-29 11:34:14-0500"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "BNTX",
-   "signal_type": "negative_news",
-   "source": "Bloomberg Law",
-   "sources": [
-    {
-     "url": "https://news.bloomberglaw.com/ip-law/gsk-sues-pfizer-biontech-over-use-of-patented-tech-in-covid-vax"
-    }
-   ],
-   "description": "11:32 hourly: Possible MRNA sympathy blocked by GSK patent suit against Pfizer and BioNTech filed Dec 28. Yahoo 2026-12-29 11:35:52-0500: last 81.755, pc 81.74 (+0.02%), open 82.0 (-0.30%), VWAP 82.2031 (-0.55%), range 81.66-82.71, vol 182614, rvol vs prior same window 0.81, spread UNKNOWN.",
-   "sentiment": "negative",
-   "prior_close": 81.74,
-   "ret_1d": 0.008,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": null,
-   "corr60": null,
-   "beta_asof": null,
-   "found_at": "2026-12-29 11:36:13-0500"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "MRNA",
-   "signal_type": "legal_positive",
-   "source": "MT Newswires (published 2026-12-29 11:10 ET)",
-   "sources": [
-    {
-     "url": "https://finance.yahoo.com/healthcare/articles/moderna-wins-appeals-court-ruling-161020567.html"
-    }
-   ],
-   "description": "11:32 hourly: Held Momentum MRNA won appeals court ruling avoiding $1.3B payment; no added position. Signals candidate only. Yahoo 2026-12-29 11:34:13-0500: last 249.5, pc 234.82 (+6.25%), open 235.01 (+6.17%), VWAP 244.442 (+2.07%), range 234.0-249.8, vol 3532923, rvol vs prior same window 0.89, spread UNKNOWN.",
-   "sentiment": "positive",
-   "prior_close": 234.82,
-   "ret_1d": 0.069,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": null,
-   "corr60": null,
-   "beta_asof": null,
-   "found_at": "2026-12-29 11:33:55-05:00"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "MP",
-   "signal_type": "sector_catalyst",
-   "source": "24/7 Wall St 2026-12-29 09:51 ET",
-   "sources": [
-    {
-     "url": "https://247wallst.com/investing/2026/12/29/usa-rare-earth-is-up-7-today-and-43-in-a-week-on-china-export-fears-what-will-it-take-to-get-usar-stock-back-to-12/"
-    }
-   ],
-   "description": "10:30 hourly: Held DX MP rose with rare earths on continued China export fears; existing thesis supported, engine manages exit. Yahoo 2026-12-29 10:37:31-0500: last 44.67, pc 42.09 (+6.13%), open 42.5 (+5.11%), premarket last 1.69%, VWAP 43.651, range 42.5-44.7295, vol 9443107, rvol vs prior same window 0.8, spread UNKNOWN.",
-   "sentiment": "positive",
-   "prior_close": 42.09,
-   "ret_1d": 0.016,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 1.53,
-   "corr60": 0.51,
-   "beta_asof": "2026-12-24",
-   "found_at": "2026-12-29 10:36:25-05:00"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "CRML",
-   "signal_type": "sector_catalyst",
-   "source": "24/7 Wall St 2026-12-29 09:51 ET",
-   "sources": [
-    {
-     "url": "https://247wallst.com/investing/2026/12/29/usa-rare-earth-is-up-7-today-and-43-in-a-week-on-china-export-fears-what-will-it-take-to-get-usar-stock-back-to-12/"
-    }
-   ],
-   "description": "10:30 hourly: Rare-earth rally on China export fears. No trade, highly extended. Yahoo 2026-12-29 10:37:31-0500: last 4.47, pc 3.51 (+27.35%), open 3.7 (+20.81%), premarket last 5.4%, VWAP 4.2462, range 3.692-4.53, vol 44289021, rvol vs prior same window 1.34, spread UNKNOWN.",
-   "sentiment": "neutral",
-   "prior_close": 3.51,
-   "ret_1d": 0.191,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 2.77,
-   "corr60": 0.49,
-   "beta_asof": "2026-12-28",
-   "found_at": "2026-12-29 10:37:33-05:00"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "XRX",
-   "signal_type": "reversal",
-   "source": "Investing.com 2026-12-29 10:24 ET",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUnZZTXJVQnlEcXRIX2xLS1ZQZElUYm1MR05pZkoxVmJvY3FfSGtIc2JTcTdKT2dNcklZV3RzWDRCUU1mZnpkbUVxTkdzTmphWFBtN01BdTctZGJHOWFkaGZSS004Y25yRHNMM3N5dFdPdlhlQTNWa3o3Y3A3V0lXbG5QdEJLX0VFUHZPY29oUTNucmlHY3llbFg1NXZ4YWRoUG5ETE5lcDdEZWNzdDNNQTcwWTdtNGtIRXRVd3FSdkgtcHUzb2d2NnhNdw?oc=5"
-    }
-   ],
-   "description": "10:30 hourly: Xerox pulled back after speculative retail-driven offline-archiving rally. No bounce; blocked. Yahoo 2026-12-29 10:37:32-0500: last 1.615, pc 1.77 (-8.76%), open 1.91 (-15.45%), premarket last 7.91%, VWAP 1.7201, range 1.51-2.0, vol 54782848, rvol vs prior same window 2.89, spread UNKNOWN.",
-   "sentiment": "negative",
-   "prior_close": 1.77,
-   "ret_1d": -0.136,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 2.25,
-   "corr60": 0.27,
-   "beta_asof": "2026-12-28",
-   "found_at": "2026-12-29 10:36:25-05:00"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "RGTI",
-   "signal_type": "sympathy_readthrough",
-   "source": "TIKR via Yahoo 2026-12-29 10:12 ET",
-   "sources": [
-    {
-     "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-soars-9-customer-accepts-151229728.html"
-    }
-   ],
-   "description": "10:30 hourly: RGTI rally on C-DAC acceptance and IONQ sympathy; caught up with leader, sympathy cancelled. Yahoo 2026-12-29 10:37:29-0500: last 11.145, pc 10.23 (+8.94%), open 10.555 (+5.59%), premarket last 3.04%, VWAP 11.0736, range 10.545-11.415, vol 12808410, rvol vs prior same window 2.13, spread UNKNOWN.",
-   "sentiment": "positive",
-   "prior_close": 10.23,
-   "ret_1d": 0.032,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 2.97,
-   "corr60": 0.59,
-   "beta_asof": "2026-12-28",
-   "found_at": "2026-12-29 10:36:25-05:00"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "QNT",
-   "signal_type": "sympathy_readthrough",
-   "source": "S&P Dow Jones Indices (Yahoo 2026-12-28 17:54 ET)",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html"
-    }
-   ],
-   "description": "10:30 hourly: Leader IONQ on S&P MidCap 400 inclusion. DX2_sympathy small_watch stock entered $200; warning below 59.36 (alert only). Yahoo 2026-12-29 10:37:31-0500: last 60.8, pc 59.36 (+2.43%), open 60.9 (-0.16%), premarket last 2.7%, VWAP 62.0592, range 59.8101-64.76, vol 1522470, rvol vs prior same window 1.88, spread UNKNOWN.",
-   "sentiment": "positive",
-   "prior_close": 59.36,
-   "ret_1d": -0.011,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 2.43,
-   "corr60": 0.43,
-   "beta_asof": "2026-12-28",
-   "found_at": "2026-12-29 10:37:33-05:00"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "QBTS",
-   "signal_type": "sympathy_readthrough",
-   "source": "S&P Dow Jones Indices (Yahoo 2026-12-28 17:54 ET)",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html"
-    }
-   ],
-   "description": "10:30 hourly: Leader IONQ on S&P MidCap 400 inclusion. DX2_sympathy small_watch stock entered $200; warning below 8.72 (alert only). Yahoo 2026-12-29 10:37:29-0500: last 9.325, pc 8.72 (+6.94%), open 8.86 (+5.25%), premarket last 1.61%, VWAP 9.2732, range 8.86-9.58, vol 9794902, rvol vs prior same window 2.17, spread UNKNOWN.",
-   "sentiment": "positive",
-   "prior_close": 8.72,
-   "ret_1d": 0.031,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 3.06,
-   "corr60": 0.65,
-   "beta_asof": "2026-12-28",
-   "found_at": "2026-12-29 10:37:33-05:00"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "XOM",
-   "signal_type": "sector_catalyst",
-   "source": "Market Sunrise 2026-12-29 04:36 ET citing UKMTO; Reuters 04:21 ET",
-   "sources": [
-    {
-     "url": "https://marketsunrise.com/premarket-briefing/"
-    }
-   ],
-   "description": "6AM: tanker attacks near Strait of Hormuz/Oman lifted oil; Iranian forces claimed sea mines. US crude +1.36% to $80.98 at 04:22 ET. Holdings exposure: energy producer APA and airlines DAL, UAL. Context only.",
-   "sentiment": "neutral",
-   "prior_close": 161.4,
-   "ret_1d": 0.009,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 0.07,
-   "corr60": 0.05,
-   "beta_asof": "2026-12-28",
-   "found_at": "2026-12-29 05:52:00-05:00"
-  },
-  {
-   "date": "2026-12-29",
-   "ticker": "XRX",
-   "signal_type": "negative_news",
-   "source": "Benzinga 2026-12-29 04:51 ET; FINRA short interest 2026-11-30",
-   "sources": [
-    {
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64470807/why-ionq-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket"
-    }
-   ],
-   "description": "6AM: XRX PM 1.97 +11.30% (CNBC 05:53 ET) after +35.11% Monday on speculation about AI cyberattacks and paper recordkeeping. Short interest 43.9%, rising 12%. Avoid; no squeeze chase.",
-   "sentiment": "neutral",
-   "prior_close": 1.77,
-   "ret_1d": -0.136,
-   "ret_5d": null,
-   "ret_20d": null,
-   "beta60": 2.25,
-   "corr60": 0.27,
-   "beta_asof": "2026-12-28",
-   "found_at": "2026-12-29 05:54:00-05:00"
   }
  ],
  "shadow_tests": [
@@ -11939,7 +12106,7 @@
   {
    "setup": "B_rsi2_swing",
    "trades": 49,
-   "open_or_pending": 0,
+   "open_or_pending": 4,
    "win_rate_pct": 65.3,
    "net_per_trade_pct": 0.04,
    "total_net_pct_sum": 1.95,
@@ -13669,7 +13836,7 @@
    "exit_reason": "stop gap (open)",
    "sources": "CEO/CFO open-market buys ~$2.69M, Form 4; below 50d; 1 source; no buy",
    "entry_open": 90.68,
-   "last_close": 67.005,
+   "last_close": 67.01,
    "exit_price": 81.31,
    "stop": 83.467,
    "target": 108.87,
@@ -16766,9 +16933,305 @@
    "excess_pct": -0.347,
    "pnl_usd": -6.13,
    "pct_below_50d": -3.71
+  },
+  {
+   "tier": "F50",
+   "ticker": "CVX",
+   "signal_date": "2026-12-31",
+   "status": "pending_entry",
+   "entry_date": null,
+   "exit_date": null,
+   "exit_reason": null,
+   "sources": "CNBC 2026-12-31 03:40 ET; Al Jazeera 2026-12-30",
+   "entry_open": null,
+   "last_close": null,
+   "exit_price": null,
+   "stop": null,
+   "target": null,
+   "notional_usd": null,
+   "net_pct": null,
+   "spy_pct": null,
+   "excess_pct": null,
+   "pnl_usd": null,
+   "pct_below_50d": -0.32
+  },
+  {
+   "tier": "F50x",
+   "ticker": "MSTR",
+   "signal_date": "2026-12-31",
+   "status": "pending_entry",
+   "entry_date": null,
+   "exit_date": null,
+   "exit_reason": null,
+   "sources": "6AM: MSTR crypto read-through. PM +6.79%; below 50-day and gap >3%; no DX1; sympathy leader.",
+   "entry_open": null,
+   "last_close": null,
+   "exit_price": null,
+   "stop": null,
+   "target": null,
+   "notional_usd": null,
+   "net_pct": null,
+   "spy_pct": null,
+   "excess_pct": null,
+   "pnl_usd": null,
+   "pct_below_50d": -34.39
+  },
+  {
+   "tier": "F50",
+   "ticker": "OXY",
+   "signal_date": "2026-12-31",
+   "status": "pending_entry",
+   "entry_date": null,
+   "exit_date": null,
+   "exit_reason": null,
+   "sources": "CNBC 2026-12-31 03:40 ET; Al Jazeera 2026-12-30",
+   "entry_open": null,
+   "last_close": null,
+   "exit_price": null,
+   "stop": null,
+   "target": null,
+   "notional_usd": null,
+   "net_pct": null,
+   "spy_pct": null,
+   "excess_pct": null,
+   "pnl_usd": null,
+   "pct_below_50d": -5.35
+  },
+  {
+   "tier": "F50",
+   "ticker": "XOM",
+   "signal_date": "2026-12-31",
+   "status": "pending_entry",
+   "entry_date": null,
+   "exit_date": null,
+   "exit_reason": null,
+   "sources": "CNBC 2026-12-31 03:40 ET; Al Jazeera 2026-12-30",
+   "entry_open": null,
+   "last_close": null,
+   "exit_price": null,
+   "stop": null,
+   "target": null,
+   "notional_usd": null,
+   "net_pct": null,
+   "spy_pct": null,
+   "excess_pct": null,
+   "pnl_usd": null,
+   "pct_below_50d": -2.01
   }
  ],
  "alerts": [
+  {
+   "date": "2026-12-31",
+   "text": "EXTENDED sig-VSTS-2026-12-02 (VSTS) at $16.14 (2026-12-31 10:32 ET): price > 50-day avg 15.3100; trail stop 15.3450 (10% below high close 17.0500, never below the -8% stop 15.2336); no time exit. reason: day-20: price 16.13 above 50-day ~15.31; no thesis-breaking news (Simply Wall St 2026-12-29 notes a Teamsters strike of ~180 workers; Baird upgrade thesis on turnaround progress intact)"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- extend run 2026-12-31 10:33 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | BUY 2.833131 HOOD @ $70.5933 (quote $70.5580 at 2026-12-31 10:33 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 2.4 | DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | 10:35 ET check: MSTR +5.8% vs pc 62.42; HOOD +0.5% above pc 70.28, <50% of leader move, below VWAP. Small_watch, no specialist review. Warning below 70.28. | sources: Investing.com via Yahoo: https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | SELL 0.276250 SPY @ $723.9828 (quote $724.3450 at 2026-12-31 10:33 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.0 | fund HOOD from idle SPY"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- dx stock run 2026-12-31 10:33 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | BUY 1.863522 NEM @ $107.3236 (quote $107.2700 at 2026-12-31 10:33 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.2 | DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | 10:35 ET check: FCX +13.8%; NEM +2.5% above pc 104.77, <50% of leader move; weak copper link. Small_watch, no specialist review. Warning below 104.77. | sources: White House: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ | MT Newswires via Yahoo: https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | SELL 0.276236 SPY @ $724.0188 (quote $724.3810 at 2026-12-31 10:33 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.0 | fund NEM from idle SPY"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- dx stock run 2026-12-31 10:33 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | BUY 2.629226 BHP @ $76.0680 (quote $76.0300 at 2026-12-31 10:33 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.1 | DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | 10:35 ET check: FCX +13.8% vs pc 50.03; BHP +2.6% above pc 74.19, <50% of leader move. Small_watch, no specialist review. Warning below 74.19. | sources: White House: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ | MT Newswires via Yahoo: https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | SELL 0.276257 SPY @ $723.9628 (quote $724.3250 at 2026-12-31 10:33 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.0 | fund BHP from idle SPY"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- dx stock run 2026-12-31 10:33 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | BUY 2.559540 RIO @ $78.1390 (quote $78.1000 at 2026-12-31 10:33 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 0.9 | DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | 10:35 ET check: FCX +13.8% vs pc 50.03; RIO +2.4% above pc 76.35, <50% of leader move. Small_watch, no specialist review. Warning below 76.35. | sources: White House: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ | MT Newswires via Yahoo: https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | SELL 0.276259 SPY @ $723.9578 (quote $724.3200 at 2026-12-31 10:33 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.0 | fund RIO from idle SPY"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- dx stock run 2026-12-31 10:33 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "DX REJECTED HOOD (sympathy, small_watch): sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- dx stock run 2026-12-31 10:33 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "DX REJECTED NEM (sympathy, small_watch): sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- dx stock run 2026-12-31 10:33 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "DX REJECTED BHP (sympathy, small_watch): sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- dx stock run 2026-12-31 10:33 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "DX REJECTED RIO (sympathy, small_watch): sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- dx stock run 2026-12-31 10:33 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "MOVER 2026-12-31 MSTR +5.89% vs prior close, -0.22% vs open (last 66.0950 at 2026-12-31 10:32 ET; signal_log 2026-12-31 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: TIKR 12-31 09:38 ET: Strategy and Robinhood Markets Are Down 40%+ From Their Highs: Which Is the Better Buy? <https://finance.yahoo.com/markets/stocks/articles/strategy-robinhood-markets-down-40-143810962.html> || Zacks 12-31 07:22 ET: Strategy vs. Riot Platforms: Which Bitcoin Stock Has the Edge in 2027? <https://finance.yahoo.com/markets/stocks/articles/strategy-vs-riot-platforms-bitcoin-122200947.html> || MT Newswires 12-31 06:54 ET: Top Premarket Gainers <https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-115422001.html>"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "MOVER 2026-12-31 PURR +6.21% vs prior close, +0.18% vs open (last 8.1250 at 2026-12-31 10:32 ET; signal_log 2026-12-29 negative_news) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Insider Monkey 12-29 21:18 ET: Hyperliquid (PURR) Takes Massive Hit as Court Ruling Poses Threat to US Expansion <https://finance.yahoo.com/markets/stocks/articles/hyperliquid-purr-takes-massive-hit-021858227.html> || CanadianMarkets.news 12-29 17:16 ET: Tony G Corp. (CSE: TONY) Announces Significant Digital Asset and Equity Acquisitions <https://finance.yahoo.com/markets/crypto/articles/tony-g-corp-cse-tony-221652776.html> || Yahoo Finance 12-29 15:13 ET: Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped <https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html>"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "MOVER 2026-12-31 XRX -9.85% vs prior close, -7.14% vs open (last 1.2350 at 2026-12-31 10:32 ET; signal_log 2026-12-29 negative_news; signal_log 2026-12-29 reversal) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-30 06:32 ET: Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Wednesday; Gartner, Sandisk to Open Higher <https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-113244874.html> || Motley Fool 12-29 18:40 ET: Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise <https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html>"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "MOVER 2026-12-31 FCX +13.86% vs prior close, +2.09% vs open (last 56.9650 at 2026-12-31 10:32 ET; signal_log 2026-12-31 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Reuters 12-31 10:00 ET: Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite <https://finance.yahoo.com/markets/stocks/articles/wall-st-headed-weakest-since-144555348.html> || MT Newswires 12-31 09:40 ET: Copper Stocks Rally as Trump Imposes Tariffs on Refined Copper Imports <https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html> || Zacks 12-31 09:08 ET: Geopolitical Strains Lower Pre-Markets on New Year's Eve <https://finance.yahoo.com/markets/stocks/articles/geopolitical-strains-lower-pre-markets-140800960.html>"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "MOVER 2026-12-31 SES -15.94% vs prior close, -11.66% vs open (last 5.3800 at 2026-12-31 10:32 ET; signal_log 2026-12-29 contract) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-30 14:31 ET: Top Midday Decliners <https://finance.yahoo.com/markets/stocks/articles/top-midday-decliners-193122406.html> || Investing.com 12-29 12:00 ET: SES AI stock jumps 10% on drone battery supply deal <https://finance.yahoo.com/markets/stocks/articles/ses-ai-stock-jumps-10-170019518.html> || Business Wire 12-29 08:15 ET: SES Signs Letter of Intent for the Supply of up to 250,000 NDAA-compliant Drone Battery Cells with a Leading U.S. Pack Manufacturer <https://finance.yahoo.com/technology/articles/ses-signs-letter-intent-supply-131500086.html>"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- movers run 2026-12-31 10:32 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "DAY-20 VSTS (signals): time exit reached at $16.13 (2026-12-31 10:31 ET). If the price is above its 50-day average and there is no thesis-breaking news, run `sleeves.py extend --sleeve signals --lot sig-VSTS-2026-12-02 --reason ...` (v0.5.19); otherwise `sleeves.py sell --lot sig-VSTS-2026-12-02 --reason 'time exit'`."
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- intraday run 2026-12-31 10:31 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "INVALIDATION BREACHED DX dx-RBRK-2026-12-31 RBRK: low 163.8076 <= 164.6200 (5-min bars) | Below 2026-12-30 close 164.62: premarket catalyst gain faded; alert only | AWARENESS ONLY: no order, stop unchanged"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "INVALIDATION BREACHED DX day-CSCO-2026-12-30 CSCO: low 134.8850 <= 134.9500 (5-min bars) | Lose prior close 134.95: sympathy follow-through failed | AWARENESS ONLY: no order, stop unchanged"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | BUY 0.592462 SPY @ $725.4225 (quote $725.0600 at 2026-12-31 10:31 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $429.79, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | SELL 29.246532 BB @ $14.6952 (quote $14.7026 at 2026-12-31 09:35 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $429.79, fee $0.00 (0.00%) | beta 2.0 | DX TARGET (5-min bar target: 5-min bar 09:35 ET high 14.8200 crossed target 14.7026) [one_filter; waived gap_up_3pct]"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "DAY-20 VSTS (signals): time exit reached at $16.13 (2026-12-31 10:31 ET). If the price is above its 50-day average and there is no thesis-breaking news, run `sleeves.py extend --sleeve signals --lot sig-VSTS-2026-12-02 --reason ...` (v0.5.19); otherwise `sleeves.py sell --lot sig-VSTS-2026-12-02 --reason 'time exit'`."
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- intraday run 2026-12-31 10:31 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | BUY 1.859060 CVX @ $215.1625 (quote $215.0550 at 2026-12-31 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.0 | DX v0.5.11 one_filter (waived: ma50) | Oil sector read-through: CNBC 2026-12-31 03:40 ET relaying New York Times report that Trump is weighing new Iran strikes; separate Houthi claimed attacks on Saudi energy sites (Al Jazeera 2026-12-30). CVX prior close below 50-day; premarket gap <=3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html | Al Jazeera: https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | SELL 0.549499 SPY @ $727.9358 (quote $728.3000 at 2026-12-31 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund CVX from idle SPY"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | BUY 2.443915 XOM @ $163.6718 (quote $163.5900 at 2026-12-31 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.1 | DX v0.5.11 one_filter (waived: ma50) | Oil sector read-through: CNBC 2026-12-31 03:40 ET relaying New York Times report that Trump is weighing new Iran strikes; separate Houthi claimed attacks on Saudi energy sites (Al Jazeera 2026-12-30). XOM prior close below 50-day; premarket gap <=3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html | Al Jazeera: https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | SELL 0.549499 SPY @ $727.9358 (quote $728.3000 at 2026-12-31 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund XOM from idle SPY"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | BUY 7.417441 OXY @ $53.9270 (quote $53.9000 at 2026-12-31 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 0.1 | DX v0.5.11 one_filter (waived: ma50) | Oil sector read-through: CNBC 2026-12-31 03:40 ET relaying New York Times report that Trump is weighing new Iran strikes; separate Houthi claimed attacks on Saudi energy sites (Al Jazeera 2026-12-30). OXY prior close below 50-day; premarket gap <=3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html | Al Jazeera: https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | SELL 0.549499 SPY @ $727.9358 (quote $728.3000 at 2026-12-31 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund OXY from idle SPY"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | BUY 2.355090 RBRK @ $169.8449 (quote $169.7600 at 2026-12-31 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.8 | DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity read-through: Anthropic foiled break-in attempts similar to Google's Gemini code theft (MT Newswires 2026-12-31 04:24 ET, originally Reuters 2026-12-30); Google Gemini code theft (Reuters 2026-12-29). RBRK prior close above 50-day; premarket gap above 3%; no clearly negative company news found. | sources: MT Newswires: https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-targeted-hacking-092437153.html | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER TRADE 2026-12-31 | sleeve daytrade | SELL 0.549500 SPY @ $727.9358 (quote $728.3000 at 2026-12-31 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund RBRK from idle SPY"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- am run 2026-12-31 10:31 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER ORDER 2026-12-31 (fills at today's open) | sleeve daytrade | BUY CVX $400.00 | reason: DX v0.5.11 one_filter (waived: ma50) | Oil sector read-through: CNBC 2026-12-31 03:40 ET relaying New York Times report that Trump is weighing new Iran strikes; separate Houthi claimed attacks on Saudi energy sites (Al Jazeera 2026-12-30). CVX prior close below 50-day; premarket gap <=3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html | Al Jazeera: https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- dx stock run 2026-12-31 06:00 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER ORDER 2026-12-31 (fills at today's open) | sleeve daytrade | BUY XOM $400.00 | reason: DX v0.5.11 one_filter (waived: ma50) | Oil sector read-through: CNBC 2026-12-31 03:40 ET relaying New York Times report that Trump is weighing new Iran strikes; separate Houthi claimed attacks on Saudi energy sites (Al Jazeera 2026-12-30). XOM prior close below 50-day; premarket gap <=3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html | Al Jazeera: https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- dx stock run 2026-12-31 06:00 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER ORDER 2026-12-31 (fills at today's open) | sleeve daytrade | BUY OXY $400.00 | reason: DX v0.5.11 one_filter (waived: ma50) | Oil sector read-through: CNBC 2026-12-31 03:40 ET relaying New York Times report that Trump is weighing new Iran strikes; separate Houthi claimed attacks on Saudi energy sites (Al Jazeera 2026-12-30). OXY prior close below 50-day; premarket gap <=3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html | Al Jazeera: https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- dx stock run 2026-12-31 06:00 ET"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "PAPER ORDER 2026-12-31 (fills at today's open) | sleeve daytrade | BUY RBRK $400.00 | reason: DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity read-through: Anthropic foiled break-in attempts similar to Google's Gemini code theft (MT Newswires 2026-12-31 04:24 ET, originally Reuters 2026-12-30); Google Gemini code theft (Reuters 2026-12-29). RBRK prior close above 50-day; premarket gap above 3%; no clearly negative company news found. | sources: MT Newswires: https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-targeted-hacking-092437153.html | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "--- dx stock run 2026-12-31 06:00 ET"
+  },
   {
    "date": "2026-12-30",
    "text": "EQUITY 2026-12-30 close: total $30,936.71 vs SPY-equivalent $30,120.08 | core $383.53 (-4.12% vs SPY -4.11%), momentum $127.50 (-15.00% vs SPY -4.11%), dividend $143.82 (-4.12% vs SPY -4.11%), earnings $135.21 (-9.86% vs SPY -4.11%), signals $9,523.05 (-6.25% vs SPY -4.16%), daytrade $10,576.37 (+5.76% vs SPY -3.71%), fiveday $10,047.23 (+0.47% vs SPY +0.45%) | contribution-aware: account TWR -3.49% vs SPY -4.18% (+0.68 pts), net contributions $29,852.34"
@@ -17156,218 +17619,6 @@
   {
    "date": "2026-12-30",
    "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 0.272884 SPY @ $732.9134 (quote $733.2800 at 2026-12-30 10:36 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.0 | fund CSCO from idle SPY"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "--- dx stock run 2026-12-30 10:36 ET"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | BUY 5.770787 GEN @ $34.6573 (quote $34.6400 at 2026-12-30 10:36 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 0.4 | DX v0.5.11 sympathy (waived: sympathy_readthrough) [small_watch v0.5.17] | DX2 sympathy: RBRK +9.98% vs pc at 10:35 ET on cyberattack read-through (Asian banks, Wyoming, Gemini breach); GEN fresh 10:35 ET quote above pc 33.33, move < 50% of RBRK's; half size because no specialist review this hour | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 0.272891 SPY @ $732.8934 (quote $733.2600 at 2026-12-30 10:36 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $200.00, fee $0.00 (0.00%) | beta 1.0 | fund GEN from idle SPY"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "--- dx stock run 2026-12-30 10:36 ET"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "DX REJECTED FFIV (sympathy, small_watch): sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "--- dx stock run 2026-12-30 10:36 ET"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "DX REJECTED CHKP (sympathy, small_watch): sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "--- dx stock run 2026-12-30 10:36 ET"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "DX REJECTED CSCO (sympathy, small_watch): sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "--- dx stock run 2026-12-30 10:36 ET"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "DX REJECTED GEN (sympathy, small_watch): sympathy needs --leader, --catalyst ('earnings', 'guidance', 'exec_news', 'contract', 'regulation', 'product', 'other_major'), --relation ('supplier', 'customer', 'peer', 'competitor', 'partner')"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "--- dx stock run 2026-12-30 10:36 ET"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 CRML -5.02% vs prior close, -9.05% vs open (last 3.9700 at 2026-12-30 10:35 ET; signal_log 2026-12-29 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Stocktwits 12-30 02:03 ET: USAR, MP, CRML, UUUU Head For 2026 Losses \u2014 Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs <https://finance.yahoo.com/markets/commodities/articles/usar-mp-crml-uuuu-head-070303591.html> || 24/7 Wall St. 12-29 14:57 ET: Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year <https://finance.yahoo.com/markets/stocks/articles/critical-metals-jumps-17-trump-195725996.html> || Motley Fool 12-29 12:03 ET: Why Critical Metals Stock Popped on Tuesday <https://finance.yahoo.com/markets/stocks/articles/why-critical-metals-stock-popped-170347733.html>"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 PANW +5.05% vs prior close, +3.19% vs open (last 533.3400 at 2026-12-30 10:35 ET; held (daytrade); signal_log 2026-12-30 sector_catalyst; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 NTSK +5.24% vs prior close, +2.74% vs open (last 43.6650 at 2026-12-30 10:35 ET; held (daytrade); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-30 08:01 ET: Rosenblatt Adjusts Price Target on Netskope to $48 From $38, Maintains Buy Rating <https://finance.yahoo.com/markets/stocks/articles/rosenblatt-adjusts-price-target-netskope-130108936.html> || Simply Wall St. 12-30 02:08 ET: 3 Cybersecurity Stocks Gaining Attention as AI Security Spending Comes Into Focus <https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-gaining-attention-070836647.html> || Zacks 12-28 08:21 ET: Cybersecurity ETFs to Buy Before 2027 as AI Chaos Reshapes Threat Landscape <https://finance.yahoo.com/technology/ai/articles/cybersecurity-etfs-buy-2027-ai-132100408.html>"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 AKAM +5.27% vs prior close, +2.07% vs open (last 128.4300 at 2026-12-30 10:35 ET; signal_log 2026-12-30 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Trefis 12-29 06:00 ET: Cloudflare's Speedup Is Real, The Price Is The Risk <https://finance.yahoo.com/markets/stocks/articles/cloudflares-speedup-real-price-risk-110021644.html> || Zacks 12-25 10:40 ET: LYFT vs. AKAM: Which Stock Is the Better Value Option? <https://finance.yahoo.com/markets/stocks/articles/lyft-vs-akam-stock-better-154003578.html> || MT Newswires 12-23 10:59 ET: DA Davidson Adjusts Akamai Technologies Price Target to $150 From $125 <https://finance.yahoo.com/markets/stocks/articles/da-davidson-adjusts-akamai-technologies-155905249.html>"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 CRWD +5.75% vs prior close, +2.31% vs open (last 278.2700 at 2026-12-30 10:35 ET; held (daytrade); signal_log 2026-12-30 sector_catalyst; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: 24/7 Wall St. 12-30 10:18 ET: CrowdStrike CEO Says Anthropic Is Losing Trust \u201cin Buckets.\u201d That Was Supposed to Be Its Competitive Advantage. <https://finance.yahoo.com/technology/ai/articles/crowdstrike-ceo-says-anthropic-losing-151816639.html> || MT Newswires 12-30 10:07 ET: Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach <https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html> || 24/7 Wall St. 12-30 09:56 ET: Nasdaq Composite Today: What Investors Need to Know at the Opening Bell <https://finance.yahoo.com/markets/stocks/articles/nasdaq-composite-today-investors-know-145610254.html>"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 QLYS +5.82% vs prior close, +3.72% vs open (last 261.5000 at 2026-12-30 10:35 ET; signal_log 2026-12-30 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 SXTP -6.21% vs prior close, -3.11% vs open (last 0.5515 at 2026-12-30 10:35 ET; signal_log 2026-12-29 analyst_upgrade) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 TENB +6.48% vs prior close, +3.27% vs open (last 63.3650 at 2026-12-30 10:35 ET; held (daytrade); signal_log 2026-12-30 sector_catalyst; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 USAR -6.56% vs prior close, -5.65% vs open (last 6.7650 at 2026-12-30 10:35 ET; signal_log 2026-12-28 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 NET +6.85% vs prior close, +4.18% vs open (last 424.7800 at 2026-12-30 10:35 ET; held (daytrade); signal_log 2026-12-30 sector_catalyst; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-30 10:07 ET: Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach <https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html> || TIKR 12-30 08:53 ET: Palantir Is Up 17% in 2026 After an \u201cOtherworldly\u201d Quarter: Take Profits, or Buy More? <https://finance.yahoo.com/markets/stocks/articles/palantir-17-2026-otherworldly-quarter-135306223.html> || Investing.com 12-30 07:56 ET: Cybersecurity stocks\u2019 2027 upside potential: Biggest names compared <https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-2027-upside-potential-125645088.html>"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 DCGO -7.22% vs prior close, +0.06% vs open (last 0.1670 at 2026-12-30 10:22 ET; signal_log 2026-12-30 negative_news) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: Business Wire 12-29 16:40 ET: DocGo Announces 1-for-10 Reverse Stock Split Effective December 31, 2026 <https://finance.yahoo.com/markets/stocks/articles/docgo-announces-1-10-reverse-214000339.html> || Motley Fool 11-25 13:13 ET: DocGo: 3 Key Takeaways for Long-Term Investors <https://finance.yahoo.com/markets/stocks/articles/docgo-3-key-takeaways-long-181331008.html> || Medical Device Network 11-24 07:23 ET: DocGo divests cardiac monitoring business in $25m deal <https://finance.yahoo.com/news/docgo-divests-cardiac-monitoring-business-122356980.html>"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 OKTA +7.59% vs prior close, +5.18% vs open (last 260.9150 at 2026-12-30 10:35 ET; held (daytrade); signal_log 2026-12-30 sector_catalyst; HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-30 10:07 ET: Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach <https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html> || Zacks 12-30 08:30 ET: Is It Worth Investing in Okta (OKTA) Based on Wall Street's Bullish Views? <https://finance.yahoo.com/markets/stocks/articles/worth-investing-okta-okta-based-133004334.html> || Simply Wall St. 12-30 08:09 ET: US Stock Market Today: S&P 500 Futures Edge Up As Traders Parse Fed Minutes <https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130941062.html>"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 XRX -9.80% vs prior close, -8.31% vs open (last 1.3800 at 2026-12-30 10:35 ET; signal_log 2026-12-29 negative_news; signal_log 2026-12-29 reversal) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 RBRK +9.89% vs prior close, +7.32% vs open (last 164.2000 at 2026-12-30 10:35 ET; signal_log 2026-12-30 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 S +10.22% vs prior close, +7.03% vs open (last 40.3200 at 2026-12-30 10:35 ET; signal_log 2026-12-30 sector_catalyst) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 BB +10.97% vs prior close, +5.12% vs open (last 14.3700 at 2026-12-30 10:35 ET; held (daytrade); HELD) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order | headlines: MT Newswires 12-30 10:30 ET: S&P/TSX Composite Index Higher in Mid-Morning Trade as Information Technology Shares Climb <https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-higher-153034445.html> || Stocktwits 12-30 01:06 ET: BlackBerry Eyes Canada\u2019s Stock Market Crown After 2026 Wall Street Rally \u2014 Retail Bets On Nvidia-Powered AI At CES <https://finance.yahoo.com/markets/stocks/articles/blackberry-eyes-canada-stock-market-060607441.html> || Stocktwits 12-29 05:01 ET: BlackBerry, Nokia, Rumble\u2013 How Three Forgotten Stocks Won Back Retail In 2026 <https://finance.yahoo.com/markets/stocks/articles/blackberry-nokia-rumble-three-forgotten-100111212.html>"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "MOVER 2026-12-30 SES -26.66% vs prior close, -20.94% vs open (last 6.0800 at 2026-12-30 10:35 ET; signal_log 2026-12-29 contract) | AWARENESS ONLY: read the news, apply existing Signals/DX rules; no order"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "--- movers run 2026-12-30 10:35 ET"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | BUY 1.163525 SPY @ $734.4070 (quote $734.0400 at 2026-12-30 10:35 ET, Yahoo Finance chart endpoint, regularMarketPrice (may be delayed ~15 min); +/-0.05% slippage) | notional $854.50, fee $0.00 (0.00%) | beta 1.0 | idle sleeve cash held in SPY (v0.5)"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 2.613073 RBRK @ $164.3821 (quote $164.4643 at 2026-12-30 10:10 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $429.54, fee $0.00 (0.00%) | beta 1.8 | DX TARGET (5-min bar target: 5-min bar 10:10 ET high 165.3300 crossed target 164.4643) [one_filter; waived gap_up_3pct]"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 10.613223 S @ $40.0405 (quote $40.0605 at 2026-12-30 10:20 ET (5-min bar), Yahoo Finance chart endpoint, 5-min bars (v0.5.12 intraday low/high check; may lag ~15 min, last bar may still be forming); +/-0.05% slippage) | notional $424.96, fee $0.00 (0.00%) | beta 1.1 | DX TARGET (5-min bar target: 5-min bar 10:20 ET high 40.2400 crossed target 40.0605) [one_filter; waived gap_up_3pct]"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "--- intraday run 2026-12-30 10:35 ET"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | BUY 9.407061 NTSK @ $42.5212 (quote $42.5000 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.5 | DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity sector read-through from three separate cyber incidents: four Asian bank cyberattacks (CNBC, published 2026-12-29 20:42 ET), Wyoming state cyber emergency (EconoTimes 2026-12-29), and Google Gemini code theft (Reuters 2026-12-29). NTSK prior close above 50-day average; premarket gap above 3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html | EconoTimes: https://econotimes.com/Wyoming-Declares-Emergency-After-Cyberattacks-Disrupt-State-Systems-1790488 | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 0.543440 SPY @ $736.0518 (quote $736.4200 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund NTSK from idle SPY"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | BUY 29.246532 BB @ $13.6768 (quote $13.6700 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 2.0 | DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity sector read-through from three separate cyber incidents: four Asian bank cyberattacks (CNBC, published 2026-12-29 20:42 ET), Wyoming state cyber emergency (EconoTimes 2026-12-29), and Google Gemini code theft (Reuters 2026-12-29). BB prior close above 50-day average; premarket gap above 3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html | EconoTimes: https://econotimes.com/Wyoming-Declares-Emergency-After-Cyberattacks-Disrupt-State-Systems-1790488 | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 0.543440 SPY @ $736.0518 (quote $736.4200 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund BB from idle SPY"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | BUY 2.613073 RBRK @ $153.0765 (quote $153.0000 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.8 | DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity sector read-through from three separate cyber incidents: four Asian bank cyberattacks (CNBC, published 2026-12-29 20:42 ET), Wyoming state cyber emergency (EconoTimes 2026-12-29), and Google Gemini code theft (Reuters 2026-12-29). RBRK prior close above 50-day average; premarket gap above 3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html | EconoTimes: https://econotimes.com/Wyoming-Declares-Emergency-After-Cyberattacks-Disrupt-State-Systems-1790488 | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 0.543440 SPY @ $736.0518 (quote $736.4200 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund RBRK from idle SPY"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | BUY 6.515647 TENB @ $61.3907 (quote $61.3600 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.5 | DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity sector read-through from three separate cyber incidents: four Asian bank cyberattacks (CNBC, published 2026-12-29 20:42 ET), Wyoming state cyber emergency (EconoTimes 2026-12-29), and Google Gemini code theft (Reuters 2026-12-29). TENB prior close above 50-day average; premarket gap above 3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html | EconoTimes: https://econotimes.com/Wyoming-Declares-Emergency-After-Cyberattacks-Disrupt-State-Systems-1790488 | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 0.543440 SPY @ $736.0518 (quote $736.4200 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund TENB from idle SPY"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | BUY 0.980491 NET @ $407.9589 (quote $407.7550 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.8 | DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity sector read-through from three separate cyber incidents: four Asian bank cyberattacks (CNBC, published 2026-12-29 20:42 ET), Wyoming state cyber emergency (EconoTimes 2026-12-29), and Google Gemini code theft (Reuters 2026-12-29). NET prior close above 50-day average; premarket gap above 3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html | EconoTimes: https://econotimes.com/Wyoming-Declares-Emergency-After-Cyberattacks-Disrupt-State-Systems-1790488 | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 0.543440 SPY @ $736.0518 (quote $736.4200 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund NET from idle SPY"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | BUY 10.613223 S @ $37.6888 (quote $37.6700 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.1 | DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity sector read-through from three separate cyber incidents: four Asian bank cyberattacks (CNBC, published 2026-12-29 20:42 ET), Wyoming state cyber emergency (EconoTimes 2026-12-29), and Google Gemini code theft (Reuters 2026-12-29). S prior close above 50-day average; premarket gap above 3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html | EconoTimes: https://econotimes.com/Wyoming-Declares-Emergency-After-Cyberattacks-Disrupt-State-Systems-1790488 | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 0.543440 SPY @ $736.0518 (quote $736.4200 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund S from idle SPY"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | BUY 1.611642 OKTA @ $248.1940 (quote $248.0700 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.8 | DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity sector read-through from three separate cyber incidents: four Asian bank cyberattacks (CNBC, published 2026-12-29 20:42 ET), Wyoming state cyber emergency (EconoTimes 2026-12-29), and Google Gemini code theft (Reuters 2026-12-29). OKTA prior close above 50-day average; premarket gap above 3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html | EconoTimes: https://econotimes.com/Wyoming-Declares-Emergency-After-Cyberattacks-Disrupt-State-Systems-1790488 | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 0.543440 SPY @ $736.0518 (quote $736.4200 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund OKTA from idle SPY"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | BUY 1.885832 FTNT @ $212.1080 (quote $212.0020 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.3 | DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity sector read-through from three separate cyber incidents: four Asian bank cyberattacks (CNBC, published 2026-12-29 20:42 ET), Wyoming state cyber emergency (EconoTimes 2026-12-29), and Google Gemini code theft (Reuters 2026-12-29). FTNT prior close above 50-day average; premarket gap above 3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html | EconoTimes: https://econotimes.com/Wyoming-Declares-Emergency-After-Cyberattacks-Disrupt-State-Systems-1790488 | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 0.543440 SPY @ $736.0518 (quote $736.4200 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund FTNT from idle SPY"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | BUY 0.773532 PANW @ $517.1084 (quote $516.8500 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.3 | DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity sector read-through from three separate cyber incidents: four Asian bank cyberattacks (CNBC, published 2026-12-29 20:42 ET), Wyoming state cyber emergency (EconoTimes 2026-12-29), and Google Gemini code theft (Reuters 2026-12-29). PANW prior close above 50-day average; premarket gap above 3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html | EconoTimes: https://econotimes.com/Wyoming-Declares-Emergency-After-Cyberattacks-Disrupt-State-Systems-1790488 | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | SELL 0.543440 SPY @ $736.0518 (quote $736.4200 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | fund PANW from idle SPY"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "PAPER TRADE 2026-12-30 | sleeve daytrade | BUY 1.469853 CRWD @ $272.1360 (quote $272.0000 at 2026-12-30 09:30 ET (official open), Yahoo Finance chart endpoint, 1d bar open; +/-0.05% slippage) | notional $400.00, fee $0.00 (0.00%) | beta 1.0 | DX v0.5.11 one_filter (waived: gap_up_3pct) | Cybersecurity sector read-through from three separate cyber incidents: four Asian bank cyberattacks (CNBC, published 2026-12-29 20:42 ET), Wyoming state cyber emergency (EconoTimes 2026-12-29), and Google Gemini code theft (Reuters 2026-12-29). CRWD prior close above 50-day average; premarket gap above 3%; no clearly negative company news found. | sources: CNBC: https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html | EconoTimes: https://econotimes.com/Wyoming-Declares-Emergency-After-Cyberattacks-Disrupt-State-Systems-1790488 | Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
   }
  ],
  "latest_reflection": {
